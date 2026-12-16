@@ -1,0 +1,30 @@
+body{margin:0;padding:24px;max-width:1120px;margin-inline:auto;background:#f5f5f5;color:#202020;color-scheme:light;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+#mystery-wireframe-review .we-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 0;margin-bottom:16px;border-top:1px solid #bbb;border-bottom:1px solid #bbb}
+#mystery-wireframe-review .we-tools button[aria-pressed=true]{background:#222;color:#fff}
+#mystery-wireframe-review .we-save{margin-left:auto;font-size:12px;color:#555}
+#mystery-wireframe-review .we-help{width:100%;font-size:12px;color:#555;line-height:1.6}
+#mystery-wireframe-review .we-text{white-space:pre-wrap}
+#mystery-wireframe-review[data-editor-mode="edit"] #wr-phone .we-text:hover{outline:1px dashed #555;outline-offset:2px}
+#mystery-wireframe-review[data-editor-mode="edit"] #wr-phone .we-text:focus{outline:2px solid #222;outline-offset:3px;background:#eee;cursor:text}
+#mystery-wireframe-review[data-editor-mode="comment"] #wr-phone .we-text:hover{outline:1px dashed #333;outline-offset:3px;cursor:crosshair}
+#mystery-wireframe-review #wr-phone .we-anchor-selected{outline:2px solid #222;outline-offset:3px;background:#eee}
+#mystery-wireframe-review #wr-phone .we-block-selected{outline:2px dashed #555;outline-offset:-3px}
+#mystery-wireframe-review #wr-phone .we-has-comment{border-bottom:2px dotted #555}
+#mystery-wireframe-review #we-editor-panel{margin-top:12px;padding-top:12px;border-top:1px solid #bbb;font-size:12px;display:flex;flex-direction:column;gap:10px}
+#mystery-wireframe-review .we-panel-title{font-size:14px;font-weight:600}
+#mystery-wireframe-review .we-selected-label{padding:8px;background:#eee;overflow-wrap:anywhere}
+#mystery-wireframe-review .we-actions{display:flex;gap:5px;flex-wrap:wrap}
+#mystery-wireframe-review #we-editor-panel label{display:block}
+#mystery-wireframe-review #we-editor-panel textarea,#mystery-wireframe-review #we-editor-panel input[type=range]{width:100%;margin-top:5px}
+#mystery-wireframe-review #we-editor-panel textarea{font:inherit;padding:8px;line-height:1.6;border:1px solid #aaa;border-radius:3px;background:#fff;color:#222;resize:vertical}
+#mystery-wireframe-review .we-comment{padding:9px 0;border-bottom:1px solid #ccc;line-height:1.6;overflow-wrap:anywhere}
+#mystery-wireframe-review .we-comment small{display:block;color:#666;font-size:11px}
+#mystery-wireframe-review .we-comment p{margin:5px 0}
+#mystery-wireframe-review .we-comment button{font-size:11px;padding:4px 7px;min-height:32px}
+#mystery-wireframe-review .we-empty{font-size:12px;color:#666}
+#mystery-wireframe-review .we-scope{border:0;margin:0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+#mystery-wireframe-review .we-scope legend{margin-bottom:5px}
+#mystery-wireframe-review .we-show-resolved{font-size:12px}
+#mystery-wireframe-review #we-comment-error{font-size:12px;font-weight:600}
+#mystery-wireframe-review[data-editor-mode="edit"] .wr-inspector>.wr-inspector-block,#mystery-wireframe-review[data-editor-mode="comment"] .wr-inspector>.wr-inspector-block,#mystery-wireframe-review[data-editor-mode="edit"] #wr-priorities,#mystery-wireframe-review[data-editor-mode="comment"] #wr-priorities,#mystery-wireframe-review[data-editor-mode="edit"] #wr-review-count,#mystery-wireframe-review[data-editor-mode="comment"] #wr-review-count{display:none}
+@media(max-width:620px){body{padding:12px}#mystery-wireframe-review .we-save{margin-left:0}}

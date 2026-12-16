@@ -1,0 +1,13 @@
+{
+  "id": "13",
+  "name": "现场藏匿",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/13.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-07bad1cc-8c96-46cf-9648-49f0772df7b3.png",
+  "prompt_path": "visual/prompts/cards-v01/13.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

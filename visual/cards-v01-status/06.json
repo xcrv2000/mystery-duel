@@ -1,0 +1,13 @@
+{
+  "id": "06",
+  "name": "伪造死亡时间",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/06.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-d856bdfb-fc03-4143-a8d3-5b7da7d4780a.png",
+  "prompt_path": "visual/prompts/cards-v01/06.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+  ]
+}

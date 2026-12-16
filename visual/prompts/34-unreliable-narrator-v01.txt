@@ -1,0 +1,25 @@
+Create ONE original premium game card concept, portrait 2:3 composition, flat front-facing artwork that fills the image; no mockup environment, no table, no hand holding the card, no perspective tilt. Target portrait 1024 x 1536. This is a visual direction and layout exploration for an original Chinese mobile card game about mystery novelists.
+
+USER'S ART DIRECTION:
+Exaggerated angular polygonal shapes, high saturation, audacious black/white/red graphic layouts inspired by Persona 5 Royal and Danganronpa, mixed with Soviet Constructivist diagonals, wedges, circles, and graphic mass. For character treatment, use the irreverent geometric cartoon energy and comic exaggeration of Panty & Stocking with Garterbelt and The Powerpuff Girls. Entirely original character and composition. Render as crisp bold 2D cartoon drawing, thick black contour, large flat cel-colored shapes, sharp edges, sparse halftone texture, graphic poster sophistication. Not realistic, not painterly, not generic detailed anime. This is black comedy, theatrical and funny, NOT horror.
+
+WORLD:
+22nd-century adults are roleplaying as 18th-century detectives and mystery novelists. Visibly combine eighteenth-century frock coat, absurd angular powdered wig, jabot, waistcoat and buckled shoes with a small cybernetic wrist, holographic manuscript and a glowing monocle. Future tech integrated into old theatrical costume. No Victorian deerstalker hat, no trenchcoat detective cliché.
+
+EXACT CARD LAYOUT:
+The single card is an upright tall rectangle with subtly clipped polygonal corners, a bold black edge and a narrow warm-white inset line. LEFT 25% is a black information spine running top to bottom. RIGHT 75% is ONE continuous full-height illustration with background reaching its top and bottom, not a boxed small thumbnail. The illustration must remain visually legible and distinct from the spine.
+At TOP LEFT, inside the spine, set the EXACT Chinese title 不可靠叙述者 as six large warm-white bold sans-serif characters in ONE VERTICAL column, each Chinese glyph upright, reading top to bottom:
+不
+可
+靠
+叙
+述
+者
+Keep generous clear space around the title. Do not put the title across the top.
+At BOTTOM LEFT, entirely INSIDE the card and INSIDE the information spine, create three consistent ribbon/bookmark units vertically stacked, each with a small V-notch at its bottom or a clipped bookmark tail, with a black geometric icon and exact upright horizontal two-character Chinese label. Top bookmark BLUE #467DFF with connected-node icon and label 推理. Middle bookmark PURPLE #B06AFF with angular profile icon and label 心理. Bottom bookmark ORANGE #FF983D with quotation-mark icon and label 语用. These are the ONLY supported qualities. All three bookmarks fit within the card boundary, with regular spacing; none dangle outside or cover the artwork. Keep them equally sized. Colors, icons and labels should be legible.
+This is a NORMAL-state sample. No blood-state seal, no rules, no effect text, no costs, no rarity stars, no card numbers, no captions, no extra words, no logo.
+
+RIGHT-SIDE ILLUSTRATION, CARD THEME 'UNRELIABLE NARRATOR':
+One original adult futuristic aristocratic novelist, exaggerated angular head, large expressive eyes, smug toothy grin, tiny dramatic body in an elaborate black-and-ivory frock coat with red geometric lining and a ridiculous sculptural white wig. They pompously present a luminous feather-shaped digital quill and a floating torn manuscript; the other hand hides crossed fingers behind their back, visibly betraying the lie. Their projected shadow splits into two contradictory cut-paper silhouettes on angular background panels, suggesting that their telling cannot be trusted. A small holographic monocle and articulated wrist clearly reveal the future underneath the old costume. Focus on the liar's theatrical expression, costume silhouette, quill and crossed fingers. Witty, cocky, absurd. No borrowed franchise characters or mascots.
+Composition energetic and diagonal within the illustration area while the information spine remains orderly. Big red wedge, electric-cyan circular stage light, warm-ivory cut-paper manuscript forms, strong black negative shapes. Main palette black #111116, warm white #FFF8E8, saturated red #FF334B, electric cyan #25DCE3. Avoid a rainbow background; reserve blue, purple and orange mainly for the bookmarks. Character strongly readable at thumbnail size. Crisp graphic screen-print feeling with subtle limited halftone, no grunge covering text, no gradients, no soft shadows, no photographic materials.
+The result should feel like a coherent designed card, with typography and quality bookmarks on the left and spectacular original illustration occupying the whole right side.

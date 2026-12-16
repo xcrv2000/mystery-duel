@@ -1,0 +1,13 @@
+{
+  "id": "35",
+  "name": "叙述中的身份误认",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/35.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-e10477b4-6bcf-4fa4-b015-42369cd0013e.png",
+  "prompt_path": "visual/prompts/cards-v01/35.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+  ]
+}

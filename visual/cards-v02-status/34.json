@@ -1,0 +1,13 @@
+{
+  "id": "34",
+  "name": "不可靠叙述者",
+  "comments": [
+    21,
+    22
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-d191b937-2710-4902-bbfc-e18c5e710ae5.png",
+  "art_path": "visual/assets/cards/art-v02/34-refined.png",
+  "prompt_path": "visual/prompts/cards-v02/34-refine.txt",
+  "refinement_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-1c882992-7ed6-4b74-ae37-c3d664642dd6.png"
+}

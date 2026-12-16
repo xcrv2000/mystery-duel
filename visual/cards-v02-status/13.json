@@ -1,0 +1,11 @@
+{
+  "id": "13",
+  "name": "现场藏匿",
+  "comments": [
+    10
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-fd7c45db-293c-4bef-bda7-9ea12a52ba63.png",
+  "art_path": "visual/assets/cards/art-v02/13.png",
+  "prompt_path": "visual/prompts/cards-v02/13.txt"
+}

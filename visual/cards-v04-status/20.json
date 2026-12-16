@@ -1,0 +1,16 @@
+{
+  "id": "20",
+  "name": "掩盖真正死因",
+  "comments": [
+    11
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-0a164118-3b81-4107-8644-eba0242e53d7.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/20.png",
+  "art_path": "visual/assets/cards/art-v04/20-refined.png",
+  "prompt_path": "visual/prompts/cards-v04/20-refine.txt",
+  "refinement_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-c9fef6fb-1bd6-4013-887b-c0d92b97be3f.png",
+  "refinement_target": "visual/assets/cards/art-v04/20.png",
+  "final_art_path": "visual/assets/cards/art-v04/20-refined.png",
+  "final_prompt_path": "visual/prompts/cards-v04/20-refine.txt"
+}

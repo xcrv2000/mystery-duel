@@ -1,0 +1,12 @@
+{
+  "id": "22",
+  "name": "伪造证据",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/22.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-a01807fc-633a-4439-a98e-343d234587a1.png",
+  "prompt_path": "visual/prompts/cards-v01/22.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

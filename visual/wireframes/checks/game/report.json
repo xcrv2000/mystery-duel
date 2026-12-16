@@ -1,0 +1,511 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "description": "long Chinese notes survive streaming"
+    },
+    {
+      "ok": true,
+      "description": "locked before the first achievement visit"
+    },
+    {
+      "ok": true,
+      "description": "unearned patterns are unavailable"
+    },
+    {
+      "ok": true,
+      "description": "complete review picker"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · welcome"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · home"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · profile"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · join"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · updates"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · achievements"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · decks"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · editor"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · library"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · import"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · export"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · cardbacks"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · room"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · roomdeck"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · prepare"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · deckpreview"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · setup"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · setupwait"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · battle"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · waiting"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · target"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · investigation"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · support"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · resolution"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · tricktarget"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · card"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · scene"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · grave"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · effectpick"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · effectorder"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · effectmove"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · menu"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · rules"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · surrender"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · reconnect"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · eliminated"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · spectator"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · result"
+    },
+    {
+      "ok": true,
+      "description": "A+ screen, card assets, hidden cards and anchors · messages"
+    },
+    {
+      "ok": true,
+      "description": "newest release first"
+    },
+    {
+      "ok": true,
+      "description": "only the visit reward unlocks"
+    },
+    {
+      "ok": true,
+      "description": "blood row at bottom of collection"
+    },
+    {
+      "ok": true,
+      "description": "retain scroll and update row · version to normal"
+    },
+    {
+      "ok": true,
+      "description": "retain scroll and update row · minus to normal"
+    },
+    {
+      "ok": true,
+      "description": "retain scroll and update row · minus to none"
+    },
+    {
+      "ok": true,
+      "description": "retain scroll and update row · plus to normal"
+    },
+    {
+      "ok": true,
+      "description": "retain scroll and update row · version to blood"
+    },
+    {
+      "ok": true,
+      "description": "restore scroll after detail"
+    },
+    {
+      "ok": true,
+      "description": "grave image opens its own detail"
+    },
+    {
+      "ok": true,
+      "description": "detail returns to grave"
+    },
+    {
+      "ok": true,
+      "description": "actual elimination preserves the original scene and hand instance keys"
+    },
+    {
+      "ok": true,
+      "description": "hand details are read-only after elimination"
+    },
+    {
+      "ok": true,
+      "description": "own pile opens full scene in spectator view"
+    },
+    {
+      "ok": true,
+      "description": "spectating another opponent does not move the lower half of the table"
+    },
+    {
+      "ok": true,
+      "description": "larger intact card faces and overlapping stacks · 320"
+    },
+    {
+      "ok": true,
+      "description": "direct hit on a hidden stack opens D02 · 320"
+    },
+    {
+      "ok": true,
+      "description": "four fully spread, six folded · 320"
+    },
+    {
+      "ok": true,
+      "description": "trick cue leaves own table free · 320"
+    },
+    {
+      "ok": true,
+      "description": "fixed action positions and single effect · 320"
+    },
+    {
+      "ok": true,
+      "description": "preview leaves the card in play unchanged · 320"
+    },
+    {
+      "ok": true,
+      "description": "action instructions and stable confirmation · 320"
+    },
+    {
+      "ok": true,
+      "description": "standalone scene has a fresh backdrop · 320"
+    },
+    {
+      "ok": true,
+      "description": "larger intact card faces and overlapping stacks · 360"
+    },
+    {
+      "ok": true,
+      "description": "direct hit on a hidden stack opens D02 · 360"
+    },
+    {
+      "ok": true,
+      "description": "four fully spread, six folded · 360"
+    },
+    {
+      "ok": true,
+      "description": "trick cue leaves own table free · 360"
+    },
+    {
+      "ok": true,
+      "description": "fixed action positions and single effect · 360"
+    },
+    {
+      "ok": true,
+      "description": "preview leaves the card in play unchanged · 360"
+    },
+    {
+      "ok": true,
+      "description": "action instructions and stable confirmation · 360"
+    },
+    {
+      "ok": true,
+      "description": "standalone scene has a fresh backdrop · 360"
+    },
+    {
+      "ok": true,
+      "description": "larger intact card faces and overlapping stacks · 390"
+    },
+    {
+      "ok": true,
+      "description": "direct hit on a hidden stack opens D02 · 390"
+    },
+    {
+      "ok": true,
+      "description": "four fully spread, six folded · 390"
+    },
+    {
+      "ok": true,
+      "description": "trick cue leaves own table free · 390"
+    },
+    {
+      "ok": true,
+      "description": "fixed action positions and single effect · 390"
+    },
+    {
+      "ok": true,
+      "description": "preview leaves the card in play unchanged · 390"
+    },
+    {
+      "ok": true,
+      "description": "action instructions and stable confirmation · 390"
+    },
+    {
+      "ok": true,
+      "description": "standalone scene has a fresh backdrop · 390"
+    },
+    {
+      "ok": true,
+      "description": "larger intact card faces and overlapping stacks · 1024"
+    },
+    {
+      "ok": true,
+      "description": "direct hit on a hidden stack opens D02 · 1024"
+    },
+    {
+      "ok": true,
+      "description": "four fully spread, six folded · 1024"
+    },
+    {
+      "ok": true,
+      "description": "trick cue leaves own table free · 1024"
+    },
+    {
+      "ok": true,
+      "description": "fixed action positions and single effect · 1024"
+    },
+    {
+      "ok": true,
+      "description": "preview leaves the card in play unchanged · 1024"
+    },
+    {
+      "ok": true,
+      "description": "action instructions and stable confirmation · 1024"
+    },
+    {
+      "ok": true,
+      "description": "standalone scene has a fresh backdrop · 1024"
+    },
+    {
+      "ok": true,
+      "description": "search result image can be annotated"
+    },
+    {
+      "ok": true,
+      "description": "media note persisted on its target"
+    },
+    {
+      "ok": true,
+      "description": "same page in wire view"
+    },
+    {
+      "ok": true,
+      "description": "return from wire to A+"
+    },
+    {
+      "ok": true,
+      "description": "library previews every card in blood mode"
+    },
+    {
+      "ok": true,
+      "description": "blood tint changes the original title edge"
+    },
+    {
+      "ok": true,
+      "description": "blood preview has a red metadata badge and a clean title"
+    },
+    {
+      "ok": true,
+      "description": "normal preview returns to the original face"
+    },
+    {
+      "ok": true,
+      "description": "library returns to the original card image"
+    },
+    {
+      "ok": true,
+      "description": "deck builder distinguishes normal and blood faces"
+    },
+    {
+      "ok": true,
+      "description": "hand uses the tint without a corner blood flag"
+    },
+    {
+      "ok": true,
+      "description": "comparing normal rules does not change the actual blood card"
+    },
+    {
+      "ok": true,
+      "description": "placed cards carry the blood tint without leaking hidden opponent cards"
+    },
+    {
+      "ok": true,
+      "description": "scene details put blood below qualities in the metadata row"
+    },
+    {
+      "ok": true,
+      "description": "the blood card keeps its tint and badge in the grave"
+    },
+    {
+      "ok": true,
+      "description": "blood metadata fits the narrow dialog"
+    },
+    {
+      "ok": true,
+      "description": "known cards show their face and qualities while unrevealed cards stay hidden"
+    },
+    {
+      "ok": true,
+      "description": "known face opens its matching detailed card"
+    },
+    {
+      "ok": true,
+      "description": "remembered scene survives return from detail"
+    },
+    {
+      "ok": true,
+      "description": "all own scene cards include qualities below the name"
+    },
+    {
+      "ok": true,
+      "description": "both investigation projections show their own qualities"
+    },
+    {
+      "ok": true,
+      "description": "rearrangement card labels include quality icons"
+    },
+    {
+      "ok": true,
+      "description": "opponent starts with three scene, hand and deck counters"
+    },
+    {
+      "ok": true,
+      "description": "solving a scene updates both its remaining count and the stolen deck cards"
+    },
+    {
+      "ok": true,
+      "description": "setup shows original card faces without extra card-name text"
+    },
+    {
+      "ok": true,
+      "description": "hand keeps ownership labels over the wider card"
+    },
+    {
+      "ok": true,
+      "description": "three opponent counters fit without overlapping other controls · 320"
+    },
+    {
+      "ok": true,
+      "description": "three opponent counters fit without overlapping other controls · 390"
+    },
+    {
+      "ok": true,
+      "description": "three opponent counters fit without overlapping other controls · 1024"
+    },
+    {
+      "ok": true,
+      "description": "cancel is non-destructive"
+    },
+    {
+      "ok": true,
+      "description": "only the requested deck is removed"
+    },
+    {
+      "ok": true,
+      "description": "empty deck list and unlocked reward persisted"
+    },
+    {
+      "ok": true,
+      "description": "no default decks resurrect on reload"
+    },
+    {
+      "ok": true,
+      "description": "no ready state without a deck"
+    },
+    {
+      "ok": true,
+      "description": "unlocks persist and empty collection has a way back"
+    },
+    {
+      "ok": true,
+      "description": "no browser errors"
+    }
+  ],
+  "errors": [
+    "TypeError: Cannot set properties of null (setting 'textContent')\n    at status (http://127.0.0.1:60867/workspace-editor-v05.js:23:54)\n    at http://127.0.0.1:60867/workspace-editor-v05.js:24:669"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797286983881,
+  "text": {
+    "home": {},
+    "battle": {},
+    "target": {},
+    "scene": {},
+    "support": {},
+    "spectator": {},
+    "effectmove": {},
+    "setup": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "target": {},
+    "scene": {},
+    "support": {},
+    "spectator": {},
+    "effectmove": {},
+    "setup": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "选择佐证",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "support"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "10",
+  "name": "因果错置",
+  "comments": [
+    2
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-61b8bbd9-a73c-4f85-8d81-2df654aa09af.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/10.png",
+  "art_path": "visual/assets/cards/art-v03/10-refined.png",
+  "prompt_path": "visual/prompts/cards-v03/10-refine.txt",
+  "refinement_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-2e546ca5-ac46-4b86-a695-e9172e136958.png"
+}

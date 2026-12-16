@@ -1,0 +1,14 @@
+{
+  "id": "24",
+  "name": "证词误导",
+  "comments": [
+    14
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-27fcd0d8-3cf4-45a8-b5eb-41adb91a0bc2.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/24.png",
+  "art_path": "visual/assets/cards/art-v04/24.png",
+  "prompt_path": "visual/prompts/cards-v04/24.txt",
+  "final_art_path": "visual/assets/cards/art-v04/24.png",
+  "final_prompt_path": "visual/prompts/cards-v04/24.txt"
+}

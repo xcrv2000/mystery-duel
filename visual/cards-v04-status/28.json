@@ -1,0 +1,14 @@
+{
+  "id": "28",
+  "name": "伪装连环案件",
+  "comments": [
+    16
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-e1cf90cc-b62c-4ad6-8234-04aec25f8d8b.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/28.png",
+  "art_path": "visual/assets/cards/art-v04/28.png",
+  "prompt_path": "visual/prompts/cards-v04/28.txt",
+  "final_art_path": "visual/assets/cards/art-v04/28.png",
+  "final_prompt_path": "visual/prompts/cards-v04/28.txt"
+}

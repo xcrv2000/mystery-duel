@@ -1,0 +1,19 @@
+{
+  "name": "mystery-duel",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "description": "推理小说家的对决 · 单人版与联机房间",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xcrv2000/mystery-duel.git"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test --test-isolation=none test/rules.test.mjs test/tutorial.test.mjs test/online.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

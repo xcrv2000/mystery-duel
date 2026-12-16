@@ -1,0 +1,1476 @@
+{
+  "version": 4,
+  "date": "2026-12-13",
+  "scope": "38 shared card faces without blood/normal variants",
+  "cards": [
+    {
+      "name": "身份替换",
+      "qualities": [
+        "观察",
+        "推理"
+      ],
+      "explanation": "利用冒名、替身或身份对调，使人物的行动与真实身份错配。",
+      "id": "01",
+      "cast": [
+        "c03",
+        "c01"
+      ],
+      "event": "两次落款的邀请函",
+      "scene": "At the manor's angular red-and-ivory writing desk, Jin Xi in his purple tailcoat mischievously holds Chunbai Guozao's removable white curled wig and a thin cyan faceplate in front of himself, while the REAL white-curled author beside him snatches an invitation back. The crossed reflection swaps their formal portrait medallions. Make the identity exchange instantly clear, two distinct adults, one decisive moment, paper invitation and switched silhouette central.",
+      "art_path": "visual/assets/cards/art-v04/01.png",
+      "card_path": "visual/assets/cards/deck-v04/01-身份替换.png",
+      "svg_path": "visual/assets/cards/deck-v04/01-身份替换.svg",
+      "prompt_path": "visual/prompts/cards-v04/01.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/01.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the foreground WHITE-CURLED WOMAN'S BENT ARM GRIPPING THE UPPER EDGE OF THE INVITATION (image-right person, hand around x620 y900, cyan wrist around x745 y970). Her sleeve currently does not trace convincingly to her shoulder. Rebuild it as one continuous arm: upper arm descends from her shoulder under the image-right coat lapel to a clearly placed elbow beside her lower ribs; forearm bends up-left across her front to the existing cyan wrist cuff and invitation-gripping hand. Match upper-arm and forearm lengths to this stylized adult, with a real elbow turn and correctly rotated cuff. The hand must grip paper naturally with distinct thumb/fingers, not emerge from the vest or an isolated cuff. Keep her other arm hidden if already hidden; do not add a new hand. Preserve both upper oval portraits EXACTLY, including their exchanged hair and corrected eye. Preserve Jin Xi, the held wig, mask, invitation and cyan quill.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/01.png",
+        "card_path": "visual/assets/cards/deck-v01/01-身份替换.png",
+        "svg_path": "visual/assets/cards/deck-v01/01-身份替换.svg",
+        "prompt_path": "visual/prompts/cards-v01/01.txt"
+      },
+      "review_comments": [
+        1
+      ],
+      "revision_notes": [
+        "两幅画框内人物交换发型与发色，主场景二人保持原样。",
+        "修正上方右侧白色卷发画像的眼部结构。保留此前互换的发型与发色。",
+        "修正纯白聒噪抓邀请函手臂的肩—肘—腕连接。"
+      ],
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/01.png",
+          "card_path": "visual/assets/cards/deck-v02/01-身份替换.png",
+          "svg_path": "visual/assets/cards/deck-v02/01-身份替换.svg",
+          "prompt_path": "visual/prompts/cards-v02/01.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/01.png",
+          "card_path": "visual/assets/cards/deck-v03/01-身份替换.png",
+          "svg_path": "visual/assets/cards/deck-v03/01-身份替换.svg",
+          "prompt_path": "visual/prompts/cards-v03/01.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v03": [
+        1
+      ],
+      "review_comments_v04": [
+        2
+      ]
+    },
+    {
+      "name": "虚构或隐去人物",
+      "qualities": [
+        "推理",
+        "语用"
+      ],
+      "explanation": "虚构不存在的人物或隐去实际在场者，使侦探或读者误判参与人数。",
+      "id": "02",
+      "cast": [
+        "c03",
+        "c01"
+      ],
+      "event": "三把椅子，四位来宾",
+      "scene": "Three banquet chairs form a strong diagonal. Two real guests are present: purple-coated Jin Xi theatrically points to an empty chair occupied only by a floating hat and a flickering cyan person-shaped projection; white-curled Chunbai pompously introduces the nonexistent guest. A real shoe and glove peek from behind the projection panel, hinting at the concealed participant. Funny self-confident staging.",
+      "art_path": "visual/assets/cards/art-v04/02.png",
+      "card_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.png",
+      "svg_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.svg",
+      "prompt_path": "visual/prompts/cards-v04/02.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/02.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nTWO LOCAL REGIONS.\n1) The white-curled woman in the upper half has an extra arm/hand. DELETE the entire far-right outstretched open hand, its large three-diamond ivory cuff and the black sleeve branch reaching toward the image-right window (roughly x650-900 y260-410). Reconstruct the purple arch/window behind. KEEP the central hand holding the cyan quill and its own continuous forearm. Keep the other real arm resting beside her torso. She has exactly TWO arms, with NO branching wrist.\n2) Reconstruct only the lower-left purple actor Jin Xi's pelvis and legs beneath his waist. He is in a low, forward-leaning crouch/lunge, not seated on an invisible chair. Show one compact pelvis below the waistcoat, two black knee-breeches thighs starting from its two hip sockets, one forward bent knee leading into the existing ivory stocking and black buckled foreground shoe. The far leg can be mostly occluded behind the coat, but must join that SAME pelvis. Separate purple coat tails from pants and thighs; no knee or leg growing from an elbow/coat flap. Preserve his face and his TWO existing mask/presentation hands, the three chairs, holographic guest and concealed guest's hand/shoe.\n",
+      "art_alignment": "xMinYMid",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/02.png",
+          "card_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.png",
+          "svg_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.svg",
+          "prompt_path": "visual/prompts/cards-v01/02.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        1,
+        3
+      ],
+      "revision_notes": [
+        "删除纯白聒噪伸向画面右外侧的多余手臂；修正金袭的骨盆与腿部连接。"
+      ]
+    },
+    {
+      "name": "尸体身份伪装",
+      "qualities": [
+        "观察",
+        "推理",
+        "科学"
+      ],
+      "explanation": "利用认尸困难、替尸或尸块错配，让死者身份或死亡人数被认错。",
+      "id": "03",
+      "cast": [
+        "c03",
+        "c04"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "In an ivory examination alcove, comic apparent victim Jin Xi lies stiff as a flat theatrical cutout under a sheet, with his recognizable purple cuff and black-purple hair visible. Cheerful adult Mi Xiaoluo swaps two large geometric portrait medallions on the sheet and specimen stand; mismatched glove/shoe clues betray the false identity. Keep the body intact, humorous and bloodless, no anatomical detail.",
+      "art_path": "visual/assets/cards/art-v02/03.png",
+      "card_path": "visual/assets/cards/deck-v02/03-尸体身份伪装.png",
+      "svg_path": "visual/assets/cards/deck-v02/03-尸体身份伪装.svg",
+      "prompt_path": "visual/prompts/cards-v02/03.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/03.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nApply THREE coordinated costume corrections in the original scene.\n1) Mi Xiaoluo, the standing aubergine-bunned woman with hexagonal glasses at the LEFT, now wears Jin Xi's pair of ivory-white fitted formal gloves with the distinctive purple-diamond cuff detail. BOTH of her visible hands (holding the upper portrait and touching the lower portrait) must be visibly gloved, with a correct thumb and four fingers and properly connected wrists.\n2) Reclining apparent victim Jin Xi removes BOTH gloves: the two hands lying ON the sheet must BOTH be bare pale warm skin, one on each sleeve, with natural fingers and coherent wrists. No black hand and no white glove remain on him. His purple costume and face stay the same.\n3) Jin Xi's TWO shoes at the bottom change to Mi Xiaoluo's matching black, rounded-toe, low-heeled buckle shoes with small gold square buckles. Use reference 2 for Mi's shoe design and reference 3 for Jin's gloves. Keep his own stockings and trousers. The shoes must match each other, have plausible ankle connections and BOTH remain readable near the bottom center-left, rather than being clipped by the edge. Preserve the swap-medallion story and the overall layout. Do not put gloves on the portraits or change faces.",
+      "art_alignment": "xMaxYMid",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/03.png",
+        "card_path": "visual/assets/cards/deck-v01/03-尸体身份伪装.png",
+        "svg_path": "visual/assets/cards/deck-v01/03-尸体身份伪装.svg",
+        "prompt_path": "visual/prompts/cards-v01/03.txt"
+      },
+      "review_comments": [
+        2,
+        3,
+        4
+      ],
+      "revision_notes": [
+        "米小洛戴金袭的手套。",
+        "金袭双手脱掉手套，露出自然肤色。",
+        "金袭改穿米小洛款式的低跟黑色方扣鞋。"
+      ]
+    },
+    {
+      "name": "假死与假活",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "把活人伪装成死者，或制造死者仍然活着的迹象，使嫌疑范围或死亡时间判断出错。",
+      "id": "04",
+      "cast": [
+        "c03",
+        "c06"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "Jin Xi in purple coat dramatically plays dead on a chaise with X-shaped CLOSED eyes, while one hand secretly operates a bright cyan holographic duplicate of himself that bows behind the chaise. Pink-haired reporter Wenren Xing raises her trumpet-lens camera, delighted. One eyelid on the apparently dead actor cracks open. Clearly distinguish real reclining actor from translucent projection.",
+      "art_path": "visual/assets/cards/art-v01/04.png",
+      "card_path": "visual/assets/cards/deck-v01/04-假死与假活.png",
+      "svg_path": "visual/assets/cards/deck-v01/04-假死与假活.svg",
+      "prompt_path": "visual/prompts/cards-v01/04.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 假死与假活\nSTORY EVENT (DO NOT PRINT): 一具尸体，三种解释\nCHARACTERS: 金袭 (c03): 黑色勾状侧分与紫发束; 左眼下黑菱形痣; 紫色长燕尾外套; 细长四肢; 独立拿在手中的电青全息脸谱\n闻人行 (c06): 亮粉侧高马尾与闪电额发; 小角帽与几何雀斑; 粉黑短骑装与电青内衬; 斜挎印刷包与长袜方扣靴; 喇叭镜头相机与漂浮方形取景框\nEXACT SCENE:\nJin Xi in purple coat dramatically plays dead on a chaise with X-shaped CLOSED eyes, while one hand secretly operates a bright cyan holographic duplicate of himself that bows behind the chaise. Pink-haired reporter Wenren Xing raises her trumpet-lens camera, delighted. One eyelid on the apparently dead actor cracks open. Clearly distinguish real reclining actor from translucent projection."
+    },
+    {
+      "name": "被排除的凶手",
+      "qualities": [
+        "推理",
+        "心理"
+      ],
+      "explanation": "利用身份、年龄或表面能力等理由，让真正凶手提前退出嫌疑范围。",
+      "id": "05",
+      "cast": [
+        "c01",
+        "c03"
+      ],
+      "event": "三把椅子，四位来宾",
+      "scene": "White-curled Chunbai points the accusing spotlight away from an apparently harmless purple-coated Jin Xi seated beneath a grand ceremonial portrait medallion. He politely smiles with hands folded in front, while behind his chair a hidden cyberglove quietly operates the incriminating mechanism. Dramatic ironic contrast between trusted guest and guilty action, no weapon injury.",
+      "art_path": "visual/assets/cards/art-v01/05.png",
+      "card_path": "visual/assets/cards/deck-v01/05-被排除的凶手.png",
+      "svg_path": "visual/assets/cards/deck-v01/05-被排除的凶手.svg",
+      "prompt_path": "visual/prompts/cards-v01/05.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 被排除的凶手\nSTORY EVENT (DO NOT PRINT): 三把椅子，四位来宾\nCHARACTERS: 纯白聒噪 (c01): 象牙白方卷假发; 红色细眼与眼下美人痣; 黑白猩红长外套; 红色多边形胸针; 电青数码羽毛笔与圆形单片镜\n金袭 (c03): 黑色勾状侧分与紫发束; 左眼下黑菱形痣; 紫色长燕尾外套; 细长四肢; 独立拿在手中的电青全息脸谱\nEXACT SCENE:\nWhite-curled Chunbai points the accusing spotlight away from an apparently harmless purple-coated Jin Xi seated beneath a grand ceremonial portrait medallion. He politely smiles with hands folded in front, while behind his chair a hidden cyberglove quietly operates the incriminating mechanism. Dramatic ironic contrast between trusted guest and guilty action, no weapon injury."
+    },
+    {
+      "name": "伪造死亡时间",
+      "qualities": [
+        "重建",
+        "科学"
+      ],
+      "explanation": "利用尸体现象或毒物起效的时间差，使推定死亡时间偏离实际时刻。",
+      "id": "06",
+      "cast": [
+        "c02",
+        "c04"
+      ],
+      "event": "永远准点的下午茶",
+      "scene": "Stern stocky Boxi, navy coat and orange waistcoat, studies a large clock projection beside a bloodless cartoon victim silhouette reclining in the tea room. Mi Xiaoluo discreetly moves a small temperature-controlled tea warmer next to the silhouette's wrist while its cyan time halo jumps between two positions. Big disagreement between clock and apparent bodily evidence; keep the science abstract, no numbers or formulas.",
+      "art_path": "visual/assets/cards/art-v01/06.png",
+      "card_path": "visual/assets/cards/deck-v01/06-伪造死亡时间.png",
+      "svg_path": "visual/assets/cards/deck-v01/06-伪造死亡时间.svg",
+      "prompt_path": "visual/prompts/cards-v01/06.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 伪造死亡时间\nSTORY EVENT (DO NOT PRINT): 永远准点的下午茶\nCHARACTERS: 波西 (c02): 深棕肤色与方下巴; 小块黑胡子; 带橙色帽羽的海军蓝角帽; 橙色马甲与蓝色长外套; 圆形计时器与机械前臂 ; 严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。\n米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\nEXACT SCENE:\nStern stocky Boxi, navy coat and orange waistcoat, studies a large clock projection beside a bloodless cartoon victim silhouette reclining in the tea room. Mi Xiaoluo discreetly moves a small temperature-controlled tea warmer next to the silhouette's wrist while its cyan time halo jumps between two positions. Big disagreement between clock and apparent bodily evidence; keep the science abstract, no numbers or formulas."
+    },
+    {
+      "name": "伪造案发时刻",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "利用错误报时或伪造的案发声响，把证人的案发时间判断引向错误时刻。",
+      "id": "07",
+      "cast": [
+        "c02",
+        "c06"
+      ],
+      "event": "永远准点的下午茶",
+      "scene": "Boxi meticulously points at a wall clock at the precise instant a hidden cyan sound projector inside a speaking trumpet produces a huge angular sound burst behind a curtain. Wenren Xing whips her pink ponytail toward the wrong doorway with camera raised. Two clock-hand silhouettes disagree, demonstrating a staged moment rather than a real attack. Powerful diagonal composition.",
+      "art_path": "visual/assets/cards/art-v01/07.png",
+      "card_path": "visual/assets/cards/deck-v01/07-伪造案发时刻.png",
+      "svg_path": "visual/assets/cards/deck-v01/07-伪造案发时刻.svg",
+      "prompt_path": "visual/prompts/cards-v01/07.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 伪造案发时刻\nSTORY EVENT (DO NOT PRINT): 永远准点的下午茶\nCHARACTERS: 波西 (c02): 深棕肤色与方下巴; 小块黑胡子; 带橙色帽羽的海军蓝角帽; 橙色马甲与蓝色长外套; 圆形计时器与机械前臂 ; 严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。\n闻人行 (c06): 亮粉侧高马尾与闪电额发; 小角帽与几何雀斑; 粉黑短骑装与电青内衬; 斜挎印刷包与长袜方扣靴; 喇叭镜头相机与漂浮方形取景框\nEXACT SCENE:\nBoxi meticulously points at a wall clock at the precise instant a hidden cyan sound projector inside a speaking trumpet produces a huge angular sound burst behind a curtain. Wenren Xing whips her pink ponytail toward the wrong doorway with camera raised. Two clock-hand silhouettes disagree, demonstrating a staged moment rather than a real attack. Powerful diagonal composition."
+    },
+    {
+      "name": "视听错认",
+      "qualities": [
+        "观察",
+        "重建",
+        "科学"
+      ],
+      "explanation": "借助录音、镜像或声源错觉，使证人误判人物、行动或声音所处的位置与时间。",
+      "id": "08",
+      "cast": [
+        "c03",
+        "c06"
+      ],
+      "event": "三把椅子，四位来宾",
+      "scene": "At a geometric mirrored salon, the REAL purple-coated Jin Xi peeks safely from behind an angled mirror while his projected silhouette appears at a distant doorway. Wenren Xing points her camera toward that false figure as luminous angular sound waves emerge from a different location. Mirror planes and sound arrows guide the viewer into the same mistaken conclusion, no lettering.",
+      "art_path": "visual/assets/cards/art-v04/08.png",
+      "card_path": "visual/assets/cards/deck-v04/08-视听错认.png",
+      "svg_path": "visual/assets/cards/deck-v04/08-视听错认.svg",
+      "prompt_path": "visual/prompts/cards-v04/08.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/08.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the LOWER-RIGHT purple actor's FACE-TOUCHING ARM (the finger held beside his cheek on image-right). Keep his finger-to-cheek expression, but rebuild the visible wrist, forearm, elbow and sleeve: start at his image-right shoulder beneath the purple lapel, upper arm descends beside his ribs to a visible elbow near lower-right waist level, forearm then bends up-left to the wrist, with a relaxed hand and index finger beside the cheek. The forearm must not rotate impossibly backwards or sprout from the chest. Use one clear bend with the two segments of believable relative length. Preserve his other hand holding the cyan mask and its cyan cuff, so he has exactly TWO hands. Keep the mirror/reflection, reporter, camera, three chairs, projected silhouette and cyan sound path unchanged.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/08.png",
+          "card_path": "visual/assets/cards/deck-v01/08-视听错认.png",
+          "svg_path": "visual/assets/cards/deck-v01/08-视听错认.svg",
+          "prompt_path": "visual/prompts/cards-v01/08.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        8
+      ],
+      "revision_notes": [
+        "修正金袭贴近脸颊的手臂小臂角度与腕肘衔接。"
+      ]
+    },
+    {
+      "name": "发现时作案",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "在发现、检查或救助的过程中行凶或补造现场，使事后状态被误认成发现前的事实。",
+      "id": "09",
+      "cast": [
+        "c06",
+        "c01"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Pink-haired Wenren Xing discovers a theatrical collapsed figure on the floor and loudly raises her camera to document it. Behind her, white-curled Chunbai pretends to gasp while a small concealed wrist arm quietly inserts a portrait medallion into the scene AFTER discovery. The little covert action is the focus, hilarious overacted faces, bloodless scene.",
+      "art_path": "visual/assets/cards/art-v02/09.png",
+      "card_path": "visual/assets/cards/deck-v02/09-发现时作案.png",
+      "svg_path": "visual/assets/cards/deck-v02/09-发现时作案.svg",
+      "prompt_path": "visual/prompts/cards-v02/09.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/09.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nThe covert articulated mechanical arm emerging from Chunbai Guozao's sleeve at MID-RIGHT currently ends in a flesh-like human hand gripping the evidence medallion. Replace ONLY that terminal hand and its wrist with an unmistakable INDUSTRIAL ROBOTIC CLAW: two or three opposing segmented metal pincers, a clear hinge and cyan actuator, neatly gripping the medallion's top loop. NO skin, human palm or five human fingers at this tool tip. Keep the existing sleeve-to-arm linkage, medallion location, reporter/camera, apparent victim and startled main face unchanged. The claw must visibly connect to the existing articulated forearm, not float.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/09.png",
+        "card_path": "visual/assets/cards/deck-v01/09-发现时作案.png",
+        "svg_path": "visual/assets/cards/deck-v01/09-发现时作案.svg",
+        "prompt_path": "visual/prompts/cards-v01/09.txt"
+      },
+      "review_comments": [
+        5
+      ],
+      "revision_notes": [
+        "纯白聒噪藏在身后的机械装置末端改为工业夹爪。"
+      ]
+    },
+    {
+      "name": "因果错置",
+      "qualities": [
+        "重建",
+        "推理"
+      ],
+      "explanation": "把本案之外的痕迹或错误的事件顺序纳入案情，制造看似成立的犯罪经过。",
+      "id": "10",
+      "cast": [
+        "c02",
+        "c06"
+      ],
+      "event": "永远准点的下午茶",
+      "scene": "Boxi and Wenren Xing hold a cyan evidence filmstrip: a structurally coherent upright pink-and-gold chair above a spilled-teacup photograph. The opposed arrows suggest a mistaken causal sequence.",
+      "art_path": "visual/assets/cards/art-v04/10.png",
+      "card_path": "visual/assets/cards/deck-v04/10-因果错置.png",
+      "svg_path": "visual/assets/cards/deck-v04/10-因果错置.svg",
+      "prompt_path": "visual/prompts/cards-v04/10.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/10-refined.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect ONLY the pink-haired REPORTER'S ARM SUPPORTING THE BOTTOM EDGE OF THE CYAN FILMSTRIP. Her upper arm at the image-right side is too long/disconnected relative to her forearm. Rebuild one clear bent arm: shoulder under her short cape at image-right upper torso -> upper arm down toward an elbow close to her waist -> forearm angled up-left across her front -> ivory cuff -> upward palm supporting the filmstrip's lower edge. The upper arm and forearm must be of comparable adult length after foreshortening, with the elbow close to the torso rather than far out beyond it. Her other hand still holds her papers and remains separate. Preserve the filmstrip plane, the CORRECT UPRIGHT GOLD/PINK CHAIR in its upper photo and spilled teacup lower photo EXACTLY. Preserve Boxi's hands, clock, camera and every other area.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/10.png",
+        "card_path": "visual/assets/cards/deck-v01/10-因果错置.png",
+        "svg_path": "visual/assets/cards/deck-v01/10-因果错置.svg",
+        "prompt_path": "visual/prompts/cards-v01/10.txt"
+      },
+      "review_comments": [
+        6
+      ],
+      "revision_notes": [
+        "上方证据照片中的倒椅重画为结构正确的完整椅子。",
+        "重新构造上方证据照片内的倒椅，明确靠背、座面、椅腿的连接与透视。",
+        "修正闻人行托证据胶片手臂的大臂长度与肩肘关系。"
+      ],
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/10.png",
+          "card_path": "visual/assets/cards/deck-v02/10-因果错置.png",
+          "svg_path": "visual/assets/cards/deck-v02/10-因果错置.svg",
+          "prompt_path": "visual/prompts/cards-v02/10.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/10.png",
+          "prompt_path": "visual/prompts/cards-v03/10.txt",
+          "reason": "第一轮倒椅结构仍不够清楚，改用正立椅子与清晰三分之四视图。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/10-refined.png",
+          "card_path": "visual/assets/cards/deck-v03/10-因果错置.png",
+          "svg_path": "visual/assets/cards/deck-v03/10-因果错置.svg",
+          "prompt_path": "visual/prompts/cards-v03/10-refine.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v03": [
+        2
+      ],
+      "review_comments_v04": [
+        7
+      ]
+    },
+    {
+      "name": "机关作案",
+      "qualities": [
+        "重建",
+        "科学"
+      ],
+      "explanation": "借助预设或远程操纵的机关，让上锁、致命动作与凶手在场的时间或地点分离。",
+      "id": "11",
+      "cast": [
+        "c04",
+        "c02"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "Mi Xiaoluo's ornate suspended tea-serving device unfolds from a tiny candlestick into an absurd sequence of elegant springs, pulley arms and magnetic catches. Boxi stands in the background with his watch, amazed that the machine acts without a person nearby. The automated contraption and its enormous human-like shadow are central. Comic stage mechanism, not an instructional weapon diagram.",
+      "art_path": "visual/assets/cards/art-v04/11.png",
+      "card_path": "visual/assets/cards/deck-v04/11-机关作案.png",
+      "svg_path": "visual/assets/cards/deck-v04/11-机关作案.svg",
+      "prompt_path": "visual/prompts/cards-v04/11.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/11.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect ONLY Mi Xiaoluo's REAR/HIGHER PRESENTING ARM, the arm ending in the small open palm just below the hanging mechanism and above her larger foreground hand. It currently has unclear foreshortening and joint placement. Make the upper arm begin at the far shoulder beside the jabot, bend at an elbow to the image-right of her ribs, then let the forearm slope up-right toward the wrist cuff and upward-facing palm beneath the mechanism. Draw the cuff in the same perspective as the wrist, with the palm and thumb consistent with that arm. The higher arm stays BEHIND her larger near presenting arm, not fused through it or emerging from her neck. Keep her larger lower hand/arm, face, dress and serving apparatus unchanged. Preserve Boxi's gaze toward the machine, his cyber arm, and the clock-free scene.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/11.png",
+        "card_path": "visual/assets/cards/deck-v01/11-机关作案.png",
+        "svg_path": "visual/assets/cards/deck-v01/11-机关作案.svg",
+        "prompt_path": "visual/prompts/cards-v01/11.txt"
+      },
+      "review_comments": [
+        7
+      ],
+      "revision_notes": [
+        "移除波西的钟表，调整目光看向机关。",
+        "修正米小洛上方示意手臂的透视与前后连接。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/11.png",
+          "card_path": "visual/assets/cards/deck-v02/11-机关作案.png",
+          "svg_path": "visual/assets/cards/deck-v02/11-机关作案.svg",
+          "prompt_path": "visual/prompts/cards-v02/11.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        6
+      ]
+    },
+    {
+      "name": "假密室",
+      "qualities": [
+        "观察",
+        "心理"
+      ],
+      "explanation": "门窗或通道实际可以通行，疏漏检查、证词或先入为主的判断却让众人相信现场封闭。",
+      "id": "12",
+      "cast": [
+        "c06",
+        "c02"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "Wenren Xing triumphantly photographs a gigantic locked door and Boxi checks the clock beside it, both facing the conspicuous lock. Behind the decorative doorframe, a plainly visible narrow passage masked by a folding screen lets a purple sleeve slip out. The huge misleading lock and overlooked gap dominate the graphic joke. No frightening face.",
+      "art_path": "visual/assets/cards/art-v02/12.png",
+      "card_path": "visual/assets/cards/deck-v02/12-假密室.png",
+      "svg_path": "visual/assets/cards/deck-v02/12-假密室.svg",
+      "prompt_path": "visual/prompts/cards-v02/12.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/12.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nTWO edits.\nA) Remove Boxi's open handheld watch and dangling watch-face pendant on the LEFT. His now-free gesture can point toward the door chain. Keep his recognizable hat, face, coat and mechanical arm, without any clock prop.\nB) Correct the golden CHAIN / DOOR-RING topology on the central doors. User intent: “链条从锁环之间穿过，而非被锁上”. There are two distinct closed door-handle rings/hasps. The chain should pass LOOSELY through the GAP BETWEEN them, with a visible free continuation/end, rather than fuse into the metal or be fastened through both ring bodies by the padlock. Make the near/far over-under occlusion of every crossing clear and physically continuous. The big padlock may hang on one loose chain link as an apparent lock, but it must NOT actually join the two doors into a secured closed loop. This is a false locked-room clue: looks intimidating, not genuinely locked shut. No chain link may terminate inside solid metal or be melted to a ring. Keep the original big lock, ornate door, reporter, screen and hidden purple sleeve composition, changing only what is necessary to make the intended loose threading readable.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/12.png",
+        "card_path": "visual/assets/cards/deck-v01/12-假密室.png",
+        "svg_path": "visual/assets/cards/deck-v01/12-假密室.svg",
+        "prompt_path": "visual/prompts/cards-v01/12.txt"
+      },
+      "review_comments": [
+        8,
+        9
+      ],
+      "revision_notes": [
+        "移除波西的钟表。",
+        "链条从两锁环之间的空隙穿过，修正前后遮挡，不把两门真正锁在一起。"
+      ]
+    },
+    {
+      "name": "现场藏匿",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "将人、尸体或物品藏在被忽略的空间或陈设中，制造失踪、离开或消失的假象。",
+      "id": "13",
+      "cast": [
+        "c03",
+        "c06",
+        "c04"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "Jin Xi reclines openly on the sofa, while Wenren Xing investigates the hidden space beside its zigzag screen. The protruding short stocking leg, orange/yellow hem and rounded black buckle shoe belong to the concealed Mi Xiaoluo.",
+      "art_path": "visual/assets/cards/art-v04/13.png",
+      "card_path": "visual/assets/cards/deck-v04/13-现场藏匿.png",
+      "svg_path": "visual/assets/cards/deck-v04/13-现场藏匿.svg",
+      "prompt_path": "visual/prompts/cards-v04/13.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/13.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect TWO character pose regions while preserving their heads/expressions, props and this composition.\nA) Upper seated Jin Xi: reconstruct the pelvis and upper legs below his waistcoat so his buttocks rest ON the pink sofa seat cushion, with two thighs naturally leaving the same pelvis toward image-right, then disappearing behind the upright screen. Clearly distinguish black knee-breeches, purple coat tails and sofa upholstery. No thigh through a backrest, no detached hip, no body occupying solid furniture. Keep his face and both existing mask/chin hands.\nB) Lower-left crouching Wenren Xing: rebuild her shoulder-to-elbow connections, compact pelvis, bent legs and two arms so they do not pass through one another. One hand holds the camera at her face; that forearm folds back to a visible elbow and shoulder. The other hand is planted on the floor in front of her knees, linked by a forearm to its own elbow beside the torso. Her striped shins and boots originate at knees on thighs attached below the waist belt. Separate the grounded arm from the near raised knee with a crisp overlap/negative gap. Exactly two arms and two legs, far limbs may be occluded.\nThe short ivory-stocking leg with ORANGE/YELLOW SKIRT HEM and rounded black buckle shoe beside the right screen belongs to the HIDDEN MI XIAOLUO, not Jin Xi. Keep that clue separate; its hip/thigh stays logically hidden behind the opaque screen/sofa, with the shoe on the floor, never penetrating a gold sofa rail.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/13.png",
+        "card_path": "visual/assets/cards/deck-v01/13-现场藏匿.png",
+        "svg_path": "visual/assets/cards/deck-v01/13-现场藏匿.svg",
+        "prompt_path": "visual/prompts/cards-v01/13.txt"
+      },
+      "review_comments": [
+        10
+      ],
+      "revision_notes": [
+        "屏风旁露出的腿改为藏匿的米小洛的腿与鞋。",
+        "重建金袭在沙发上的骨盆与坐姿；修正闻人行蹲姿中手臂、腿和躯干的穿插。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/13.png",
+          "card_path": "visual/assets/cards/deck-v02/13-现场藏匿.png",
+          "svg_path": "visual/assets/cards/deck-v02/13-现场藏匿.svg",
+          "prompt_path": "visual/prompts/cards-v02/13.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        4,
+        9
+      ]
+    },
+    {
+      "name": "目击盲区",
+      "qualities": [
+        "观察",
+        "心理"
+      ],
+      "explanation": "利用视线缺口或注意力偏移，让众人在场也无法发现关键行动。",
+      "id": "14",
+      "cast": [
+        "c01",
+        "c06"
+      ],
+      "event": "三把椅子，四位来宾",
+      "scene": "Chunbai flamboyantly lights up her absurd white curled wig as a giant cyan halo, drawing Wenren Xing's camera and gaze upward. At waist height the author's other mechanical cuff quietly slides a manuscript beneath the table, just outside the reporter's line of sight. Show an obvious triangular cone of attention leaving a clean blind wedge around the covert action.",
+      "art_path": "visual/assets/cards/art-v04/14.png",
+      "card_path": "visual/assets/cards/deck-v04/14-目击盲区.png",
+      "svg_path": "visual/assets/cards/deck-v04/14-目击盲区.svg",
+      "prompt_path": "visual/prompts/cards-v04/14.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/14.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the white-curled woman's SECRET ARM UNDER THE TABLE. Keep it a mechanical arm/pincer holding the manuscript, NOT a human hand. Its upper arm/elbow currently hangs too far below the torso and appears to emerge from the hip/tablecloth. Rebuild it as the woman's SECOND arm, attached to her free shoulder on the image-left side of her torso: a normal-length upper sleeve descends along the ribs to an elbow near her waist, mostly concealed BEHIND the tabletop/hanging cloth. A compact articulated mechanical forearm then emerges from behind the cloth just under the table edge and angles down-right to the wrist pincer and manuscript. Shorten/raise the misplaced elbow; the hidden proximal segment and visible distal segment must imply one continuous shoulder-elbow-wrist chain, not a long arm from the waist. Show correct front/back occlusion by the cloth. Exactly one raised quill arm plus one secret arm. Preserve the reporter's corrected seated legs, all other hands, holographic wig, tableware and props.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/14.png",
+        "card_path": "visual/assets/cards/deck-v01/14-目击盲区.png",
+        "svg_path": "visual/assets/cards/deck-v01/14-目击盲区.svg",
+        "prompt_path": "visual/prompts/cards-v01/14.txt"
+      },
+      "review_comments": [
+        11,
+        12
+      ],
+      "revision_notes": [
+        "桌下递稿的手改为连接清楚的机械臂和夹爪。",
+        "重建闻人行下半身，两条腿自然连接骨盆与脚。",
+        "修正纯白聒噪桌下机械臂的肩肘位置、长度与连接。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/14.png",
+          "card_path": "visual/assets/cards/deck-v02/14-目击盲区.png",
+          "svg_path": "visual/assets/cards/deck-v02/14-目击盲区.svg",
+          "prompt_path": "visual/prompts/cards-v02/14.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        5
+      ]
+    },
+    {
+      "name": "足迹诡计",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "利用足迹的重叠、方向误读或留痕条件变化，使痕迹无法正确反映实际通行过程。",
+      "id": "15",
+      "cast": [
+        "c03",
+        "c02"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "On a bright ivory courtyard floor, lanky purple-coated Jin Xi tiptoes in oversized reversible mechanical buckle shoes, leaving a neat trail of footprints whose toe directions point backwards. Stern Boxi kneels to reconstruct the route with his chronometer, following the wrong direction. Large readable footprints and actor's ridiculous careful balance, no snow realism.",
+      "art_path": "visual/assets/cards/art-v02/15.png",
+      "card_path": "visual/assets/cards/deck-v02/15-足迹诡计.png",
+      "svg_path": "visual/assets/cards/deck-v02/15-足迹诡计.svg",
+      "prompt_path": "visual/prompts/cards-v02/15.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/15.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nFix the FOOTPRINT STORY and physical contact. Jin Xi at UPPER/MID-RIGHT must place one visible buckled shoe directly ON an existing reversed footprint, with the sole touching the ground and his weight plausibly supported by his two legs. Put this footprint clearly under the planted shoe, not beside it. His shoe points roughly UPPER-RIGHT, while the imprint's toe clearly points LOWER-LEFT, making the opposing directions readable. Rotate the emphasized foreground/midground shoe imprint(s) so the TRACK progresses toward the LOWER-LEFT: toe end at lower-left, heel end at upper-right. Left/right alternation is fine, but the direction must be consistent. Keep the cyan reconstruction arrow pointing lower-left. Preserve Boxi, his watch, the courtyard, fountain, Jin's upper body and face; no extra foot or third leg.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/15.png",
+        "card_path": "visual/assets/cards/deck-v01/15-足迹诡计.png",
+        "svg_path": "visual/assets/cards/deck-v01/15-足迹诡计.svg",
+        "prompt_path": "visual/prompts/cards-v01/15.txt"
+      },
+      "review_comments": [
+        13,
+        14
+      ],
+      "revision_notes": [
+        "金袭一只鞋踩实反向脚印。",
+        "强调脚印朝左下的轨迹方向。"
+      ]
+    },
+    {
+      "name": "消失的凶器",
+      "qualities": [
+        "科学"
+      ],
+      "explanation": "凶器在行凶后改变形态或失去可识别性，使搜查无法找到原本的致命物品。",
+      "id": "16",
+      "cast": [
+        "c04",
+        "c05"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Mi Xiaoluo holds an empty ornate evidence saucer with an innocent beaming grin; a magnificent translucent cyan ICE DAGGER-shaped theatre trophy has nearly melted into one comically tiny puddle on it. Weary judge Gairui lowers his book and looks at the puddle with resigned disbelief. The disappearing object and the water are unmistakable, no victim, no injury.",
+      "art_path": "visual/assets/cards/art-v01/16.png",
+      "card_path": "visual/assets/cards/deck-v01/16-消失的凶器.png",
+      "svg_path": "visual/assets/cards/deck-v01/16-消失的凶器.svg",
+      "prompt_path": "visual/prompts/cards-v01/16.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 消失的凶器\nSTORY EVENT (DO NOT PRINT): 首发前一分钟\nCHARACTERS: 米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\n盖蕊 (c05): 长方脸与短尖灰胡须; 黑灰平头与白色鬓角; 矩形眼镜; 黑白黄法官式长礼服; 巨大金属书脊档案册与方印 ; 面对过多必须妥协的事的疲惫与无奈；眉毛内端轻抬、沉重眼睑、苦笑、微垂肩、盖章迟疑；表情参考为无奈接受与捏鼻梁叹气。\nEXACT SCENE:\nMi Xiaoluo holds an empty ornate evidence saucer with an innocent beaming grin; a magnificent translucent cyan ICE DAGGER-shaped theatre trophy has nearly melted into one comically tiny puddle on it. Weary judge Gairui lowers his book and looks at the puddle with resigned disbelief. The disappearing object and the water are unmistakable, no victim, no injury."
+    },
+    {
+      "name": "意想不到的凶器",
+      "qualities": [
+        "观察",
+        "科学"
+      ],
+      "explanation": "把普通物品或其他意外媒介用作凶器，使调查者忽略已经出现的致命工具。",
+      "id": "17",
+      "cast": [
+        "c04",
+        "c06"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "A flamboyant orange teapot on Mi Xiaoluo's robotic tray casts an enormous improbable angular weapon-like shadow across the ivory wall. Reporter Wenren Xing completely ignores it and peers suspiciously at a harmless tiny spoon. Mi looks absurdly proud of her everyday gadget. The ordinary object versus ominous exaggerated cartoon shadow is the entire joke, no attack.",
+      "art_path": "visual/assets/cards/art-v04/17.png",
+      "card_path": "visual/assets/cards/deck-v04/17-意想不到的凶器.png",
+      "svg_path": "visual/assets/cards/deck-v04/17-意想不到的凶器.svg",
+      "prompt_path": "visual/prompts/cards-v04/17.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/17.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect Mi Xiaoluo's HIGHER OPEN-PALM GESTURING ARM, the arm extending to image-right between her neck and the teapot shadow. It is currently too short/poorly connected near the shoulder. Rebuild it with an upper arm beginning at the shoulder beside the jabot, descending slightly to an elbow beside her ribs, then a forearm rising toward the existing open hand above the real teapot. Keep upper arm and forearm of believable comparable length, a clear bend, one correctly rotated ivory cuff and one open hand. Her shoulder must not directly become a cuff or hand. You may lower the elbow behind the teapot to clarify the bend, without touching the teapot itself. Preserve the real orange teapot EXACTLY: loop handle on left, single spout on right. Preserve the CORRECT wall shadow with LEFT loop handle and RIGHT solid tapered spout, the axe silhouette, steam, reporter, spoon and serving tray.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/17.png",
+        "card_path": "visual/assets/cards/deck-v01/17-意想不到的凶器.png",
+        "svg_path": "visual/assets/cards/deck-v01/17-意想不到的凶器.svg",
+        "prompt_path": "visual/prompts/cards-v01/17.txt"
+      },
+      "review_comments": [
+        15
+      ],
+      "revision_notes": [
+        "茶壶左侧修正为闭合把手，右侧保留唯一壶嘴。",
+        "将墙上茶壶影子右侧改成实心渐细的壶嘴；左侧保留闭合把手。",
+        "修正米小洛抬手示意手臂的大小臂长度与肘部位置。"
+      ],
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/17.png",
+          "card_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.png",
+          "svg_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.svg",
+          "prompt_path": "visual/prompts/cards-v02/17.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/17.png",
+          "card_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.png",
+          "svg_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.svg",
+          "prompt_path": "visual/prompts/cards-v03/17.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v03": [
+        3
+      ],
+      "review_comments_v04": [
+        10
+      ]
+    },
+    {
+      "name": "现场复原",
+      "qualities": [
+        "观察",
+        "重建"
+      ],
+      "explanation": "行凶后恢复物品位置与现场布置，让未变的外观掩盖已经发生的行动。",
+      "id": "18",
+      "cast": [
+        "c02"
+      ],
+      "event": "没人碰过的密室",
+      "scene": "Boxi alone restores the salon by physically aligning the red chair and pulling the rug into their cyan former-position outlines. One human arm and one articulated forearm perform the work. No helper, Mi Xiaoluo or visible clocks.",
+      "art_path": "visual/assets/cards/art-v02/18.png",
+      "card_path": "visual/assets/cards/deck-v02/18-现场复原.png",
+      "svg_path": "visual/assets/cards/deck-v02/18-现场复原.svg",
+      "prompt_path": "visual/prompts/cards-v02/18.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/18.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nRECOMPOSE this illustration as BOXI PERSONALLY RESTORING THE CRIME SCENE, with BOXI THE ONLY CHARACTER. Use the original salon, red-and-gold armchair, carpet, vase and teacup as setting references and reference 2 as Boxi's exact design. Remove Mi Xiaoluo and her tea-serving arms. Remove EVERY visible clock/watch and clock hologram, including the handheld watch and dangling watch pendant; replace the pendant area with a plain vest clasp.\nMake Boxi the large central figure, sternly concentrating, visibly doing the work himself: one hand grips the armchair's back crest while his own metal forearm aligns the chair/straightens the rug to a thin cyan outline of its original position. A small table and upright teacup align with similar simple outlines nearby. Show a clear ACTIVE restoring motion, not a standing observer watching someone else restore things. Exactly two arms and two anatomically connected legs; correct chair seat/back/armrests/legs. No new helper character, no ghost person. Preserve his broad stocky body, dark brown face, tiny black moustache, navy coat, orange waistcoat, orange-plumed hat and concentrated punctual personality. Keep the shared graphic black-comedy manor style, no UI or text.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/18.png",
+        "card_path": "visual/assets/cards/deck-v01/18-现场复原.png",
+        "svg_path": "visual/assets/cards/deck-v01/18-现场复原.svg",
+        "prompt_path": "visual/prompts/cards-v01/18.txt"
+      },
+      "review_comments": [
+        16,
+        17
+      ],
+      "revision_notes": [
+        "移除所有可见钟表。",
+        "重绘为波西单人亲手复原现场，移除米小洛。"
+      ]
+    },
+    {
+      "name": "隐藏下毒途径",
+      "qualities": [
+        "科学"
+      ],
+      "explanation": "掩盖毒物的真实来源、接触途径或受害条件，使调查者围绕错误对象追查。",
+      "id": "19",
+      "cast": [
+        "c04",
+        "c02"
+      ],
+      "event": "永远准点的下午茶",
+      "scene": "Mi Xiaoluo's ornate tea service fills the foreground. Boxi stares suspiciously at an untouched green teacup, while the real tiny glowing trace travels from an unexpected glove-shaped mark on the cup handle into a saucer reflection. Mi nervously offers a different cup. Draw abstract graphic trace dots only, no chemical labels, formula or procedural poisoning diagram.",
+      "art_path": "visual/assets/cards/art-v01/19.png",
+      "card_path": "visual/assets/cards/deck-v01/19-隐藏下毒途径.png",
+      "svg_path": "visual/assets/cards/deck-v01/19-隐藏下毒途径.svg",
+      "prompt_path": "visual/prompts/cards-v01/19.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 隐藏下毒途径\nSTORY EVENT (DO NOT PRINT): 永远准点的下午茶\nCHARACTERS: 米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\n波西 (c02): 深棕肤色与方下巴; 小块黑胡子; 带橙色帽羽的海军蓝角帽; 橙色马甲与蓝色长外套; 圆形计时器与机械前臂 ; 严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。\nEXACT SCENE:\nMi Xiaoluo's ornate tea service fills the foreground. Boxi stares suspiciously at an untouched green teacup, while the real tiny glowing trace travels from an unexpected glove-shaped mark on the cup handle into a saucer reflection. Mi nervously offers a different cup. Draw abstract graphic trace dots only, no chemical labels, formula or procedural poisoning diagram."
+    },
+    {
+      "name": "掩盖真正死因",
+      "qualities": [
+        "观察",
+        "科学"
+      ],
+      "explanation": "用显眼伤痕或表面症状遮蔽真正致死原因，使调查者寻找错误的行凶方式。",
+      "id": "20",
+      "cast": [
+        "c04",
+        "c01"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "White-curled Chunbai solemnly points at an enormous ridiculous fake stage clue shaped like a red cardboard lightning bolt beside a theatrical collapsed adult silhouette. Mi Xiaoluo peers around it with her hexagonal glasses and quietly notices a tiny overlooked teacup-ring clue. Loud false explanation in foreground, true small clue in the visual gap. No wound or gore.",
+      "art_path": "visual/assets/cards/art-v04/20-refined.png",
+      "card_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.png",
+      "svg_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.svg",
+      "prompt_path": "visual/prompts/cards-v04/20-refine.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/20.png"
+      ],
+      "prompt": "Use case: precise-object-edit. The supplied image is the EDIT TARGET, an approved 1024x1536 angular 2D mystery illustration already corrected for anatomy. Preserve the entire image, its style, characters, props, faces and poses, except this tiny local composition adjustment.\nAt the BOTTOM-RIGHT, the fallen lavender-curled figure's newly repaired near arm is anatomically coherent, but its relaxed open hand is too close to the right image edge and gets cropped by the game's narrower card window.\nMove ONLY that near forearm, ivory wrist cuff and relaxed open palm inward to the LEFT by about 80-100 pixels. Keep the shoulder and the bent elbow connection coherent; bend the forearm slightly more inward if needed. Let the complete hand rest flat on the patterned rug beside the figure, with its wrist around x760 and all fingertips at or LEFT of x890. Keep the hand above y1510 so the whole hand is inside the portrait. Preserve the clear thumb and four fingers, correct wrist rotation and continuous sleeve. Do not move the head, neck, shoulder, X eyes, torso or any other person. No extra hand, no new prop, no title/UI/frame. Fill the previous hand area with the matching existing patterned rug. Output one portrait artwork in the exact original angular cartoon style.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/20.png",
+        "card_path": "visual/assets/cards/deck-v01/20-掩盖真正死因.png",
+        "svg_path": "visual/assets/cards/deck-v01/20-掩盖真正死因.svg",
+        "prompt_path": "visual/prompts/cards-v01/20.txt"
+      },
+      "review_comments": [
+        18
+      ],
+      "revision_notes": [
+        "修正米小洛与倒地人物的颈部、领口和肩部衔接。",
+        "修正前景倒地人物右侧手臂、袖口和手掌的连接。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/20.png",
+          "card_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.png",
+          "svg_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.svg",
+          "prompt_path": "visual/prompts/cards-v02/20.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/20.png",
+          "prompt_path": "visual/prompts/cards-v04/20.txt",
+          "reason": "首次结构修正后，将手掌向内收以适配最终卡框裁切。"
+        }
+      ],
+      "review_comments_v04": [
+        11
+      ]
+    },
+    {
+      "name": "移尸",
+      "qualities": [
+        "重建"
+      ],
+      "explanation": "将尸体移离真正的死亡地点，使发现现场被误认为第一现场。",
+      "id": "21",
+      "cast": [
+        "c03",
+        "c02"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "Lanky purple-coated Jin Xi struggles to drag an absurdly oversized rolled geometric rug around a sharp corner. A pair of unmistakable buckled shoes protrudes harmlessly from the bundle, treated like theatrical slapstick. Stern Boxi studies a cyan route projection leading back to a DIFFERENT room, clearly separating where the body was found and where it came from. No graphic injury.",
+      "art_path": "visual/assets/cards/art-v02/21.png",
+      "card_path": "visual/assets/cards/deck-v02/21-移尸.png",
+      "svg_path": "visual/assets/cards/deck-v02/21-移尸.svg",
+      "prompt_path": "visual/prompts/cards-v02/21.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/21.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nRepair the CYAN HOLOGRAPHIC DISPLAY across Boxi's chest at LOWER CENTER. It must be ONE consistent flat rectangular panel in oblique perspective: four corners form a coherent quadrilateral, each pair of opposite edges has consistent convergence, and all map graphics, inset scene thumbnails and route arrows are projected onto THAT SAME PLANE. The screen has continuous thin edges and no folded corners or conflicting perspective. Correct occlusion at his supporting brown hand: his opaque fingers lie IN FRONT of the near lower-left screen rim while the rest of the rim continues behind them; no cyan frame or map line cuts through fingers, no finger pierced through the glass. His mechanical thinking hand and coat overlap the panel only according to their clear near/far positions. Preserve the actors, carpet bundle, legs and room. Keep the display transparent but not drawn as if intersecting his body.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/21.png",
+        "card_path": "visual/assets/cards/deck-v01/21-移尸.png",
+        "svg_path": "visual/assets/cards/deck-v01/21-移尸.svg",
+        "prompt_path": "visual/prompts/cards-v01/21.txt"
+      },
+      "review_comments": [
+        19
+      ],
+      "revision_notes": [
+        "修正波西所持荧光屏的统一透视、图案平面与手指遮挡。"
+      ]
+    },
+    {
+      "name": "伪造证据",
+      "qualities": [
+        "观察",
+        "推理"
+      ],
+      "explanation": "伪造或移植物证与讯息，让证据指向无辜者或错误的犯罪经过。",
+      "id": "22",
+      "cast": [
+        "c06",
+        "c01"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Chunbai's elegant gloved hand carefully sticks a luminous forged fingerprint transfer onto a glass evidence tile, but accidentally covers her own coat sleeve in the same cyan prints. Wenren Xing crouches close with her trumpet camera and a knowing grin, about to catch the fabrication. Bold close-up on hand, false print and incriminating sleeve; two expressive adult faces.",
+      "art_path": "visual/assets/cards/art-v04/22.png",
+      "card_path": "visual/assets/cards/deck-v04/22-伪造证据.png",
+      "svg_path": "visual/assets/cards/deck-v04/22-伪造证据.svg",
+      "prompt_path": "visual/prompts/cards-v04/22.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/22.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect ONLY the pink-haired reporter's LOWER BODY / RAISED LEG at image-left behind the foreground white-curled woman. The knee currently appears attached too high near the chest/camera elbow. Rebuild one pelvis directly below the reporter's waist belt, black/pink knee breeches and thighs clearly leaving its hip joints. Place the nearer bent knee lower and slightly forward at about hip-to-waist height, then an ivory/pink striped shin leading down to her existing black buckled boot. The farther leg can stay mostly hidden behind her coat and the foreground arm, but must belong to the same pelvis. No leg from a rib, sleeve or floating coat fold. Keep a clear visual separation between camera arm and raised thigh. The foreground woman's large fingerprint-forging hand/sleeve remains IN FRONT and unchanged, not passing through the reporter's thigh. Preserve faces, camera, cyan fingerprint tray, printed cuff fingerprints and background.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/22.png",
+          "card_path": "visual/assets/cards/deck-v01/22-伪造证据.png",
+          "svg_path": "visual/assets/cards/deck-v01/22-伪造证据.svg",
+          "prompt_path": "visual/prompts/cards-v01/22.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        12
+      ],
+      "revision_notes": [
+        "修正闻人行抬腿与骨盆、腰部的连接及前景遮挡。"
+      ]
+    },
+    {
+      "name": "移用真实文书",
+      "qualities": [
+        "重建",
+        "语用"
+      ],
+      "explanation": "将另一时刻或语境中的真实文字挪作本案证据，使真实内容被理解成错误的意思。",
+      "id": "23",
+      "cast": [
+        "c05",
+        "c01"
+      ],
+      "event": "两次落款的邀请函",
+      "scene": "Weary Gairui holds a genuinely old folded invitation taken from a yellow-framed archive compartment, while Chunbai pastes that SAME unchanged page into a bright red current-case tableau. The two background time-panels have clearly different clock-hand positions. Gairui's drooping eyelids and paused correction stamp register resignation at another context switch. Manuscript marks are abstract lines, no legible text.",
+      "art_path": "visual/assets/cards/art-v04/23.png",
+      "card_path": "visual/assets/cards/deck-v04/23-移用真实文书.png",
+      "svg_path": "visual/assets/cards/deck-v04/23-移用真实文书.svg",
+      "prompt_path": "visual/prompts/cards-v04/23.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/23.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the WHITE-CURLED WOMAN'S TORSO-AND-ARM CONNECTIONS in the upper middle, holding the parchment against the cyan rectangle. Her body is turned three-quarter toward image-right; the two arms must agree with that shoulder line and ribcage. Reconstruct only the coat/shoulder area and two holding arms below her neck: the nearer upper arm descends from its shoulder to an elbow beside her ribs, then forearm reaches up-right to the LOWER paper-holding hand; the farther shoulder/upper arm is partly hidden behind the torso/parchment and reaches naturally to the UPPER holding hand. It is okay to occlude the far elbow behind the document, but neither wrist may emerge from the chest/lapel or share the same shoulder. Keep believable segment lengths and two distinct cuffs. Preserve the head/profile, hairstyle, both clocks and document placement, tired Gairui, his hands/stamp, archive book and all other areas.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/23.png",
+          "card_path": "visual/assets/cards/deck-v01/23-移用真实文书.png",
+          "svg_path": "visual/assets/cards/deck-v01/23-移用真实文书.svg",
+          "prompt_path": "visual/prompts/cards-v01/23.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        13
+      ],
+      "revision_notes": [
+        "修正纯白聒噪持文书时的躯干朝向与双臂肩肘连接。"
+      ]
+    },
+    {
+      "name": "证词误导",
+      "qualities": [
+        "推理",
+        "语用"
+      ],
+      "explanation": "借助措辞歧义、信息转述或虚假的相互印证，让证词支持其实际无法证明的结论。",
+      "id": "24",
+      "cast": [
+        "c01",
+        "c05"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Chunbai theatrically rearranges TWO honest witness speech-panels like pieces of a geometric jigsaw, joining them with a misleading red arrow to create an accusation neither witness meant. Gairui, holding his archive book, gives a long weary sideways look. Speech-panels contain only simple event pictograms, no text. Big expressive presentation of a verbal loophole.",
+      "art_path": "visual/assets/cards/art-v04/24.png",
+      "card_path": "visual/assets/cards/deck-v04/24-证词误导.png",
+      "svg_path": "visual/assets/cards/deck-v04/24-证词误导.svg",
+      "prompt_path": "visual/prompts/cards-v04/24.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/24.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect ONLY Chunbai's HIGH RAISED ARM HOLDING THE LEFT SPEECH-PANEL. It currently reaches from an impossible origin and is excessively long for her three-quarter torso. Rebuild its connection to the far shoulder behind her collar: upper arm and elbow rise naturally beside/behind her head, then forearm leads to a single gripping hand and ivory cuff. To make the reach plausible, MOVE that gripping hand from the panel's high TOP edge to its nearer LEFT/LOWER-LEFT EDGE, keeping the speech panel itself and its icons in their original location. Place the elbow closer to the body and use arm segments consistent with her other arm; the forearm must not emerge from an unrelated off-screen body. Preserve her other LOWER OPEN-PALM ARM, face, jabot, all three testimony images/arrows, Gairui's tired pose, stamp and book. Exactly two arms for Chunbai.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/24.png",
+          "card_path": "visual/assets/cards/deck-v01/24-证词误导.png",
+          "svg_path": "visual/assets/cards/deck-v01/24-证词误导.svg",
+          "prompt_path": "visual/prompts/cards-v01/24.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        14
+      ],
+      "revision_notes": [
+        "修正纯白聒噪举起证词面板手臂的起点、长度及身体朝向。"
+      ]
+    },
+    {
+      "name": "利用习惯作案",
+      "qualities": [
+        "心理"
+      ],
+      "explanation": "预判或诱导受害者的日常选择，把看似自发的行为变成作案过程的一部分。",
+      "id": "25",
+      "cast": [
+        "c04",
+        "c02"
+      ],
+      "event": "首发前一分钟",
+      "scene": "At the tea table, Boxi performs his perfectly regular ritual: watch, cup, chair, always in the same geometric rhythm. Mi Xiaoluo discreetly moves one familiar orange cup a single place, knowing exactly which place his hand will reach. A repeated cyan silhouette strip suggests the habit, but the real two characters stay dominant. Quietly mischievous daily-choice trap, no violence shown.",
+      "art_path": "visual/assets/cards/art-v01/25.png",
+      "card_path": "visual/assets/cards/deck-v01/25-利用习惯作案.png",
+      "svg_path": "visual/assets/cards/deck-v01/25-利用习惯作案.svg",
+      "prompt_path": "visual/prompts/cards-v01/25.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 利用习惯作案\nSTORY EVENT (DO NOT PRINT): 首发前一分钟\nCHARACTERS: 米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\n波西 (c02): 深棕肤色与方下巴; 小块黑胡子; 带橙色帽羽的海军蓝角帽; 橙色马甲与蓝色长外套; 圆形计时器与机械前臂 ; 严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。\nEXACT SCENE:\nAt the tea table, Boxi performs his perfectly regular ritual: watch, cup, chair, always in the same geometric rhythm. Mi Xiaoluo discreetly moves one familiar orange cup a single place, knowing exactly which place his hand will reach. A repeated cyan silhouette strip suggests the habit, but the real two characters stay dominant. Quietly mischievous daily-choice trap, no violence shown."
+    },
+    {
+      "name": "借刀杀人",
+      "qualities": [
+        "推理",
+        "心理"
+      ],
+      "explanation": "让他人代为实施致命行为，使真正的策划者或动机持有者与直接行凶者分离。",
+      "id": "26",
+      "cast": [
+        "c01",
+        "c04"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Chunbai politely gestures for cheerful Mi Xiaoluo to pull a large ceremonial tea-service lever, while the author's hidden fingers tug the real control line. A distant empty target stand topples with an absurd cartoon starburst. Mi thinks she is only serving tea; Chunbai smugly gets somebody else to do the decisive action. Abstract stage apparatus, no person being struck.",
+      "art_path": "visual/assets/cards/art-v01/26.png",
+      "card_path": "visual/assets/cards/deck-v01/26-借刀杀人.png",
+      "svg_path": "visual/assets/cards/deck-v01/26-借刀杀人.svg",
+      "prompt_path": "visual/prompts/cards-v01/26.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 借刀杀人\nSTORY EVENT (DO NOT PRINT): 首发前一分钟\nCHARACTERS: 纯白聒噪 (c01): 象牙白方卷假发; 红色细眼与眼下美人痣; 黑白猩红长外套; 红色多边形胸针; 电青数码羽毛笔与圆形单片镜\n米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\nEXACT SCENE:\nChunbai politely gestures for cheerful Mi Xiaoluo to pull a large ceremonial tea-service lever, while the author's hidden fingers tug the real control line. A distant empty target stand topples with an absurd cartoon starburst. Mi thinks she is only serving tea; Chunbai smugly gets somebody else to do the decisive action. Abstract stage apparatus, no person being struck."
+    },
+    {
+      "name": "伪装杀人动机",
+      "qualities": [
+        "推理",
+        "心理"
+      ],
+      "explanation": "利用虚假的利害关系或被掩盖的人际关系，让调查者用错误动机解释案件。",
+      "id": "27",
+      "cast": [
+        "c01",
+        "c06"
+      ],
+      "event": "首发前一分钟",
+      "scene": "At the release-party wall, Chunbai solemnly pins a giant red heart-shaped relationship medallion between the WRONG two portrait silhouettes, performing exaggerated sorrow. Behind her she hides the tiny genuine connection tile under her long scarlet-lined coat. Wenren Xing's camera catches the false grief and concealed relationship clue in one frame. Motive shown as theatrical relational manipulation, no text.",
+      "art_path": "visual/assets/cards/art-v04/27.png",
+      "card_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.png",
+      "svg_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.svg",
+      "prompt_path": "visual/prompts/cards-v04/27.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/27.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the SECRET PHOTO-HOLDING MECHANICAL ARM protruding from beneath the WHITE-CURLED WOMAN'S COAT at image-right middle. The root/cuff currently reads like a limb coming from a knee or coat flap. Reconstruct it as her SECOND arm connected to the free shoulder: upper sleeve runs down beside the ribs to an elbow near the waist; a short articulated forearm passes under the coat edge to its cyan wrist ring and TWO-JAW PINCER holding the photo. Make the sleeve opening/elbow/wrist orientation unambiguous and of plausible length. You may bring this elbow/forearm slightly lower/closer to her waist to avoid a fake knee-shaped fold. No extra human hand at the pincer and no third arm. Keep her raised lamenting palm arm, heart frame, tears, face and costume unchanged. Synchronize the same corrected sleeve/cuff/arm arrangement in the reporter's CYAN CAMERA-SCREEN image below, so the evidence inset repeats the main pose. Preserve reporter and all props.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/27.png",
+        "card_path": "visual/assets/cards/deck-v01/27-伪装杀人动机.png",
+        "svg_path": "visual/assets/cards/deck-v01/27-伪装杀人动机.svg",
+        "prompt_path": "visual/prompts/cards-v01/27.txt"
+      },
+      "review_comments": [
+        20
+      ],
+      "revision_notes": [
+        "修正纯白聒噪双手姿态，藏在衣下取照片的手改为机械夹爪，投影同步。",
+        "修正纯白聒噪藏照片的机械臂根部、袖口及肘腕连接，并同步取景画面。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/27.png",
+          "card_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.png",
+          "svg_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.svg",
+          "prompt_path": "visual/prompts/cards-v02/27.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        15
+      ]
+    },
+    {
+      "name": "伪装连环案件",
+      "qualities": [
+        "推理",
+        "心理"
+      ],
+      "explanation": "将原本不同的案件伪装成同一系列，掩盖真正的目标或行动者。",
+      "id": "28",
+      "cast": [
+        "c06",
+        "c03"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Wenren Xing proudly arranges three very different small scene photographs into a supposed crime series; Jin Xi secretly stamps the SAME huge black spiral emblem onto each. The pictured evidence tiles visibly disagree: cup, footprint, archive book. The reporter's dazzled grin and the actor's sly concentration sell a fake pattern. Clearly three distinct case thumbnails within ONE continuous scene, no writing.",
+      "art_path": "visual/assets/cards/art-v04/28.png",
+      "card_path": "visual/assets/cards/deck-v04/28-伪装连环案件.png",
+      "svg_path": "visual/assets/cards/deck-v04/28-伪装连环案件.svg",
+      "prompt_path": "visual/prompts/cards-v04/28.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/28.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nDELETE the EXTRA PALE HAND HANGING DOWN over the upper edge of the MIDDLE FOOTPRINT PHOTOGRAPH, directly beneath the pink-haired reporter's camera (roughly x470-575 y355-490). Remove that entire dangling hand and its redundant sleeve/cuff branch. KEEP her real hand gripping/operating the camera and the other real arm along her side. Reconstruct a single properly connected wrist/sleeve feeding the camera hand; it must not split into a second downward hand. Restore the photograph's top paper edge and background where the extra hand was. Preserve the reporter's face/pose, all three marked evidence photos, both of Jin Xi's hands (stamp and paper), cyan mask and every other area.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/28.png",
+          "card_path": "visual/assets/cards/deck-v01/28-伪装连环案件.png",
+          "svg_path": "visual/assets/cards/deck-v01/28-伪装连环案件.svg",
+          "prompt_path": "visual/prompts/cards-v01/28.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        16
+      ],
+      "revision_notes": [
+        "删除闻人行相机下方搭在中间照片上的多余手。"
+      ]
+    },
+    {
+      "name": "比拟杀人",
+      "qualities": [
+        "推理",
+        "语用"
+      ],
+      "explanation": "把案件布置成童谣、传说、绘画或剧本的对应场景，以掩盖目标选择或真正动机。",
+      "id": "29",
+      "cast": [
+        "c05",
+        "c04"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Mi Xiaoluo uses an old illustrated storybook as a staging plan, positioning a teapot, candle and theatrical paper-person cutout to perfectly match its large pictograms. Gairui compares the tableau with his archive volume and sighs at the too-perfect correspondence. The book, repeated pose and real arrangement form a bold diagonal. No specific copyrighted literary character, no actual writing.",
+      "art_path": "visual/assets/cards/art-v01/29.png",
+      "card_path": "visual/assets/cards/deck-v01/29-比拟杀人.png",
+      "svg_path": "visual/assets/cards/deck-v01/29-比拟杀人.svg",
+      "prompt_path": "visual/prompts/cards-v01/29.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 比拟杀人\nSTORY EVENT (DO NOT PRINT): 首发前一分钟\nCHARACTERS: 盖蕊 (c05): 长方脸与短尖灰胡须; 黑灰平头与白色鬓角; 矩形眼镜; 黑白黄法官式长礼服; 巨大金属书脊档案册与方印 ; 面对过多必须妥协的事的疲惫与无奈；眉毛内端轻抬、沉重眼睑、苦笑、微垂肩、盖章迟疑；表情参考为无奈接受与捏鼻梁叹气。\n米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\nEXACT SCENE:\nMi Xiaoluo uses an old illustrated storybook as a staging plan, positioning a teapot, candle and theatrical paper-person cutout to perfectly match its large pictograms. Gairui compares the tableau with his archive volume and sighs at the too-perfect correspondence. The book, repeated pose and real arrangement form a bold diagonal. No specific copyrighted literary character, no actual writing."
+    },
+    {
+      "name": "多人独立行凶",
+      "qualities": [
+        "重建",
+        "推理"
+      ],
+      "explanation": "多个人在彼此不知情的情况下介入同一案件，使独立行动拼出看似不可能的现场。",
+      "id": "30",
+      "cast": [
+        "c01",
+        "c03",
+        "c04"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "Three separate adults unknowingly interfere with the SAME empty theatrical chaise: white-curled Chunbai slips in a manuscript clue from the left, purple-coated Jin Xi moves a portrait medallion from behind, and orange-skirted Mi Xiaoluo's little tea arm bumps a cup from the right. Screens hide them from each other, but their independent movements combine into one impossible-looking scene. Three distinct faces, strong hierarchy, no gore.",
+      "art_path": "visual/assets/cards/art-v04/30.png",
+      "card_path": "visual/assets/cards/deck-v04/30-多人独立行凶.png",
+      "svg_path": "visual/assets/cards/deck-v04/30-多人独立行凶.svg",
+      "prompt_path": "visual/prompts/cards-v04/30.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/30.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nTWO LOCAL ARM CORRECTIONS, same three hiding people and props.\n1) Mi Xiaoluo behind the RIGHT gold screen: repair the CUP-TIPPING ARM from the shoulder beneath her puffed sleeve to an elbow near her waist and the articulated mechanical forearm reaching down-left toward the cup/saucer on the pink cushion. Upper arm and mechanical forearm must be comparable and believable in length; adjust the elbow closer to the waist, with a clear cuff/joint and ONE pincer/hand holding the cup apparatus. Her other hand beside her chin remains unchanged. No extra arm, long detached rod or hand from her hip.\n2) Chunbai at LOWER-LEFT: repair the arm secretly PLACING THE SEALED LETTER on the cushion. Start the black/red upper sleeve at her shoulder, descend to an elbow beside her ribs, then bend the forearm rightward toward the cyan wrist cuff and the existing letter-placing hand. Rotate elbow/cuff/palm consistently so fingers rest on/guide the paper naturally, not backwards or from the waist. Keep the other arm hidden if hidden. Preserve all three faces, Jin Xi's two hands/portrait/mask, screens, sofa, letter, cup and spill.\n",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/30.png",
+          "card_path": "visual/assets/cards/deck-v01/30-多人独立行凶.png",
+          "svg_path": "visual/assets/cards/deck-v01/30-多人独立行凶.svg",
+          "prompt_path": "visual/prompts/cards-v01/30.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        17,
+        18
+      ],
+      "revision_notes": [
+        "修正米小洛倾茶手臂长度；修正纯白聒噪放文书手臂的肩肘腕角度。"
+      ]
+    },
+    {
+      "name": "自杀伪装成他杀",
+      "qualities": [
+        "推理",
+        "心理"
+      ],
+      "explanation": "死者安排自己的死亡现场，使调查者误以为存在外部杀人者。",
+      "id": "31",
+      "cast": [
+        "c03",
+        "c05"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "Jin Xi reclines with absurdly theatrical X-eyes, secretly using a remote glove to position a fake external-attacker shadow behind a screen, turning his self-arranged collapse into a supposed intrusion. Gairui notices a tiny remote in the reclining actor's own hand and pauses with a resigned sigh. Bloodless cartoon stage scene, no self-harm method or injury detail, no rope or firearm.",
+      "art_path": "visual/assets/cards/art-v01/31.png",
+      "card_path": "visual/assets/cards/deck-v01/31-自杀伪装成他杀.png",
+      "svg_path": "visual/assets/cards/deck-v01/31-自杀伪装成他杀.svg",
+      "prompt_path": "visual/prompts/cards-v01/31.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 自杀伪装成他杀\nSTORY EVENT (DO NOT PRINT): 一具尸体，三种解释\nCHARACTERS: 金袭 (c03): 黑色勾状侧分与紫发束; 左眼下黑菱形痣; 紫色长燕尾外套; 细长四肢; 独立拿在手中的电青全息脸谱\n盖蕊 (c05): 长方脸与短尖灰胡须; 黑灰平头与白色鬓角; 矩形眼镜; 黑白黄法官式长礼服; 巨大金属书脊档案册与方印 ; 面对过多必须妥协的事的疲惫与无奈；眉毛内端轻抬、沉重眼睑、苦笑、微垂肩、盖章迟疑；表情参考为无奈接受与捏鼻梁叹气。\nEXACT SCENE:\nJin Xi reclines with absurdly theatrical X-eyes, secretly using a remote glove to position a fake external-attacker shadow behind a screen, turning his self-arranged collapse into a supposed intrusion. Gairui notices a tiny remote in the reclining actor's own hand and pauses with a resigned sigh. Bloodless cartoon stage scene, no self-harm method or injury detail, no rope or firearm."
+    },
+    {
+      "name": "他杀伪装成自杀或意外",
+      "qualities": [
+        "观察",
+        "科学",
+        "心理"
+      ],
+      "explanation": "把人为造成的死亡布置成自愿或偶然的结果，使调查者停止追查行凶者。",
+      "id": "32",
+      "cast": [
+        "c01",
+        "c03"
+      ],
+      "event": "一具尸体，三种解释",
+      "scene": "Chunbai, half-hidden by a red geometric backdrop, tries to dress a purple-coated theatrical collapsed Jin Xi into an implausible innocent accident tableau: one comically overturned chair and a neatly placed teacup. His actor's gloved hand lies in an obviously impossible position relative to the cup. Show the staging hand and the small contradictory clue; no wounds, no explicit method of death.",
+      "art_path": "visual/assets/cards/art-v01/32.png",
+      "card_path": "visual/assets/cards/deck-v01/32-他杀伪装成自杀或意外.png",
+      "svg_path": "visual/assets/cards/deck-v01/32-他杀伪装成自杀或意外.svg",
+      "prompt_path": "visual/prompts/cards-v01/32.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 他杀伪装成自杀或意外\nSTORY EVENT (DO NOT PRINT): 一具尸体，三种解释\nCHARACTERS: 纯白聒噪 (c01): 象牙白方卷假发; 红色细眼与眼下美人痣; 黑白猩红长外套; 红色多边形胸针; 电青数码羽毛笔与圆形单片镜\n金袭 (c03): 黑色勾状侧分与紫发束; 左眼下黑菱形痣; 紫色长燕尾外套; 细长四肢; 独立拿在手中的电青全息脸谱\nEXACT SCENE:\nChunbai, half-hidden by a red geometric backdrop, tries to dress a purple-coated theatrical collapsed Jin Xi into an implausible innocent accident tableau: one comically overturned chair and a neatly placed teacup. His actor's gloved hand lies in an obviously impossible position relative to the cup. Show the staging hand and the small contradictory clue; no wounds, no explicit method of death."
+    },
+    {
+      "name": "意外被误认成他杀",
+      "qualities": [
+        "重建",
+        "科学"
+      ],
+      "explanation": "意外过程与巧合痕迹被误拼成谋杀，使调查者寻找实际不存在的凶手。",
+      "id": "33",
+      "cast": [
+        "c02",
+        "c04"
+      ],
+      "event": "永远准点的下午茶",
+      "scene": "A harmless runaway chain reaction is visible in one exaggerated tea-room diagonal: Mi Xiaoluo's serving arm nudges a cup, the saucer tilts a candlestick, and a lightweight screen flops onto an empty coat stand. Boxi sternly points at the innocent teapot as if accusing a murderer. Clear comic physical accident misread as conspiracy, no injured person.",
+      "art_path": "visual/assets/cards/art-v01/33.png",
+      "card_path": "visual/assets/cards/deck-v01/33-意外被误认成他杀.png",
+      "svg_path": "visual/assets/cards/deck-v01/33-意外被误认成他杀.svg",
+      "prompt_path": "visual/prompts/cards-v01/33.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 意外被误认成他杀\nSTORY EVENT (DO NOT PRINT): 永远准点的下午茶\nCHARACTERS: 波西 (c02): 深棕肤色与方下巴; 小块黑胡子; 带橙色帽羽的海军蓝角帽; 橙色马甲与蓝色长外套; 圆形计时器与机械前臂 ; 严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。\n米小洛 (c04): 深紫双发髻; 黑色六角大眼镜; 橙黄裙装与象牙白围裙; 腰间机械茶盘; 带绿色观察窗的橙色茶壶\nEXACT SCENE:\nA harmless runaway chain reaction is visible in one exaggerated tea-room diagonal: Mi Xiaoluo's serving arm nudges a cup, the saucer tilts a candlestick, and a lightweight screen flops onto an empty coat stand. Boxi sternly points at the innocent teapot as if accusing a murderer. Clear comic physical accident misread as conspiracy, no injured person."
+    },
+    {
+      "name": "不可靠叙述者",
+      "qualities": [
+        "推理",
+        "心理",
+        "语用"
+      ],
+      "explanation": "叙述者的隐瞒、偏见或认知异常使记录偏离事实，读者必须重新判断哪些叙述可信。",
+      "id": "34",
+      "cast": [
+        "c01"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Chunbai Guozao alone confidently narrates with a raised cyan feather quill and conceals a folded manuscript behind her back. Two cyan inset projections contradict one another: presenting an intact invitation versus tearing it. Each projected person has anatomically coherent arms. No reporter or camera.",
+      "art_path": "visual/assets/cards/art-v02/34-refined.png",
+      "card_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.png",
+      "svg_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.svg",
+      "prompt_path": "visual/prompts/cards-v02/34-refine.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/34.png"
+      ],
+      "prompt": "Edit ONLY the upper-right cyan holographic inset of this existing card illustration. Output one portrait artwork at 1024x1536, same graphic angular 2D cel cartoon and composition, no title, no card frame or new text.\n\nThe main large white-curled woman must remain entirely unchanged. Her two real hands, raised cyan quill, hidden folded manuscript, face, clothing and silhouette are approved. The left holographic panel and every other area are also approved.\n\nLOCAL ANATOMY FIX: the small projected white-curled woman inside the UPPER-RIGHT CYAN RECTANGULAR PANEL currently has THREE hands: two hands tearing the letter near her face, plus an unnecessary third lower hand writing with a pen. DELETE the lower writing arm, hand and pen completely. Retain exactly TWO arms and TWO hands in that inset, both attached naturally to the two shoulders, gripping the two halves of a torn letter at face/chest height. Reconstruct a clean black/ivory bodice and a quiet tabletop beneath, with no leftover sleeve, disconnected fingers, quill or writing hand. The two raised letter-holding hands are the ONLY hands in that inset. Preserve its cyan monochrome, panel border and placement. No extra people anywhere. This is a localized correction, not a redesign.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/34.png",
+        "card_path": "visual/assets/cards/deck-v01/34-不可靠叙述者.png",
+        "svg_path": "visual/assets/cards/deck-v01/34-不可靠叙述者.svg",
+        "prompt_path": "visual/prompts/cards-v01/34.txt"
+      },
+      "review_comments": [
+        21,
+        22
+      ],
+      "revision_notes": [
+        "改为纯白聒噪单人卡，移除记者与相机。",
+        "修正双手和腕臂连接，以自然持笔和身后藏稿动作表现不可靠叙述。"
+      ],
+      "revision_history": [
+        {
+          "art_path": "visual/assets/cards/art-v02/34.png",
+          "prompt_path": "visual/prompts/cards-v02/34.txt",
+          "reason": "初次修订，单人构图；后续修正右上投影多余手臂。"
+        }
+      ]
+    },
+    {
+      "name": "叙述中的身份误认",
+      "qualities": [
+        "推理",
+        "语用"
+      ],
+      "explanation": "利用姓名、人称、称谓或属性信息的歧义，使读者错误判断人物身份或人数。",
+      "id": "35",
+      "cast": [
+        "c03",
+        "c05"
+      ],
+      "event": "两次落款的邀请函",
+      "scene": "Two portrait-shaped narrative windows appear to show the SAME formally addressed guest, yet one contains Jin Xi's purple sleeve and diamond beauty mark, while the other contains a broad navy-and-orange coat silhouette. Gairui holds the invitation and ruefully tilts his glasses as he spots the ambiguous reference. Jin Xi's real amused face peeks between the windows. Reference to identity is conveyed visually, no written name.",
+      "art_path": "visual/assets/cards/art-v02/35.png",
+      "card_path": "visual/assets/cards/deck-v02/35-叙述中的身份误认.png",
+      "svg_path": "visual/assets/cards/deck-v02/35-叙述中的身份误认.svg",
+      "prompt_path": "visual/prompts/cards-v02/35.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/35.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nRepair ONLY the HEAD STRUCTURES in the TWO SMALL FRAMED PORTRAITS across the TOP. Each portrait must show one coherent adult head in clear profile/three-quarter profile: complete connected cranium, forehead, eye/brow, single nose, lips, chin, jaw, one visible ear and a short neck joining its collar. No cut-off face wedge, hollow missing skull, duplicated nose or facial pieces without a head. LEFT portrait uses Jin Xi's true hooked black/violet hairstyle, pale long face and diamond cheek mark (reference 2). RIGHT portrait uses Boxi's broad dark-brown square face, small black moustache, navy/orange collar and cropped dark hair (reference 3); an orange-plumed hat may be included if it fits the frame naturally. Their distinct identities should be recognizable while the two portraits keep original frame sizes and positions. Preserve real Gairui and Jin Xi below, invitation, holographic mask, lighting and room.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/35.png",
+        "card_path": "visual/assets/cards/deck-v01/35-叙述中的身份误认.png",
+        "svg_path": "visual/assets/cards/deck-v01/35-叙述中的身份误认.svg",
+        "prompt_path": "visual/prompts/cards-v01/35.txt"
+      },
+      "review_comments": [
+        23
+      ],
+      "revision_notes": [
+        "重绘上方两幅画像的头颅、面部轮廓与颈肩连接。"
+      ]
+    },
+    {
+      "name": "叙述中的时间错接",
+      "qualities": [
+        "重建",
+        "语用"
+      ],
+      "explanation": "把不同年代、时段或被省略的过程编排成貌似连续的叙述，使读者接错事件时间线。",
+      "id": "36",
+      "cast": [
+        "c01",
+        "c02"
+      ],
+      "event": "首发前一分钟",
+      "scene": "Chunbai splices two large floating manuscript/story panels into an apparently continuous strip, but the scene lighting and clock hands abruptly jump across the join. Boxi sternly points to the tiny temporal seam with his chronometer held level. Red/ivory panel on one side, midnight blue/cyan on the other; same recurring props link the two moments. No printed time stamps or readable text.",
+      "art_path": "visual/assets/cards/art-v04/36.png",
+      "card_path": "visual/assets/cards/deck-v04/36-叙述中的时间错接.png",
+      "svg_path": "visual/assets/cards/deck-v04/36-叙述中的时间错接.svg",
+      "prompt_path": "visual/prompts/cards-v04/36.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/36.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET: an approved mystery-card illustration. Output ONE revised 1024x1536 portrait artwork layer. No card border, title, UI, labels, numbers or anatomy diagrams.\nPreserve this exact original angular 2D comic style: bold black contours, hard polygonal cel-color planes, warm ivory, black, vivid red, purple and cyan, sparse halftone; extravagant adult cartoon black comedy. Retain the approved large angular heads and character silhouettes, not realistic anatomy or a different drawing style.\nThis is an ANATOMY CORRECTION, not a redesign. Change only the specified limbs/body connection and the small immediately adjoining cloth/background needed to reconstruct them. Keep all other faces, hair, costume colors, props, expressions, framing and previously approved corrections. Each affected limb must have ONE plausible shoulder/hip -> upper arm/thigh -> elbow/knee -> forearm/shin -> wrist/ankle chain, with consistent depth and length. No extra hand, detached wrist, branching arm or limb passing through a body or furniture. You may simplify a bend or adjust a local pose to make it physically clear.\nLOCAL REQUEST:\nCorrect the LIMB OVERLAP between the two people below the day/night panels. Keep all clock faces, both faces and the panels unchanged.\nRebuild Chunbai's raised explanatory arm so its shoulder -> upper sleeve -> elbow -> upright forearm -> open palm chain stays clearly to the LEFT of the large pocket watch, with the elbow closer to her own ribs. Her white cuff/sleeve must not merge into Boxi's hand or pass through the watch.\nKeep Boxi's watch-supporting arm as ONE continuous mechanical forearm from his image-right elbow, crossing IN FRONT of his own vest to a palm directly UNDER the watch. The wrist and silver fingers support its weight naturally. Separate this arm from Chunbai's ivory sleeve by a crisp outline and a small negative gap; correct any interpenetrating contours. Boxi's OTHER pointing arm remains behind this near arm, attached to its own shoulder and pointing toward the cyan seam. Exactly two arms per person; no shared elbow, fused sleeve, floating wrist or arm through another body. Preserve the rest of the scene.\n",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/36.png",
+        "card_path": "visual/assets/cards/deck-v01/36-叙述中的时间错接.png",
+        "svg_path": "visual/assets/cards/deck-v01/36-叙述中的时间错接.svg",
+        "prompt_path": "visual/prompts/cards-v01/36.txt"
+      },
+      "review_comments": [
+        24
+      ],
+      "revision_notes": [
+        "修正中央手臂的肩—肘—腕连续结构、持表承重和透视遮挡。",
+        "修正纯白聒噪解释手臂与波西托表机械臂的前后穿插及关节关系。"
+      ],
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/36.png",
+          "card_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.png",
+          "svg_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.svg",
+          "prompt_path": "visual/prompts/cards-v02/36.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ],
+      "review_comments_v04": [
+        19
+      ]
+    },
+    {
+      "name": "叙述中的地点误认",
+      "qualities": [
+        "重建",
+        "语用"
+      ],
+      "explanation": "隐去或模糊地点信息，借语言、风俗或叙述衔接让读者误认故事发生的地域或空间。",
+      "id": "37",
+      "cast": [
+        "c03",
+        "c06"
+      ],
+      "event": "三把椅子，四位来宾",
+      "scene": "Jin Xi pulls two apparently matching salon backdrops together like one room. Wenren Xing looks through her camera and notices their windows: one opens onto the manor courtyard, the other onto a distant 22nd-century skyline. The seam, mismatched floor geometry and different window views reveal two locations passed off as one. Character faces and camera safely centered.",
+      "art_path": "visual/assets/cards/art-v02/37.png",
+      "card_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.png",
+      "svg_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.svg",
+      "prompt_path": "visual/prompts/cards-v02/37.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/37.png"
+      ],
+      "prompt": "Edit the FIRST supplied image, the existing original illustration for a Chinese mystery card. It is the EDIT TARGET. Any later images are CHARACTER DESIGN REFERENCES ONLY. Output ONE revised portrait illustration, 1024x1536, same artwork-only format, no card frame, no title/quality icons, no new words, logo or UI.\nPreserve the approved bold angular 2D cartoon: thick black contours, hard cel-color planes, warm ivory/black/red/cyan and saturated accents, geometric cut-paper forms, sparse halftone, 22nd-century adults roleplaying eighteenth-century detectives in a stylized salon. Humorous and theatrical, not horror; no new injury or gore.\nThis is a targeted revision from the user's marked review. Unless the specific request below explicitly calls for a new composition, preserve framing, character faces, hairstyles, outfit colors, props, lighting and all unmentioned areas closely. Correct real anatomy/topology, not just surface decoration. Do not paste numbered markers or annotation labels into the output.\nUSER REQUESTS FOR THIS CARD:\nJin Xi currently has THREE arms. REMOVE the EXTRA CENTRAL arm that holds the cyan holographic mask, including its floating palm, cyan mechanical forearm, ivory cuff and any extra shoulder/sleeve attachment across his chest. Reconstruct the small exposed coat/chest region naturally.\nHe must have EXACTLY TWO arms: his left hand grips the LEFT curtain and his right hand grips the RIGHT curtain, each from its own shoulder, with clear elbows/wrists. Keep these two curtain-pulling hands and the same theatrical pose. The mask may remain as a small AUTOMATICALLY FLOATING hologram near his upper-right shoulder, supported by no hand/arm, or be removed if that makes the repair cleaner. No spare hand hidden behind the mask. Preserve the reporter, both window views, cyan scene panels, chairs, black-violet hair, face and the two-location stage illusion.",
+      "previous_version": {
+        "art_path": "visual/assets/cards/art-v01/37.png",
+        "card_path": "visual/assets/cards/deck-v01/37-叙述中的地点误认.png",
+        "svg_path": "visual/assets/cards/deck-v01/37-叙述中的地点误认.svg",
+        "prompt_path": "visual/prompts/cards-v01/37.txt"
+      },
+      "review_comments": [
+        25
+      ],
+      "revision_notes": [
+        "删除金袭中间托面具的第三只手臂，保留双手拉帷幕。"
+      ]
+    },
+    {
+      "name": "普通文字中的密文",
+      "qualities": [
+        "观察",
+        "推理"
+      ],
+      "explanation": "让信件、清单等普通文字兼具隐藏编码，使表层内容遮住真正要传递的信息。",
+      "id": "38",
+      "cast": [
+        "c05",
+        "c01"
+      ],
+      "event": "两次落款的邀请函",
+      "scene": "Gairui's archive book and an ordinary invitation are held beneath Chunbai's cyan scanning monocle: innocent rows of black manuscript marks lift into a second layer of yellow-and-cyan geometric code. Chunbai acts as if it is merely a shopping list; the tired judge finally raises one interested eyebrow. Big clear double reading of ONE paper, no literal readable letters or numbers, no technical cryptography instructions.",
+      "art_path": "visual/assets/cards/art-v01/38.png",
+      "card_path": "visual/assets/cards/deck-v01/38-普通文字中的密文.png",
+      "svg_path": "visual/assets/cards/deck-v01/38-普通文字中的密文.svg",
+      "prompt_path": "visual/prompts/cards-v01/38.txt",
+      "status": "complete",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+      ],
+      "prompt": "Create ONE original full-bleed illustrated scene for a Chinese mobile mystery card game, portrait approximately 1024x1536. This output is the ILLUSTRATION LAYER ONLY. DO NOT draw any card frame, black title spine, quality bookmarks, typography, captions, letters, numbers, logo, UI or character-sheet panels. A shared precise card UI will be composed separately.\nREFERENCE IMAGES: the first reference establishes the exact approved original drawing style. The other references are the named recurring characters appearing in this scene. Use only their character designs, NOT the reference-sheet layout, poses or facial-study panels. New dynamic narrative scene, not pasted standing portraits.\nSTYLE: extravagant angular 2D comic illustration, high saturation, strong black and warm-ivory masses, hard-edged polygonal geometry, bold black contours, flat cel colors, sparse halftone. Graphic JRPG poster energy and Soviet Constructivist diagonals, wedges and circles; irreverent adult cartoon black comedy. Cohesive with supplied original sheets, no borrowed franchise characters. Not realistic, not painterly, not generic soft anime. Faces are expressive and distinct.\nWORLD: six 22nd-century ADULT mystery novelists roleplay 18th-century detectives in the reconfigurable Unfinished Manuscript Manor. Tricorn/bicorn hats, jabots, frock coats, waistcoats, pannier skirts and buckled shoes coexist with cyan holograms and compact mechanical cuffs/serving arms. NOT Victorian trenchcoat/deerstalker costume, not steampunk. The manor interiors use sharp stylized Rococo shapes, not detailed photorealistic backgrounds.\nCOMPOSITION: ONE continuous scene with a single immediately readable visual joke or trick. Use dramatic asymmetry and foreground/midground, large recognizable faces and signature props. Keep ALL crucial faces, hands and evidence within the central 76 percent of the image width, with about 12 percent safe space on both sides, because the artwork will be placed in a tall right-hand card window. Extend the background fully to all four edges. Show no more than the named 1–3 main characters, with strong hierarchy. Background color planes can reach edges; avoid cutting key action near an edge. Do not reserve a blank left strip.\nTONE: theatrical, witty, exaggerated black comedy, NEVER horror. Apparent victims are intact stylized adults, cartoon stage silhouettes or X-eyed actors, fully clothed. No realistic injury, exposed anatomy or gore; no procedural killing or self-harm detail. No blood-state symbol: the user wants ONE shared version per card.\nCHARACTER INVARIANTS: preserve each supplied person's age, build, face, hairstyle, costume colors and signature prop. Boxi is broad, navy/orange, stern, alert, disciplined and seriously punctual. Gairui is tall black/ivory/yellow, weary heavy-lidded, rueful and resigned to compromises, not furious. Chunbai Guozao is the sharp white square-curled woman with scarlet-lined black coat and cyan quill. Jin Xi is the thin purple-coated male actor with black/violet hook hair and diamond cheek mark. Mi Xiaoluo is the round adult woman with aubergine buns, large hexagonal glasses and orange/yellow tea apparatus. Wenren Xing is the pink side-ponytail adult reporter with a tiny tricorn, freckles and cyan trumpet-lens camera.\n\nCARD SUBJECT (DO NOT PRINT): 普通文字中的密文\nSTORY EVENT (DO NOT PRINT): 两次落款的邀请函\nCHARACTERS: 盖蕊 (c05): 长方脸与短尖灰胡须; 黑灰平头与白色鬓角; 矩形眼镜; 黑白黄法官式长礼服; 巨大金属书脊档案册与方印 ; 面对过多必须妥协的事的疲惫与无奈；眉毛内端轻抬、沉重眼睑、苦笑、微垂肩、盖章迟疑；表情参考为无奈接受与捏鼻梁叹气。\n纯白聒噪 (c01): 象牙白方卷假发; 红色细眼与眼下美人痣; 黑白猩红长外套; 红色多边形胸针; 电青数码羽毛笔与圆形单片镜\nEXACT SCENE:\nGairui's archive book and an ordinary invitation are held beneath Chunbai's cyan scanning monocle: innocent rows of black manuscript marks lift into a second layer of yellow-and-cyan geometric code. Chunbai acts as if it is merely a shopping list; the tired judge finally raises one interested eyebrow. Big clear double reading of ONE paper, no literal readable letters or numbers, no technical cryptography instructions."
+    }
+  ],
+  "revision": "19 anatomy comments / 16 affected cards",
+  "previous_manifest": "visual/cards-v03.json"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "23",
+  "name": "移用真实文书",
+  "comments": [
+    13
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-93fdd3a3-0625-4790-b7b9-988a650c59b1.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/23.png",
+  "art_path": "visual/assets/cards/art-v04/23.png",
+  "prompt_path": "visual/prompts/cards-v04/23.txt",
+  "final_art_path": "visual/assets/cards/art-v04/23.png",
+  "final_prompt_path": "visual/prompts/cards-v04/23.txt"
+}

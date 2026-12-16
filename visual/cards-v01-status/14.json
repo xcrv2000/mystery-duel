@@ -1,0 +1,12 @@
+{
+  "id": "14",
+  "name": "目击盲区",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/14.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-f9de67df-5372-4bbc-9b4b-2aa57233994f.png",
+  "prompt_path": "visual/prompts/cards-v01/14.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

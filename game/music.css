@@ -1,0 +1,24 @@
+#mystery-wireframe-review.ap-game #wr-phone {
+  & .wf-page[data-screen=home] .wf-top:has(.gx-home-tools) {flex-wrap:nowrap; gap:0; padding:8px 12px; min-height:50px; left:0; max-width:100%; justify-content:flex-end}
+  & .wf-page[data-screen=home] .wf-top>.gx-home-tools {position:relative; width:auto; height:auto; overflow:visible; clip-path:none; display:flex; flex:none; flex-wrap:nowrap; align-items:center; justify-content:flex-end; margin-left:auto; gap:7px; min-width:0; max-width:100%}
+  & .gx-home-tools .gx-music-toggle {width:32px; min-height:34px; padding:5px; flex:none}
+  & .gx-music-toggle svg {width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+  & .gx-home-profile {gap:5px; min-width:0; max-width:114px; padding:0 0 0 2px; min-height:35px}
+  & .gx-home-profile .gx-avatar {width:34px}
+  & .gx-home-player-name {max-width:64px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:11px}
+  & .gx-music-display {position:relative; overflow:hidden; white-space:nowrap; min-width:0}
+  & .gx-music-home {width:144px; height:30px; display:flex; align-items:center; border:1px solid var(--blue); background:#063444d9; color:var(--blue); box-shadow:0 0 9px #49e6ff3b,inset 0 0 8px #49e6ff16; font:11px/1.4 Consolas,'Microsoft YaHei',monospace; letter-spacing:.03em}
+  & .gx-music-scroll-text {display:block; width:max-content; flex:none; animation:gx-music-scroll var(--music-duration,16s) linear infinite; will-change:transform}
+  & .gx-music-scroll-text::after {content:attr(data-repeat); padding-inline:24px}
+  & .gx-music-menu {margin-top:auto; padding-top:18px; color:var(--dim); font-size:11px; line-height:1.6; width:100%; flex:none}
+  & .gx-music-menu[data-music-state=error], & .gx-music-home[data-music-state=error] {color:#ffa1b2}
+  @container phone (max-width:350px) {
+    & .gx-music-home {width:118px}
+    & .gx-home-player-name {max-width:48px}
+  }
+}
+@keyframes gx-music-scroll {from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  #mystery-wireframe-review.ap-game #wr-phone .gx-music-scroll-text {animation:none; will-change:auto; padding-left:7px; max-width:100%; overflow:hidden; text-overflow:ellipsis}
+  #mystery-wireframe-review.ap-game #wr-phone .gx-music-scroll-text::after {display:none}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "23",
+  "name": "移用真实文书",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/23.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-4fcf36dd-1886-4aaa-b36b-669a92fee30f.png",
+  "prompt_path": "visual/prompts/cards-v01/23.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+  ]
+}

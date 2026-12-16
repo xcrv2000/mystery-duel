@@ -1,0 +1,9 @@
+node_modules/
+data/
+test/screens/
+test/.baseline-*
+visual/render-work/
+visual/*.zip
+*.log
+.env
+.env.*

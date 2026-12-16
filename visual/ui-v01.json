@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "type": "mobile_portrait_visual_prototype",
+  "prototype": "visual/prototypes/手机竖屏UI-v01.html",
+  "source_cards": "visual/cards-v06.json",
+  "source_effects": "推理小说家的对决 设计06：血染效果审校.md",
+  "source_cast": "visual/characters.json",
+  "screens": [
+    {
+      "key": "home",
+      "png": "visual/prototypes/screens-v01/home-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=home"
+    },
+    {
+      "key": "room",
+      "png": "visual/prototypes/screens-v01/room-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=room"
+    },
+    {
+      "key": "deck",
+      "png": "visual/prototypes/screens-v01/deck-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=deck"
+    },
+    {
+      "key": "setup",
+      "png": "visual/prototypes/screens-v01/setup-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=setup"
+    },
+    {
+      "key": "battle",
+      "png": "visual/prototypes/screens-v01/battle-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=battle"
+    },
+    {
+      "key": "card",
+      "png": "visual/prototypes/screens-v01/card-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=card"
+    },
+    {
+      "key": "investigation",
+      "png": "visual/prototypes/screens-v01/investigation-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=investigation"
+    },
+    {
+      "key": "support",
+      "png": "visual/prototypes/screens-v01/support-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=support"
+    },
+    {
+      "key": "result",
+      "png": "visual/prototypes/screens-v01/result-390x844.png",
+      "route": "visual/prototypes/手机竖屏UI-v01.html?screen=result"
+    }
+  ],
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 360,
+      "height": 640
+    },
+    {
+      "width": 430,
+      "height": 932
+    }
+  ],
+  "variants": [
+    "standard",
+    "poster",
+    "compact"
+  ],
+  "cardDefinitions": 38,
+  "effectDefinitions": 76,
+  "characterDefinitions": 6,
+  "missingAssets": [],
+  "exports": [
+    {
+      "name": "battle-360x640.png",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "name": "battle-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "battle-430x932.png",
+      "width": 430,
+      "height": 932
+    },
+    {
+      "name": "card-360x640.png",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "name": "card-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "deck-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "home-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "investigation-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "result-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "review-desktop-1170x960.png",
+      "width": 1170,
+      "height": 960
+    },
+    {
+      "name": "room-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "setup-390x844.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "support-360x640.png",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "name": "support-390x844.png",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "checks": "visual/ui-v01-check.json",
+  "main_board": "visual/手机竖屏UI总览-v01.png",
+  "core_board": "visual/手机竖屏UI核心界面-v01.png",
+  "limitations": [
+    "固定示例局面",
+    "未实现所有效果结算",
+    "无联机服务或完整电脑"
+  ],
+  "verification": {
+    "passed": true,
+    "scenarios": 45,
+    "runtimeErrors": []
+  },
+  "card_asset_revision": 6
+}

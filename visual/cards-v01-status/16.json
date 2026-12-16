@@ -1,0 +1,13 @@
+{
+  "id": "16",
+  "name": "消失的凶器",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/16.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-83bf3e3f-d63c-4919-bd28-3d20bcbbf659.png",
+  "prompt_path": "visual/prompts/cards-v01/16.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "version": 6,
+  "cards": 38,
+  "replaced": [
+    "22",
+    "24"
+  ],
+  "newComposition": "22",
+  "occlusionCorrected": "24",
+  "uiChecks": 45,
+  "issues": []
+}

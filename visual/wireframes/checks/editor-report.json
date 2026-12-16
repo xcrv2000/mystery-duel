@@ -1,0 +1,467 @@
+{
+  "passed": true,
+  "checks": 115,
+  "errors": [],
+  "details": [
+    {
+      "passed": true,
+      "name": "browse, comment and edit controls available"
+    },
+    {
+      "passed": true,
+      "name": "direct text editing changes the actual wireframe"
+    },
+    {
+      "passed": true,
+      "name": "selected content block changes order"
+    },
+    {
+      "passed": true,
+      "name": "text edits saved to workspace JSON"
+    },
+    {
+      "passed": true,
+      "name": "spacing and block order saved to workspace JSON"
+    },
+    {
+      "passed": true,
+      "name": "element annotation saved with an anchor"
+    },
+    {
+      "passed": true,
+      "name": "original page review notes saved to workspace JSON"
+    },
+    {
+      "passed": true,
+      "name": "direct text edits restored after reload"
+    },
+    {
+      "passed": true,
+      "name": "anchored annotation restored after reload"
+    },
+    {
+      "passed": true,
+      "name": "layout restored after reload"
+    },
+    {
+      "passed": true,
+      "name": "restore original leaves review comments available"
+    },
+    {
+      "passed": true,
+      "name": "original clickable flow works with editor wrappers"
+    },
+    {
+      "passed": true,
+      "name": "welcome editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "home editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "profile editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "join editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "decks editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "editor editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "library editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "copies editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "import editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "export editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "room editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "setup editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "battle editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "waiting editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "target editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "investigation editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "support editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "resolution editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "card editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "scene editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "known editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "grave editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "menu editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "rules editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "surrender editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "result editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "messages editor layout at 320px"
+    },
+    {
+      "passed": true,
+      "name": "welcome editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "home editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "profile editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "join editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "decks editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "editor editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "library editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "copies editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "import editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "export editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "room editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "setup editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "battle editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "waiting editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "target editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "investigation editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "support editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "resolution editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "card editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "scene editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "known editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "grave editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "menu editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "rules editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "surrender editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "result editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "messages editor layout at 390px"
+    },
+    {
+      "passed": true,
+      "name": "welcome editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "home editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "profile editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "join editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "decks editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "editor editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "library editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "copies editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "import editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "export editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "room editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "setup editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "battle editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "waiting editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "target editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "investigation editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "support editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "resolution editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "card editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "scene editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "known editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "grave editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "menu editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "rules editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "surrender editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "result editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "messages editor layout at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "no browser runtime errors"
+    }
+  ]
+}

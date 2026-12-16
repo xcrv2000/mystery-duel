@@ -1,0 +1,87 @@
+{
+  "version": 3,
+  "status": "reviewed",
+  "comment_count": 3,
+  "affected_cards": 3,
+  "jobs": [
+    {
+      "id": "01",
+      "name": "身份替换",
+      "comments": [
+        1
+      ],
+      "notes": "修正上方右侧白色卷发画像的眼部结构。保留此前互换的发型与发色。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/01.png",
+      "art_path": "visual/assets/cards/art-v03/01.png",
+      "prompt_path": "visual/prompts/cards-v03/01.txt",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v03/01-身份替换.png",
+      "review_result": "右上白色卷发画像的眼部已改成与眼窝衔接的窄眼型，补全眼睑、虹膜与瞳孔。此前互换的发型发色保留。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/01.png",
+          "card_path": "visual/assets/cards/deck-v02/01-身份替换.png",
+          "svg_path": "visual/assets/cards/deck-v02/01-身份替换.svg",
+          "prompt_path": "visual/prompts/cards-v02/01.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "因果错置",
+      "comments": [
+        2
+      ],
+      "notes": "重画上方证据照片内的椅子，最终采用正立三分之四视图，明确各部位结构。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/10.png",
+      "art_path": "visual/assets/cards/art-v03/10-refined.png",
+      "prompt_path": "visual/prompts/cards-v03/10-refine.txt",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v03/10-因果错置.png",
+      "review_result": "上方证据照片改为结构清楚的正立红金扶手椅，座面、靠背、扶手和椅腿连接连贯。首轮倒椅修订另存，最终使用第二轮重画。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/10.png",
+          "card_path": "visual/assets/cards/deck-v02/10-因果错置.png",
+          "svg_path": "visual/assets/cards/deck-v02/10-因果错置.svg",
+          "prompt_path": "visual/prompts/cards-v02/10.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/10.png",
+          "prompt_path": "visual/prompts/cards-v03/10.txt",
+          "reason": "第一轮倒椅结构仍不够清楚，改用正立椅子与清晰三分之四视图。"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "意想不到的凶器",
+      "comments": [
+        3
+      ],
+      "notes": "将墙上茶壶影子右侧改成实心渐细的壶嘴；左侧保留闭合把手。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/17.png",
+      "art_path": "visual/assets/cards/art-v03/17.png",
+      "prompt_path": "visual/prompts/cards-v03/17.txt",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.png",
+      "review_result": "墙上茶壶影子右侧为实心渐细上扬壶嘴，左侧为开孔把手。真实茶壶保留。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/17.png",
+          "card_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.png",
+          "svg_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.svg",
+          "prompt_path": "visual/prompts/cards-v02/17.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        }
+      ]
+    }
+  ],
+  "review_date": "2026-12-13"
+}

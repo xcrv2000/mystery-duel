@@ -1,0 +1,11 @@
+{
+  "id": "37",
+  "name": "叙述中的地点误认",
+  "comments": [
+    25
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-859ebf78-0759-4dff-9af9-072be04f72d6.png",
+  "art_path": "visual/assets/cards/art-v02/37.png",
+  "prompt_path": "visual/prompts/cards-v02/37.txt"
+}

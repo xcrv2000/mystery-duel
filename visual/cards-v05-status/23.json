@@ -1,0 +1,12 @@
+{
+  "id": "23",
+  "name": "移用真实文书",
+  "source_art": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/23.png",
+  "generated_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-ba1aeacd-6f4f-41db-a800-437f6d12aa3f.png",
+  "art_path": "visual/assets/cards/art-v05/23.png",
+  "prompt_path": "visual/prompts/cards-v05/23.txt",
+  "status": "reviewed",
+  "date": "2026-12-13",
+  "final_art_path": "visual/assets/cards/art-v05/23.png",
+  "final_prompt_path": "visual/prompts/cards-v05/23.txt"
+}

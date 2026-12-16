@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111116">
+  <title>推理小说家的对决 · 手机竖屏UI</title>
+  <link rel="stylesheet" href="ui-v01.css">
+</head>
+<body>
+  <div class="review-shell">
+    <aside class="review-left" aria-label="界面预览导航">
+      <a class="review-brand" href="?screen=battle"><span>未定稿公馆</span><b>竖屏界面<br>视觉原型<span class="red"> / 01</span></b></a>
+      <p class="review-caption">沿用38张诡计卡的美术语言</p>
+      <nav id="review-nav"></nav>
+      <div class="review-foot">示例局面 · 交互演示<br>非联机与完整规则引擎</div>
+    </aside>
+    <section class="preview-stage" aria-label="手机界面">
+      <div class="device-label"><span id="device-label">390 × 844</span><span>PORTRAIT / TOUCH</span></div>
+      <div class="phone" id="device">
+        <main id="app"></main>
+        <div id="overlay-root"></div>
+        <div id="toast" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+    <aside class="review-right">
+      <span class="eyebrow">界面说明</span>
+      <h1 id="review-title">对战桌面</h1>
+      <p id="review-description"></p>
+      <div class="review-route"><span>试着操作</span><p id="review-hint"></p></div>
+      <div class="review-palette"><span>六种素质，沿用卡面</span><div id="review-qualities"></div></div>
+      <a class="review-link" href="../卡牌总览-v06.html">查看38张卡面 <span>↗</span></a>
+      <details class="tweaks" open><summary>Tweaks</summary>
+        <label>构图密度<select id="variant"><option value="standard">标准 · 黑白秩序</option><option value="poster">演出 · 斜向冲击</option><option value="compact">紧凑 · 信息优先</option></select></label>
+        <label>设备尺寸<select id="viewport"><option value="390,844">390 × 844</option><option value="360,640">360 × 640</option><option value="430,932">430 × 932</option></select></label>
+        <label>计时状态<select id="timer-mode"><option value="response">本次响应</option><option value="long">个人长考</option><option value="reconnect">断线重连</option></select></label>
+        <label class="check"><input id="more-cards" type="checkbox">展示8张手牌</label>
+        <label class="check"><input id="large-type" type="checkbox">放大规则正文</label>
+        <label class="check"><input id="reduce-motion" type="checkbox">减少动态效果</label>
+      </details>
+    </aside>
+  </div>
+  <script>window.uiErrors=[];window.addEventListener('error',e=>window.uiErrors.push(e.message));window.addEventListener('unhandledrejection',e=>window.uiErrors.push(String(e.reason)));</script>
+  <script src="ui-data-v01.js"></script>
+  <script src="ui-v01.js"></script>
+</body>
+</html>

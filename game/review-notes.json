@@ -1,0 +1,4510 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797407655717,
+  "text": {
+    "solo/home": {},
+    "solo/rules": {},
+    "tutorial/lessonletter": {},
+    "solo/editor": {},
+    "solo/decks": {},
+    "solo/prepare": {},
+    "tutorial/lessonflow": {},
+    "tutorial/lessontour": {},
+    "tutorial/setup/setup": {},
+    "tutorial/target/setup/place": {},
+    "tutorial/setup/refill": {},
+    "tutorial/battle/play": {},
+    "tutorial/result": {},
+    "solo/profile": {},
+    "tutorial/scene/play": {},
+    "tutorial/hints/play": {}
+  },
+  "layout": {
+    "solo/home": {},
+    "tutorial/setup/setup": {},
+    "tutorial/target/setup/place": {},
+    "tutorial/setup/refill": {},
+    "tutorial/battle/play": {},
+    "tutorial/hints/play": {},
+    "tutorial/target/play/investigate": {},
+    "tutorial/target/play/place": {},
+    "tutorial/result": {},
+    "tutorial/battle/continue": {},
+    "tutorial/battle/support": {},
+    "tutorial/card/continue": {},
+    "solo/room": {},
+    "solo/roomdeck": {},
+    "solo/setup/setup": {},
+    "solo/card/setup": {},
+    "solo/target/setup/place": {},
+    "solo/battle/play": {},
+    "solo/target/play/investigate": {},
+    "solo/target/play/place": {},
+    "solo/battle/support": {},
+    "solo/response/pick": {},
+    "solo/battle/continue": {},
+    "solo/result": {},
+    "solo/decks": {},
+    "solo/editor": {},
+    "solo/cardbacks": {},
+    "solo/achievements": {},
+    "solo/prepare": {},
+    "tutorial/menu/setup": {},
+    "solo/battle/pick": {},
+    "solo/card/play": {},
+    "solo/grave/continue": {},
+    "solo/card/continue": {},
+    "solo/menu/continue": {},
+    "solo/menu/play": {},
+    "solo/rules/play": {},
+    "solo/surrender/play": {},
+    "solo/eliminated/play": {},
+    "solo/messages": {},
+    "solo/rules": {},
+    "solo/card": {},
+    "solo/library": {},
+    "tutorial/lessonletter": {},
+    "tutorial/lessonflow": {},
+    "tutorial/lessontour": {},
+    "solo/profile": {},
+    "tutorial/scene/play": {}
+  },
+  "comments": [
+    {
+      "id": "26ffb49c-795e-449f-93dc-930699a8f500",
+      "page": "tutorial/target/play/investigate",
+      "createdAt": "2026-12-16T00:35:09.291Z",
+      "scope": "element",
+      "anchor": "v5/@target.investigate.3/10k8wyw",
+      "anchorLabel": "调查波西的现场Ⅱ。误导含有观察或推理或科学即可识破。",
+      "body": "这里，有三项素质时，应该用“A、B或C”，而非“A或B或C”",
+      "status": "implemented",
+      "editedAt": "2026-12-16T00:35:09.291Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "seed": 1,
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": true
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": true
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 24,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  }
+                ]
+              }
+            ]
+          },
+          "history": [
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                9
+              ],
+              0
+            ],
+            [
+              [
+                9
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ]
+          ]
+        },
+        "tutorial": true,
+        "elapsed": 0,
+        "selectedKey": 18,
+        "ui": {
+          "page": "target",
+          "history": [],
+          "scroll": {},
+          "opponent": 0,
+          "action": "investigate",
+          "target": 1,
+          "detail": {
+            "id": 2,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 19
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人教程 · 选择目标 · 自由行动",
+      "resolution": "调查提示改为 A、B或C，统一处理一至多种素质的列举。",
+      "resolvedAt": "2026-12-16T00:58:42.997Z"
+    },
+    {
+      "id": "498e037c-05a2-4584-83ab-11e1dafa1231",
+      "page": "solo/roomdeck",
+      "createdAt": "2026-12-16T00:36:26.699Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这个页面需要玩家查看牌组都有哪些牌的入口。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T00:36:26.699Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 22701,
+        "ui": {
+          "page": "roomdeck",
+          "history": [
+            "home",
+            "room"
+          ],
+          "scroll": {
+            "result": 0,
+            "home": 0,
+            "room": 0
+          },
+          "opponent": 0,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 2,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 19
+          },
+          "support": [
+            16,
+            17,
+            19
+          ],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · roomdeck",
+      "resolution": "选择卡组页新增查看入口，可查看全部牌及数量，并打开单张牌的详情。预览不会更换当前卡组。",
+      "resolvedAt": "2026-12-16T00:58:42.997Z"
+    },
+    {
+      "id": "470d8011-0740-46e4-8dd4-9fd1967b0d65",
+      "page": "solo/battle/play",
+      "createdAt": "2026-12-16T00:38:20.807Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这个页面在手牌多于六张后，要求玩家可以通过左右拖拽（手机）或滚轮（电脑）看到全部手牌。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T00:38:20.807Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ],
+                "back": "classic"
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 36,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 8,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  }
+                ]
+              }
+            ],
+            "seed": 4117501888
+          },
+          "history": [
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              7827
+            ],
+            [
+              [
+                4
+              ],
+              3107
+            ],
+            [
+              [
+                6
+              ],
+              11105
+            ],
+            [
+              [
+                1
+              ],
+              8305
+            ],
+            [
+              [
+                0
+              ],
+              766
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                30
+              ],
+              11019
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              4375
+            ],
+            [
+              [
+                10
+              ],
+              6786
+            ]
+          ]
+        },
+        "tutorial": false,
+        "elapsed": 6753,
+        "ui": {
+          "page": "battle",
+          "history": [],
+          "scroll": {
+            "card": 0
+          },
+          "opponent": 0,
+          "action": "place",
+          "target": null,
+          "detail": {
+            "id": 38,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 20
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 牌桌 · 自由行动",
+      "resolution": "手牌区支持手机左右滑动、电脑滚轮及鼠标水平拖动。多于六张时显示翻阅提示，滑动不会触发出牌。",
+      "resolvedAt": "2026-12-16T00:58:42.997Z"
+    },
+    {
+      "id": "0eb82127-476b-4756-b4b5-539d516061a9",
+      "page": "solo/home",
+      "createdAt": "2026-12-16T00:47:04.746Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "接下来将这里的两个按钮改成创建房间和加入房间，为后续服务端开发做准备。\n单人对战融合进多人房间里，玩家只选择机器人即是单人对战。\n在开房间前，增加一个房间准备界面，里面让房主选择是要开几个人的房间，或者单人教程。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T00:47:04.746Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 362253,
+        "ui": {
+          "page": "home",
+          "history": [],
+          "scroll": {
+            "card": 0,
+            "result": 0,
+            "home": 0,
+            "room": 0
+          },
+          "opponent": 0,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 38,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 20
+          },
+          "support": [
+            18,
+            6,
+            38,
+            24
+          ],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 首页",
+      "resolution": "首页改为创建房间与加入房间。创建前选择2至4人房间或单人教程，房主在房间中添加机器人，全部对手为机器人时即为单人对战。加入入口包含房间号输入，等待接入服务端。",
+      "resolvedAt": "2026-12-16T00:58:42.997Z"
+    },
+    {
+      "id": "48e80b0e-de51-4174-8317-121ed0545bad",
+      "page": "solo/editor",
+      "createdAt": "2026-12-16T00:50:48.831Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这个小箭头有点不显眼。放大一点。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T00:50:48.831Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 35406,
+        "ui": {
+          "page": "editor",
+          "history": [
+            "home",
+            "decks"
+          ],
+          "scroll": {
+            "result": 0,
+            "home": 0,
+            "editor": 0,
+            "decks": 0,
+            "cardbacks": 0,
+            "achievements": 0
+          },
+          "opponent": 0,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 38,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 20
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": true,
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": false,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人版 · 编辑卡组",
+      "resolution": "牌背选择箭头改为24像素的加粗图标，点击区域至少44像素高，展开时翻转方向。",
+      "resolvedAt": "2026-12-16T00:58:42.997Z"
+    },
+    {
+      "id": "02859392-b159-40f1-9e97-ca30e09f1598",
+      "page": "solo/prepare",
+      "createdAt": "2026-12-16T01:06:17.322Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-0/p:1/1c3jxb9",
+      "anchorLabel": "选择包含你在内的总人数。",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:06:17.322Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 1797383167836,
+        "ui": {
+          "page": "prepare",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "home": 0
+          },
+          "opponent": 0,
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 房间准备",
+      "resolution": "已删除人数包含自己的说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "d6daa790-a8d4-443d-b5a3-86e03078da9c",
+      "page": "solo/prepare",
+      "createdAt": "2026-12-16T01:06:27.224Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-0/p:3/1tzx2dv",
+      "anchorLabel": "进入房间后可添加机器人。对手全部为机器人时，即为单人对战。",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:06:27.224Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 1797383167836,
+        "ui": {
+          "page": "prepare",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "home": 0
+          },
+          "opponent": 0,
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 房间准备",
+      "resolution": "已删除房间准备页的机器人与单人对战说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "d1481807-6057-44e9-a087-7dafd64044b3",
+      "page": "solo/prepare",
+      "createdAt": "2026-12-16T01:06:40.162Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-0/div:2/button:0/small:1/b3u0wd",
+      "anchorLabel": "你和 1 位对手",
+      "body": "删除“你和X位对手”的说明",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:06:40.162Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 1797383167836,
+        "ui": {
+          "page": "prepare",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "home": 0
+          },
+          "opponent": 0,
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 房间准备",
+      "resolution": "2、3、4人选项均只保留人数，删除你和几位对手的小字。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "8141632a-7c78-4fb6-aaf4-024da864892b",
+      "page": "solo/prepare",
+      "createdAt": "2026-12-16T01:06:47.771Z",
+      "scope": "element",
+      "anchor": "v5/div:1/section:1/button:1/element",
+      "anchorLabel": "单人教程体验出题、补牌与最后一回合",
+      "body": "删除小字说明",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:06:47.771Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 1797383167836,
+        "ui": {
+          "page": "prepare",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "home": 0
+          },
+          "opponent": 0,
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 房间准备",
+      "resolution": "单人教程选项已删除小字说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "b2b501c2-c254-4518-b060-7726c6c64768",
+      "page": "tutorial/menu/setup",
+      "createdAt": "2026-12-16T01:07:11.714Z",
+      "scope": "element",
+      "anchor": "v5/header:0/div:0/small:1/1qhw676",
+      "anchorLabel": "练习不计时",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:07:11.714Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "seed": 1,
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": true
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": true
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 24,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  }
+                ]
+              }
+            ]
+          },
+          "history": [
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ]
+          ]
+        },
+        "tutorial": true,
+        "elapsed": 0,
+        "ui": {
+          "page": "menu",
+          "history": [
+            "setup"
+          ],
+          "scroll": {},
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "tutorial",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人教程 · 设置 · 出题",
+      "resolution": "已删除教程菜单中的练习不计时副标题。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "0db2d5d8-86f7-407e-a390-85f449c17ee6",
+      "page": "solo/prepare",
+      "createdAt": "2026-12-16T01:07:27.202Z",
+      "scope": "element",
+      "anchor": "v5/header:0/div:1/small:1/12psm4t",
+      "anchorLabel": "房间准备",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:07:27.202Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 11095,
+        "ui": {
+          "page": "prepare",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 1,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 房间准备",
+      "resolution": "创建房间标题下不再重复显示房间准备。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "3e8c7c02-4f0e-41f2-8751-9a5f859f4fe2",
+      "page": "solo/room",
+      "createdAt": "2026-12-16T01:07:51.135Z",
+      "scope": "element",
+      "anchor": "v5/header:0/div:1/small:1/145hs4d",
+      "anchorLabel": "3 人房间 · 你是房主",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:07:51.135Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 19649,
+        "ui": {
+          "page": "room",
+          "history": [
+            "home",
+            "prepare"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0,
+            "prepare": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 3,
+          "roomMode": "3",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 对战房间",
+      "resolution": "已删除房间标题下的人数与房主说明，人数仍由席位计数表示。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "f85b5619-c004-4b68-a015-95ad93ce63a2",
+      "page": "solo/room",
+      "createdAt": "2026-12-16T01:08:00.055Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-2/67376j",
+      "anchorLabel": "可用机器人补齐空席位，开始单人对战。座次随机。",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:08:00.055Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 19649,
+        "ui": {
+          "page": "room",
+          "history": [
+            "home",
+            "prepare"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0,
+            "prepare": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 3,
+          "roomMode": "3",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 对战房间",
+      "resolution": "已删除房间底部的机器人与座次说明，空房间和满房间均适用。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "dcff1b2f-7dc7-45f5-aa20-82b2eea132c6",
+      "page": "solo/room",
+      "createdAt": "2026-12-16T01:08:08.914Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-1/button:4/14bemzs",
+      "anchorLabel": "补齐机器人",
+      "body": "删除此按键",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:08:08.914Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 19649,
+        "ui": {
+          "page": "room",
+          "history": [
+            "home",
+            "prepare"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0,
+            "prepare": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 3,
+          "roomMode": "3",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 对战房间",
+      "resolution": "已删除补齐机器人按钮，保留每个空席位的添加机器人操作。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "c7e18801-6e0e-4264-906e-1d60b2875c9f",
+      "page": "solo/room",
+      "createdAt": "2026-12-16T01:08:14.748Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-0/div:1/div:0/small:1/d50bft",
+      "anchorLabel": "20张 · 血染 0 张",
+      "body": "删除此说明",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:08:14.748Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 19649,
+        "ui": {
+          "page": "room",
+          "history": [
+            "home",
+            "prepare"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0,
+            "prepare": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 3,
+          "roomMode": "3",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 对战房间",
+      "resolution": "已删除房间当前卡组旁的张数与血染数量说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "d0da769f-ead7-4241-8d55-049f5c48a9a0",
+      "page": "solo/roomdeck",
+      "createdAt": "2026-12-16T01:08:26.573Z",
+      "scope": "element",
+      "anchor": "v5/div:1/block-0/div:1/small:1/1mvexe5",
+      "anchorLabel": "20张",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:08:26.573Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 24670,
+        "ui": {
+          "page": "roomdeck",
+          "history": [
+            "home",
+            "prepare",
+            "room"
+          ],
+          "scroll": {
+            "menu": 0,
+            "home": 0,
+            "prepare": 0,
+            "room": 0
+          },
+          "opponent": 0,
+          "target": null,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 3,
+          "roomMode": "3",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 选择卡组",
+      "resolution": "选择卡组页各行已删除20张说明，仍可通过查看入口阅读卡组。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "5da8d393-529d-4ea8-a471-53fc6dad699e",
+      "page": "solo/target/setup/place",
+      "createdAt": "2026-12-16T01:09:07.522Z",
+      "scope": "element",
+      "anchor": "v5/@target.place.35/bc09vy",
+      "anchorLabel": "选择自己的一个现场，将此牌放在最外侧作为误导。",
+      "body": "删除所有布置中的这句话",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:09:16.757Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ],
+                "back": "classic"
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 36,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 8,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "米小洛",
+                "avatar": 3,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 37,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "金袭",
+                "avatar": 2,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  }
+                ]
+              }
+            ],
+            "seed": 884953827
+          },
+          "history": [
+            [
+              [
+                4
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                5
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                12
+              ],
+              13552
+            ]
+          ]
+        },
+        "tutorial": false,
+        "elapsed": 5468,
+        "selectedKey": 17,
+        "ui": {
+          "page": "target",
+          "history": [],
+          "scroll": {},
+          "opponent": 2,
+          "action": "place",
+          "target": 1,
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 选择目标 · 出题",
+      "resolution": "所有布置目标窗口均删除选择自己的现场并放在最外侧的固定说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "022e9944-f2a1-4836-bd5d-9711f19dd8d2",
+      "page": "solo/target/play/investigate",
+      "createdAt": "2026-12-16T01:10:15.342Z",
+      "scope": "element",
+      "anchor": "v5/@target.investigate.34/w398zn",
+      "anchorLabel": "调查波西的现场Ⅱ。误导含有推理、心理或语用即可识破。",
+      "body": "删除所有调查中的【调查X的现场Y】这半句。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:10:15.342Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ],
+                "back": "classic"
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 36,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 8,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "米小洛",
+                "avatar": 3,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 37,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "金袭",
+                "avatar": 2,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  }
+                ]
+              }
+            ],
+            "seed": 884953827
+          },
+          "history": [
+            [
+              [
+                4
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                5
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                12
+              ],
+              13552
+            ],
+            [
+              [
+                4
+              ],
+              19684
+            ],
+            [
+              [
+                0
+              ],
+              918
+            ],
+            [
+              [
+                21
+              ],
+              0
+            ],
+            [
+              [
+                45
+              ],
+              0
+            ],
+            [
+              [
+                33
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                7
+              ],
+              0
+            ],
+            [
+              [],
+              0
+            ],
+            [
+              [
+                11
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ]
+          ]
+        },
+        "tutorial": false,
+        "elapsed": 7498,
+        "selectedKey": 16,
+        "ui": {
+          "page": "target",
+          "history": [],
+          "scroll": {
+            "card": 0
+          },
+          "opponent": 0,
+          "action": "investigate",
+          "target": 1,
+          "detail": {
+            "id": 35,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 17
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 选择目标 · 自由行动",
+      "resolution": "所有调查窗口均删除调查某玩家某现场的前半句，只保留素质判定和牌面效果。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "c92d8c6f-4a5a-43f6-9cd6-9d68b9152cea",
+      "page": "solo/target/play/place",
+      "createdAt": "2026-12-16T01:11:03.285Z",
+      "scope": "element",
+      "anchor": "v5/@target.place.1/bc09vy",
+      "anchorLabel": "选择自己的一个现场，将此牌放在最外侧作为误导。",
+      "body": "布置时，如果一张牌没有被识破/未被识破效果，显示为“该牌没有误导效果”",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:11:03.285Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ],
+                "back": "classic"
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 36,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 8,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "米小洛",
+                "avatar": 3,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 37,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "金袭",
+                "avatar": 2,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 19,
+                    "blood": false
+                  },
+                  {
+                    "id": 29,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 4,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 32,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  }
+                ]
+              }
+            ],
+            "seed": 884953827
+          },
+          "history": [
+            [
+              [
+                4
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                5
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                12
+              ],
+              13552
+            ],
+            [
+              [
+                4
+              ],
+              19684
+            ],
+            [
+              [
+                0
+              ],
+              918
+            ],
+            [
+              [
+                21
+              ],
+              0
+            ],
+            [
+              [
+                45
+              ],
+              0
+            ],
+            [
+              [
+                33
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                7
+              ],
+              0
+            ],
+            [
+              [],
+              0
+            ],
+            [
+              [
+                11
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ],
+            [
+              [
+                29
+              ],
+              8236
+            ]
+          ]
+        },
+        "tutorial": false,
+        "elapsed": 13736,
+        "selectedKey": 2,
+        "ui": {
+          "page": "target",
+          "history": [],
+          "scroll": {
+            "card": 0
+          },
+          "opponent": 0,
+          "action": "place",
+          "target": 0,
+          "detail": {
+            "id": 35,
+            "context": "hand",
+            "blood": false,
+            "owner": 0,
+            "key": 17
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [],
+          "deckBack": "classic",
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {}
+        }
+      },
+      "pageLabel": "单人版 · 选择目标 · 自由行动",
+      "resolution": "按实际普通或血染版本判断效果。没有被识破后或未被识破时效果的牌，在布置时显示该牌没有误导效果。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "d1a3cf41-c06c-416b-a60a-89265ea4b569",
+      "page": "solo/editor",
+      "createdAt": "2026-12-16T01:14:44.972Z",
+      "scope": "element",
+      "anchor": "v5/@card-row.12/div:1/button:3/u1g76s",
+      "anchorLabel": "血染",
+      "body": "在【梳理游戏界面与功能】对话中有一些更新，请应用。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:14:44.972Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 0,
+        "ui": {
+          "page": "editor",
+          "history": [
+            "home",
+            "decks"
+          ],
+          "scroll": {
+            "menu": 0,
+            "rules": 0,
+            "eliminated": 0,
+            "home": 0,
+            "messages": 0,
+            "editor": 1200,
+            "decks": 0,
+            "card": 0
+          },
+          "opponent": 2,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 12,
+            "context": "library",
+            "blood": true,
+            "owner": 0
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": false,
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": true,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人版 · 编辑卡组",
+      "resolution": "已读取梳理游戏界面与功能对话及其原型源码，同步血染黑条暗红渐变、红色血染标签、手牌取消血染文字、构筑卡面随实际版本切换。并补齐已知牌正面、素质信息与对手席位数字。黑条保持原宽度。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "043b49cd-8bdd-4d96-b9c9-88f856706a92",
+      "page": "solo/library",
+      "createdAt": "2026-12-16T01:15:48.412Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "在【梳理游戏界面与功能】界面有一些更改，请全部应用。本次批注后续不再重复。",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:15:48.412Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 0,
+        "ui": {
+          "page": "library",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "menu": 0,
+            "rules": 0,
+            "eliminated": 0,
+            "home": 0,
+            "messages": 0,
+            "editor": 1200,
+            "decks": 0,
+            "card": 0,
+            "cardbacks": 0,
+            "library": 0
+          },
+          "opponent": 2,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 12,
+            "context": "library",
+            "blood": true,
+            "owner": 0
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": false,
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": true,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人版 · 图鉴",
+      "resolution": "已同步该对话的血染视觉与信息展示更新。图鉴右上方切换普通和血染，列表及图鉴详情随预览变化。对局中切换效果预览保留原卡面、归属及实际出牌版本。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "7a5edacb-c328-423c-9847-94eb082cfcb9",
+      "page": "solo/library",
+      "createdAt": "2026-12-16T01:16:02.924Z",
+      "scope": "element",
+      "anchor": "v5/header:0/div:1/small:1/1a5o72u",
+      "anchorLabel": "共38种",
+      "body": "删除此内容",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:16:02.924Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 0,
+        "ui": {
+          "page": "library",
+          "history": [
+            "home"
+          ],
+          "scroll": {
+            "menu": 0,
+            "rules": 0,
+            "eliminated": 0,
+            "home": 0,
+            "messages": 0,
+            "editor": 1200,
+            "decks": 0,
+            "card": 0,
+            "cardbacks": 0,
+            "library": 0
+          },
+          "opponent": 2,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 12,
+            "context": "library",
+            "blood": true,
+            "owner": 0
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 4,
+          "roomMode": "4",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": false,
+          "search": "",
+          "quality": "",
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": true,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人版 · 图鉴",
+      "resolution": "图鉴标题下已删除共38种说明。",
+      "resolvedAt": "2026-12-16T01:27:46.311Z"
+    },
+    {
+      "id": "77cda744-639a-4a21-a6d5-febc94e23d46",
+      "page": "solo/home",
+      "createdAt": "2026-12-16T01:32:06.032Z",
+      "scope": "element",
+      "anchor": "v5/@home.footer/button:0/14mthiv",
+      "anchorLabel": "游戏规则",
+      "body": "这里应该是版本号以及版本更新说明",
+      "status": "implemented",
+      "editedAt": "2026-12-16T01:32:06.032Z",
+      "snapshot": {
+        "tutorial": false,
+        "elapsed": 1797384712320,
+        "ui": {
+          "page": "home",
+          "history": [],
+          "scroll": {
+            "menu": 0,
+            "rules": 0,
+            "eliminated": 0,
+            "home": 0,
+            "messages": 0,
+            "editor": 1200,
+            "decks": 0,
+            "card": 0,
+            "cardbacks": 0,
+            "library": 0,
+            "prepare": 0,
+            "room": 0
+          },
+          "opponent": 2,
+          "action": "investigate",
+          "target": null,
+          "detail": {
+            "id": 12,
+            "context": "library",
+            "blood": true,
+            "owner": 0
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 0,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "2",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": false,
+          "search": "",
+          "quality": "",
+          "libraryBlood": false,
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": true,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人版 · 首页",
+      "resolvedAt": "2026-12-16T05:49:17.668Z",
+      "resolution": "首页原游戏规则位置已改为v0.6版本号入口。点击显示版本更新，按v0.6至v0.1倒序排列，以分隔线区分。版本数据与界面原型共用。"
+    },
+    {
+      "id": "e0419319-3f43-4b9d-acae-d2d3865c48f7",
+      "page": "tutorial/lessontour",
+      "createdAt": "2026-12-16T07:42:57.597Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这一页我方的牌库也需要拉出一根悬浮窗，标记为 【牌库 你剩余的全部创作灵感】",
+      "status": "implemented",
+      "editedAt": "2026-12-16T07:42:57.597Z",
+      "snapshot": {
+        "match": {
+          "rulesVersion": 2,
+          "config": {
+            "seed": 1,
+            "players": [
+              {
+                "name": "未署名",
+                "avatar": 0,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 1,
+                    "blood": false
+                  },
+                  {
+                    "id": 6,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 20,
+                    "blood": false
+                  },
+                  {
+                    "id": 11,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 5,
+                    "blood": false
+                  },
+                  {
+                    "id": 14,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 22,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 30,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 21,
+                    "blood": false
+                  },
+                  {
+                    "id": 12,
+                    "blood": true
+                  },
+                  {
+                    "id": 3,
+                    "blood": false
+                  },
+                  {
+                    "id": 2,
+                    "blood": false
+                  },
+                  {
+                    "id": 19,
+                    "blood": false
+                  }
+                ]
+              },
+              {
+                "name": "波西",
+                "avatar": 1,
+                "back": "classic",
+                "cards": [
+                  {
+                    "id": 9,
+                    "blood": false
+                  },
+                  {
+                    "id": 34,
+                    "blood": true
+                  },
+                  {
+                    "id": 10,
+                    "blood": false
+                  },
+                  {
+                    "id": 28,
+                    "blood": false
+                  },
+                  {
+                    "id": 16,
+                    "blood": false
+                  },
+                  {
+                    "id": 7,
+                    "blood": false
+                  },
+                  {
+                    "id": 23,
+                    "blood": false
+                  },
+                  {
+                    "id": 13,
+                    "blood": false
+                  },
+                  {
+                    "id": 24,
+                    "blood": false
+                  },
+                  {
+                    "id": 35,
+                    "blood": false
+                  },
+                  {
+                    "id": 38,
+                    "blood": false
+                  },
+                  {
+                    "id": 18,
+                    "blood": false
+                  },
+                  {
+                    "id": 15,
+                    "blood": false
+                  },
+                  {
+                    "id": 27,
+                    "blood": false
+                  },
+                  {
+                    "id": 25,
+                    "blood": false
+                  },
+                  {
+                    "id": 26,
+                    "blood": false
+                  },
+                  {
+                    "id": 17,
+                    "blood": false
+                  },
+                  {
+                    "id": 31,
+                    "blood": false
+                  },
+                  {
+                    "id": 33,
+                    "blood": false
+                  },
+                  {
+                    "id": 1,
+                    "blood": false
+                  }
+                ]
+              }
+            ]
+          },
+          "history": [
+            [
+              [
+                1
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                2
+              ],
+              0
+            ],
+            [
+              [
+                3
+              ],
+              0
+            ],
+            [
+              [
+                0
+              ],
+              0
+            ]
+          ]
+        },
+        "tutorial": true,
+        "elapsed": 0,
+        "ui": {
+          "page": "lessontour",
+          "history": [],
+          "scroll": {
+            "lessonletter": 0,
+            "lessonflow": 0
+          },
+          "opponent": 0,
+          "action": "place",
+          "target": null,
+          "detail": {
+            "id": 1,
+            "context": "library",
+            "blood": true,
+            "owner": 0
+          },
+          "support": [],
+          "hintLevel": 0,
+          "arCollapsed": false,
+          "handScroll": 0,
+          "spectating": false,
+          "moveSelected": null,
+          "moveListField": null,
+          "choices": [],
+          "bots": 3,
+          "botDecks": {},
+          "botAvatars": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "roomDeck": 0,
+          "roomSize": 2,
+          "roomMode": "tutorial",
+          "joinCode": "",
+          "activeDeck": 0,
+          "draft": [
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 1,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 6,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 7,
+              "blood": false
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 12,
+              "blood": true
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 17,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 26,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 32,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 34,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 35,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            },
+            {
+              "id": 38,
+              "blood": false
+            }
+          ],
+          "deckName": "普通诡计",
+          "deckBack": "classic",
+          "editReturn": "decks",
+          "backPicker": false,
+          "search": "",
+          "quality": "",
+          "libraryBlood": false,
+          "onlySelected": false,
+          "versions": {
+            "1": false,
+            "6": false,
+            "7": false,
+            "12": true,
+            "17": false,
+            "26": false,
+            "32": false,
+            "34": false,
+            "35": false,
+            "38": false
+          }
+        }
+      },
+      "pageLabel": "单人教程 · 界面说明",
+      "resolvedAt": "2026-12-16T07:54:15.702Z",
+      "resolution": "界面说明新增我方牌库标注，显示“牌库 / 你剩余的全部创作灵感”，连线指向我方牌库信息。已调整标注位置并验证 320、390 像素下互不重叠。"
+    }
+  ],
+  "widgetState": null,
+  "appliedTextRevisions": [
+    {
+      "at": "2026-12-16T00:58:42.997Z",
+      "description": "15处预览文案已落实到游戏源码，补牌数量和玩家名称保留动态生成。修正了原文中的笔误。",
+      "text": {
+        "solo/home": {},
+        "tutorial/setup/setup": {
+          "v5/@table.root/div:2/section:0/div:0/p:1/1ja4ob1": "游戏开始时你需要设计你的现场。下方三处现场各有一张随机的中心诡计。点一张手牌，选「布置」，为中心加一层误导。或者把你的手牌拖上去。出题结束后，你会补到五张牌。",
+          "v5/@table.root/div:2/section:0/div:0/p:1/16edxqm": "后放的误导会先被对手调查。失去全部中心就会出局。你可以继续布置，或点「完成出题」保留手牌。"
+        },
+        "tutorial/target/setup/place": {},
+        "tutorial/setup/refill": {
+          "v5/@table.root/div:2/section:0/div:0/p:1/1j7lsky": "你保留了 2 张，补了 3 张。接下来玩家会轮流行动。每回合开始时补至 5 张。你可以多次布置现场，且最多进行一次调查。",
+          "v5/@table.root/div:2/section:0/div:0/p:1/klrk80": "你保留了 3 张，补了 2 张。接下来双方轮流行动。每回合开始时补至 5 张。在你对回合中可以多次布置现场，且最多进行一次调查。"
+        },
+        "tutorial/battle/play": {
+          "v5/@table.root/div:2/section:0/div:0/p:1/1p8lxjt": "你的回合结束时，如果你的牌库中没有牌，你会输掉比赛。现场被全部破解，或携带的血染牌进入墓地也会导致淘汰。尝试在本回合获胜。"
+        },
+        "tutorial/hints/play": {
+          "v5/div:1/block-0/p:1/1npfoqt": "让对手失去全部中心，或让对手携带入局的血染牌进入墓地，都能让对手出局。你只有一次调查机会。",
+          "v5/div:1/block-1/p:1/co5nvd": "现场Ⅱ的两层误导要从外向内处理。调查牌需要和每层误导至少有一种共同素质。"
+        },
+        "tutorial/target/play/investigate": {
+          "v5/@table.root/div:2/div:0/div:0/small:3/n341qf": "若进入墓地，未署名将淘汰。",
+          "v5/@target.investigate.3/ev4so3": "调查波西的现场Ⅰ。误导含有观察、推理或科学即可识破。",
+          "v5/@target.investigate.3/5uc33h": "调查波西的现场Ⅲ。误导含有观察、推理或科学即可识破。"
+        },
+        "tutorial/target/play/place": {},
+        "tutorial/result": {
+          "v5/div:1/block-1/p:1/1g57k49": "你打出的血染牌在调查收尾时进入墓地，携带它入局的你立即出局。用它佐证则只需展示，不会进入墓地。",
+          "v5/div:1/block-1/p:1/1b7ucrk": "你用一张调查牌连续识破两层误导，再用佐证补齐中心的素质。对手的血染牌进入墓地，你成为唯一的幸存者，立刻获胜。",
+          "v5/div:1/block-1/p:2/1vdo7c7": "失去全部中心、自己带来的血染牌进入墓地，或自己的回合结束时牌库为空，都会出局。最后一人立即获胜。"
+        },
+        "tutorial/battle/continue": {
+          "v5/@table.root/div:2/section:0/p:1/1e7ny6": "误导已清除。"
+        },
+        "tutorial/battle/support": {
+          "v5/@table.root/div:2/section:0/p:1/llawlc": "破解中心诡计需要你展示全部需求的素质。点击手牌向对手进行展示以证明你拥有破解中心诡计的全部素质。"
+        },
+        "tutorial/card/continue": {},
+        "solo/room": {},
+        "solo/roomdeck": {},
+        "solo/setup/setup": {},
+        "solo/card/setup": {},
+        "solo/target/setup/place": {},
+        "solo/battle/play": {},
+        "solo/target/play/investigate": {},
+        "solo/target/play/place": {},
+        "solo/battle/support": {},
+        "solo/response/pick": {},
+        "solo/battle/continue": {},
+        "solo/result": {},
+        "solo/decks": {},
+        "solo/editor": {},
+        "solo/cardbacks": {},
+        "solo/achievements": {}
+      }
+    },
+    {
+      "at": "2026-12-16T01:27:46.311Z",
+      "description": "房间副标题已按本轮批注删除，保留原预览文案记录。",
+      "text": {
+        "solo/home": {},
+        "solo/prepare": {},
+        "tutorial/setup/setup": {},
+        "tutorial/menu/setup": {},
+        "solo/room": {
+          "v5/header:0/div:1/small:1/145hs4d": "3 人房间 · 你是房主"
+        },
+        "solo/roomdeck": {},
+        "solo/setup/setup": {},
+        "solo/target/setup/place": {},
+        "solo/card/setup": {},
+        "solo/battle/play": {},
+        "solo/battle/pick": {},
+        "solo/target/play/investigate": {},
+        "solo/target/play/place": {},
+        "solo/card/play": {},
+        "solo/battle/support": {},
+        "solo/battle/continue": {},
+        "solo/grave/continue": {},
+        "solo/card/continue": {},
+        "solo/menu/continue": {},
+        "solo/menu/play": {},
+        "solo/rules/play": {},
+        "solo/surrender/play": {},
+        "solo/eliminated/play": {},
+        "solo/messages": {},
+        "solo/rules": {},
+        "solo/decks": {},
+        "solo/editor": {},
+        "solo/card": {},
+        "solo/cardbacks": {},
+        "solo/library": {}
+      }
+    },
+    {
+      "at": "2026-12-16T07:54:15.702Z",
+      "description": "本轮预览文案已写入正式源码，同步背景、流程、界面说明、灵感入口和灵感耗竭说明。保留原文记录。",
+      "text": {
+        "solo/home": {
+          "v5/@home.material/div:1/button:0/qr3igo": "灵感构成",
+          "v5/@home.material/div:1/button:1/1fgcsjz": "图鉴"
+        },
+        "tutorial/lessonletter": {
+          "v5/footer:2/button:0/1tlon3w": "我不好奇 →",
+          "v5/@lesson.letter.paragraph.3/1df50sv": "好巧，你也是。",
+          "v5/@lesson.letter.title/v451c2": "202X年，12月",
+          "v5/@lesson.letter.greeting/dl1ggj": "",
+          "v5/@lesson.letter.paragraph.0/1prcefo": "一位远方的推理小说家对你发起了决斗。赌上你们二人的职业生涯，互相给对方设下谜题，决出谁才是这个时代最强的推理小说家。",
+          "v5/@lesson.letter.paragraph.1/19shunf": "他的文字精巧、详实，如同他亲自出现在笔下的现场，指挥着角色们犯下一件件耸人听闻，又或是莫名其妙的案子。如果没有写小说，他或许是本时代最强的犯罪师。",
+          "v5/@lesson.letter.paragraph.2/fs7dzv": "",
+          "v5/@lesson.letter.signature/f0iroz": "",
+          "v5/header:0/div:0/small:1/qu6ey1": "01 / 06 · 桌上的笔记"
+        },
+        "solo/decks": {
+          "v5/@decks.title/9oij25": "我的灵感"
+        },
+        "tutorial/lessonflow": {
+          "v5/@lesson.flow.deal.text/2sj7al": "从牌堆顶随机放置 3 张中心诡计，并抽取初始手牌。",
+          "v5/@lesson.flow.setup.title/2bkola": "出题",
+          "v5/@lesson.flow.setup.text/j2neqz": "为自己的中心布置误导，然后补充至5张。",
+          "v5/@lesson.flow.draw/uvb4sq": "回合开始时，将手牌补至 5 张",
+          "v5/@lesson.flow.actions/1arrkyp": "为自己的现场布置任意的误导，进行最多 1 次调查",
+          "v5/@lesson.flow.end/ukvw97": "回合结束。如果牌库为空，你会毕业。",
+          "v5/@lesson.flow.loss.fields/2ujfar": "玩家的所有中心诡计都被侦破",
+          "v5/@lesson.flow.loss.blood/adzhso": "玩家携带入局的血染牌进入墓地",
+          "v5/@lesson.flow.loss.deck/11wsc77": "玩家的回合结束时，牌库为空",
+          "v5/@lesson.flow.practice/1twj6cv": "",
+          "v5/footer:2/button:0/5o8fv8": "← 桌上的笔记"
+        },
+        "tutorial/lessontour": {
+          "v5/@lesson.tour.players.text/1ohdqpc": "现场、手牌、牌库",
+          "v5/@lesson.tour.opponent.text/1fwnd5c": "对手为你准备的迷题",
+          "v5/@lesson.tour.own.text/18xnyvw": "你为对手准备的迷题",
+          "v5/@lesson.tour.hand.text/1y4za1e": "点击或拖拽以行动"
+        },
+        "tutorial/battle/play": {
+          "v5/@table.root/div:2/section:0/div:0/p:1/4cptoc": "你的回合结束时，如果你的牌库中没有牌，你会输掉比赛。这代表你的灵感耗竭了。现场被全部破解，或携带的血染牌进入墓地也会导致淘汰。尝试在本回合获胜。"
+        }
+      }
+    }
+  ]
+}

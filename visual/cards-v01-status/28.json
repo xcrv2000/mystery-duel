@@ -1,0 +1,13 @@
+{
+  "id": "28",
+  "name": "伪装连环案件",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/28.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-9b392be5-5c8c-4c52-8c08-fdf47f06b9ea.png",
+  "prompt_path": "visual/prompts/cards-v01/28.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+  ]
+}

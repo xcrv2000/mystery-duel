@@ -1,0 +1,14 @@
+{
+  "id": "27",
+  "name": "伪装杀人动机",
+  "comments": [
+    15
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-d50b044f-e712-4347-8437-14c0d613045f.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/27.png",
+  "art_path": "visual/assets/cards/art-v04/27.png",
+  "prompt_path": "visual/prompts/cards-v04/27.txt",
+  "final_art_path": "visual/assets/cards/art-v04/27.png",
+  "final_prompt_path": "visual/prompts/cards-v04/27.txt"
+}

@@ -1,0 +1,34 @@
+<div id="mystery-wireframe-review" class="style-lab hide-priority" aria-label="推理小说家的对决 · 风格探索">
+ <header class="wr-head"><div><strong>推理小说家的对决</strong><span class="lab-sub">风格探索</span></div><a class="wr-control" href="/">返回交互原型</a></header>
+ <div class="wr-toolbar">
+  <select id="wr-screen-picker" aria-label="风格版本" hidden><option value="style-a2">A+ 黑红切面</option><option value="style-a">A 斜切拼贴</option><option value="style-b">B 暗夜套色</option><option value="style-c">C 暗桌投影</option></select>
+  <nav class="sl-tabs" role="tablist" aria-label="风格版本">
+   <button type="button" role="tab" data-style="style-a2">A+　黑红切面</button>
+   <button type="button" role="tab" data-style="style-a">A　斜切拼贴</button>
+   <button type="button" role="tab" data-style="style-b">B　暗夜套色</button>
+   <button type="button" role="tab" data-style="style-c">C　暗桌投影</button>
+  </nav>
+  <div class="sl-tweaks">
+   <label class="original-only"><input id="sl-texture" type="checkbox" checked>网点</label>
+   <label class="study-only"><input id="ap-plain" type="checkbox">隐藏投影</label>
+   <label><input id="sl-motion" type="checkbox" checked>动效</label>
+  </div>
+ </div>
+ <div class="wr-workbench sl-workbench">
+  <main id="wr-phone" class="sl-canvas" aria-label="风格片段画布"></main>
+  <aside class="wr-inspector">
+   <div class="wr-eyebrow">当前方向</div><h3 id="wr-inspector-title"></h3>
+   <div class="wr-inspector-block"><strong>配色</strong><div id="sl-palette" class="sl-palette"></div></div>
+   <div class="wr-inspector-block"><strong>构成与节奏</strong><p id="sl-direction"></p></div>
+   <div class="wr-inspector-block"><strong>判断</strong><p id="sl-assessment"></p></div>
+   <div class="wr-inspector-block"><strong>试玩片段</strong><p class="original-only">点选手牌，切换普通和血染效果，收起并恢复辅助窗。</p><p class="study-only">点选桌上的牌阅读效果。收起调查窗后，可点桌边的蓝色标签恢复。</p><button type="button" class="wr-control" data-lab="reset">重置片段</button></div>
+   <div id="wr-feedback" role="status" aria-live="polite"></div>
+  </aside>
+ </div>
+</div>
+<link rel="stylesheet" href="/wireframe-v05.css">
+<link rel="stylesheet" href="/style-lab-v05.css">
+<link rel="stylesheet" href="/style-a2.css">
+<script src="/wireframe-data-v02.js"></script>
+<script src="/style-a2.js"></script>
+<script src="/style-lab-v05.js"></script>

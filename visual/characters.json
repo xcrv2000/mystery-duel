@@ -1,0 +1,186 @@
+{
+  "version": 2,
+  "created_date": "2026-12-13",
+  "scope": "narrative_visual_cast_only",
+  "world": "22世纪的推理创作者在未定稿公馆扮演18世纪侦探",
+  "image_generation": "built-in image_gen",
+  "sheet_format": "full_body_plus_two_expressions_plus_signature_prop",
+  "reference_card": "assets/cards/34-unreliable-narrator-concept-v01.png",
+  "characters": [
+    {
+      "id": "c01",
+      "name": "纯白聒噪",
+      "alias": "白卷夫人",
+      "age": 33,
+      "gender": "女",
+      "shape": "高挑尖三角",
+      "anchors": [
+        "象牙白方卷假发",
+        "红色细眼与眼下美人痣",
+        "黑白猩红长外套",
+        "红色多边形胸针",
+        "电青数码羽毛笔与圆形单片镜"
+      ],
+      "quote": "事实留给侦探，结尾归我。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#FF334B",
+        "#25DCE3"
+      ],
+      "concept_image": "assets/characters/c01-chunbai-guozao-concept-v01.png",
+      "prompt_file": "prompts/characters/c01-chunbai-guozao-v01.txt",
+      "reference_images": [
+        "assets/cards/34-unreliable-narrator-concept-v01.png"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "波西",
+      "alias": "准点先生",
+      "age": 46,
+      "gender": "男",
+      "shape": "矮壮宽矩形",
+      "anchors": [
+        "深棕肤色与方下巴",
+        "小块黑胡子",
+        "带橙色帽羽的海军蓝角帽",
+        "橙色马甲与蓝色长外套",
+        "圆形计时器与机械前臂"
+      ],
+      "quote": "请把尖叫控制在三秒内。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#467DFF",
+        "#FF983D"
+      ],
+      "concept_image": "assets/characters/c02-boxi-concept-v02.png",
+      "prompt_file": "prompts/characters/c02-boxi-expression-edit-v02.txt",
+      "reference_images": [
+        "assets/characters/c02-zhong-zhun-concept-v01.png"
+      ],
+      "expression_direction": "严肃守时、警觉专注、眉头内收下压、紧抿嘴唇、咬紧下颌克制催促；主姿势与两张表情均执行。",
+      "previous_concept_images": [
+        "assets/characters/c02-zhong-zhun-concept-v01.png"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "金袭",
+      "alias": "借脸演员",
+      "age": 28,
+      "gender": "男",
+      "shape": "细高弯曲S形",
+      "anchors": [
+        "黑色勾状侧分与紫发束",
+        "左眼下黑菱形痣",
+        "紫色长燕尾外套",
+        "细长四肢",
+        "独立拿在手中的电青全息脸谱"
+      ],
+      "quote": "您认得我？那我得换张脸了。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#B06AFF",
+        "#25DCE3"
+      ],
+      "concept_image": "assets/characters/c03-jin-xi-concept-v01.png",
+      "prompt_file": "prompts/characters/c03-jin-xi-v01.txt",
+      "reference_images": [
+        "assets/cards/34-unreliable-narrator-concept-v01.png",
+        "assets/characters/c01-bai-yan-concept-v01.png"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": "米小洛",
+      "alias": "糖衣博士",
+      "age": 40,
+      "gender": "女",
+      "shape": "矮圆宽裙撑",
+      "anchors": [
+        "深紫双发髻",
+        "黑色六角大眼镜",
+        "橙黄裙装与象牙白围裙",
+        "腰间机械茶盘",
+        "带绿色观察窗的橙色茶壶"
+      ],
+      "quote": "先喝。是不是证物，待会儿再说。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#FF983D",
+        "#FFD43B",
+        "#50223F",
+        "#A4DF16"
+      ],
+      "concept_image": "assets/characters/c04-mi-xiao-luo-concept-v01.png",
+      "prompt_file": "prompts/characters/c04-mi-xiao-luo-v01.txt",
+      "reference_images": [
+        "assets/cards/34-unreliable-narrator-concept-v01.png",
+        "assets/characters/c01-bai-yan-concept-v01.png"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": "盖蕊",
+      "alias": "脚注法官",
+      "age": 64,
+      "gender": "男",
+      "shape": "瘦长直立，肩颈略松",
+      "anchors": [
+        "长方脸与短尖灰胡须",
+        "黑灰平头与白色鬓角",
+        "矩形眼镜",
+        "黑白黄法官式长礼服",
+        "巨大金属书脊档案册与方印"
+      ],
+      "quote": "……好吧，这次也记作例外。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#FFD43B",
+        "#25DCE3"
+      ],
+      "concept_image": "assets/characters/c05-gairui-concept-v02.png",
+      "prompt_file": "prompts/characters/c05-gairui-expression-edit-v02.txt",
+      "reference_images": [
+        "assets/characters/c05-yan-mo-concept-v01.png"
+      ],
+      "expression_direction": "面对过多必须妥协的事的疲惫与无奈；眉毛内端轻抬、沉重眼睑、苦笑、微垂肩、盖章迟疑；表情参考为无奈接受与捏鼻梁叹气。",
+      "previous_concept_images": [
+        "assets/characters/c05-yan-mo-concept-v01.png"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": "闻人行",
+      "alias": "头条小姐",
+      "age": 25,
+      "gender": "女",
+      "shape": "运动型前倾闪电",
+      "anchors": [
+        "亮粉侧高马尾与闪电额发",
+        "小角帽与几何雀斑",
+        "粉黑短骑装与电青内衬",
+        "斜挎印刷包与长袜方扣靴",
+        "喇叭镜头相机与漂浮方形取景框"
+      ],
+      "quote": "先别认罪！光线不对。",
+      "colors": [
+        "#111116",
+        "#FFF8E8",
+        "#FF4FB5",
+        "#25DCE3"
+      ],
+      "concept_image": "assets/characters/c06-wen-ren-xing-concept-v01.png",
+      "prompt_file": "prompts/characters/c06-wen-ren-xing-v01.txt",
+      "reference_images": [
+        "assets/cards/34-unreliable-narrator-concept-v01.png",
+        "assets/characters/c01-bai-yan-concept-v01.png"
+      ]
+    }
+  ]
+}

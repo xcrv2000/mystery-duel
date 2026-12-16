@@ -1,0 +1,12 @@
+{
+  "id": "38",
+  "name": "普通文字中的密文",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/38.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-ea0c61db-70e7-4cd7-bef9-b879d72930e0.png",
+  "prompt_path": "visual/prompts/cards-v01/38.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png"
+  ]
+}

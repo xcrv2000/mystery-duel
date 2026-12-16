@@ -1,0 +1,12 @@
+{
+  "id": "01",
+  "name": "身份替换",
+  "comments": [
+    1
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-b58e2560-e33f-45c3-9928-86eb5ea45e99.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/01.png",
+  "art_path": "visual/assets/cards/art-v03/01.png",
+  "prompt_path": "visual/prompts/cards-v03/01.txt"
+}

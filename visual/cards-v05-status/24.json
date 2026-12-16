@@ -1,0 +1,12 @@
+{
+  "id": "24",
+  "name": "证词误导",
+  "source_art": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/24.png",
+  "generated_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-2e14898e-3f6c-41ee-840c-71d0d13533d4.png",
+  "art_path": "visual/assets/cards/art-v05/24.png",
+  "prompt_path": "visual/prompts/cards-v05/24.txt",
+  "status": "reviewed",
+  "date": "2026-12-13",
+  "final_art_path": "visual/assets/cards/art-v05/24.png",
+  "final_prompt_path": "visual/prompts/cards-v05/24.txt"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "37",
+  "name": "叙述中的地点误认",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/37.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-fc60c1e4-8720-479a-9eb3-3b512d99aa7d.png",
+  "prompt_path": "visual/prompts/cards-v01/37.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

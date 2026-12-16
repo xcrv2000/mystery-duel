@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "checks": 41,
+  "variants": 3,
+  "errors": [],
+  "details": [
+    {
+      "passed": true,
+      "name": "style review uses independent state"
+    },
+    {
+      "passed": true,
+      "name": "style-a fits 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-a renders actual card illustrations at 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-a separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-b fits 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-b renders actual card illustrations at 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-b separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-c fits 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-c renders actual card illustrations at 1440px"
+    },
+    {
+      "passed": true,
+      "name": "style-c separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-a fits 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-a renders actual card illustrations at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-a separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-b fits 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-b renders actual card illustrations at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-b separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-c fits 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-c renders actual card illustrations at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "style-c separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-a fits 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-a renders actual card illustrations at 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-a separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-b fits 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-b renders actual card illustrations at 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-b separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "style-c fits 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-c renders actual card illustrations at 390px"
+    },
+    {
+      "passed": true,
+      "name": "style-c separates red physical layer from blue AR"
+    },
+    {
+      "passed": true,
+      "name": "hand selection updates style feedback"
+    },
+    {
+      "passed": true,
+      "name": "effect modes reorder readable content"
+    },
+    {
+      "passed": true,
+      "name": "AR window minimizes to pending edge dock"
+    },
+    {
+      "passed": true,
+      "name": "AR restores from edge dock"
+    },
+    {
+      "passed": true,
+      "name": "confirmation plays result banner"
+    },
+    {
+      "passed": true,
+      "name": "banner automatically leaves after three seconds"
+    },
+    {
+      "passed": true,
+      "name": "texture can be disabled for reading comparison"
+    },
+    {
+      "passed": true,
+      "name": "motion can be disabled"
+    },
+    {
+      "passed": true,
+      "name": "comments are saved per style variant"
+    },
+    {
+      "passed": true,
+      "name": "style comments leave logic review untouched"
+    },
+    {
+      "passed": true,
+      "name": "style comments support delete and undo"
+    },
+    {
+      "passed": true,
+      "name": "style text can be directly edited"
+    },
+    {
+      "passed": true,
+      "name": "no browser runtime errors"
+    }
+  ]
+}

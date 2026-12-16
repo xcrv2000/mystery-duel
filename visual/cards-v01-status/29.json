@@ -1,0 +1,13 @@
+{
+  "id": "29",
+  "name": "比拟杀人",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/29.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-248d3362-afac-4029-ae27-9149c6a17ccd.png",
+  "prompt_path": "visual/prompts/cards-v01/29.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c05-gairui-concept-v02.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+  ]
+}

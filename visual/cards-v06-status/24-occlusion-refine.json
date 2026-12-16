@@ -1,0 +1,9 @@
+{
+  "id": "24",
+  "source_art": "visual/assets/cards/art-v06/24-style-refined.png",
+  "generated_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-dc186e4a-63ed-4e75-8319-a56b4f1544ed.png",
+  "art_path": "visual/assets/cards/art-v06/24-occlusion-refine.png",
+  "prompt_path": "visual/prompts/cards-v06/24-occlusion-refine.txt",
+  "status": "reviewed",
+  "date": "2026-12-13"
+}

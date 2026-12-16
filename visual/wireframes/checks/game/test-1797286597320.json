@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797286602496,
+  "text": {
+    "home": {},
+    "card": {},
+    "decks": {},
+    "editor": {},
+    "library": {},
+    "grave": {},
+    "effectpick": {},
+    "profile": {},
+    "scene": {},
+    "roomdeck": {},
+    "rules": {},
+    "cardbacks": {},
+    "result": {},
+    "battle": {}
+  },
+  "layout": {
+    "home": {},
+    "card": {},
+    "decks": {},
+    "editor": {},
+    "library": {},
+    "grave": {},
+    "effectpick": {},
+    "profile": {},
+    "scene": {},
+    "roomdeck": {},
+    "rules": {},
+    "cardbacks": {},
+    "result": {},
+    "battle": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "卡牌详情",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "card"
+    }
+  }
+}

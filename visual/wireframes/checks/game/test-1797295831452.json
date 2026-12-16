@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797295833348,
+  "text": {
+    "home": {},
+    "grave": {},
+    "card": {},
+    "resolution": {}
+  },
+  "layout": {
+    "home": {},
+    "grave": {},
+    "card": {},
+    "resolution": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "调查结算",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "resolution"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const directory=path.dirname(fileURLToPath(import.meta.url));
+const project=path.resolve(directory,'../..');
+const material=fs.readFileSync(path.join(project,'推理小说家的对决 设计03：诡计素材表.md'),'utf8');
+const effects=fs.readFileSync(path.join(project,'推理小说家的对决 设计06：血染效果审校.md'),'utf8');
+const rows=text=>text.split(/\r?\n/).filter(line=>line.startsWith('|')).map(line=>line.split('|').slice(1,-1).map(value=>value.trim()));
+const cards=rows(material).filter(row=>row.length===3&&row[1].split('、').every(value=>['观察','重建','推理','科学','心理','语用'].includes(value))).map((row,index)=>({id:index+1,name:row[0],q:row[1].split('、'),explain:row[2]}));
+const effectMap=new Map(rows(effects).filter(row=>row.length===3).map(row=>[row[0],row]));
+for(const card of cards){const row=effectMap.get(card.name);if(!row)throw Error('Missing effect: '+card.name);card.normal=row[1];card.blood=row[2];}
+if(cards.length!==38)throw Error('Expected 38 cards, got '+cards.length);
+const source=path.join(directory,'ia-wireframes-v01.html');
+let fragment=fs.readFileSync(source,'utf8').replace(/\/\*cards-start\*\/[\s\S]*?\/\*cards-end\*\//,`/*cards-start*/const CARDS = ${JSON.stringify(cards)};/*cards-end*/`);
+fs.writeFileSync(source,fragment);
+const inline='C:/Users/Dell/.codex/visualizations/2026/12/14/01a273f3-7ea0-74c0-8926-ebfeea7453a7/mystery-wireframe-review.html';
+fs.mkdirSync(path.dirname(inline),{recursive:true});
+fs.writeFileSync(inline,fragment);
+fs.writeFileSync(path.join(directory,'index.html'),`<!doctype html>\n<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>推理小说家的对决 · 功能线框验收</title><style>body{margin:0;padding:24px;background:#f5f5f5;max-width:1040px;margin-inline:auto;color-scheme:light;font-family:sans-serif}body>div{background:transparent}@media(max-width:600px){body{padding:12px}}</style></head><body>\n${fragment}\n</body></html>`);
+console.log(JSON.stringify({cards:cards.length,bytes:Buffer.byteLength(fragment),inline,standalone:path.join(directory,'index.html')}));

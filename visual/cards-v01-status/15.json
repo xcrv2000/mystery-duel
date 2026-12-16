@@ -1,0 +1,13 @@
+{
+  "id": "15",
+  "name": "足迹诡计",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/15.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-3cf021ea-d258-4682-a03b-b93f83820322.png",
+  "prompt_path": "visual/prompts/cards-v01/15.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+  ]
+}

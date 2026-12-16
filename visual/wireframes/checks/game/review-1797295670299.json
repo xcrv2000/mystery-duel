@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797295684120,
+  "text": {
+    "home": {},
+    "welcome": {},
+    "profile": {},
+    "join": {},
+    "updates": {},
+    "achievements": {},
+    "decks": {},
+    "editor": {},
+    "library": {},
+    "import": {},
+    "export": {},
+    "cardbacks": {},
+    "room": {},
+    "roomdeck": {},
+    "setup": {},
+    "setupwait": {},
+    "battle": {},
+    "waiting": {},
+    "target": {},
+    "investigation": {},
+    "support": {},
+    "resolution": {},
+    "tricktarget": {},
+    "card": {},
+    "scene": {},
+    "grave": {},
+    "effectpick": {},
+    "effectorder": {},
+    "effectmove": {},
+    "menu": {},
+    "rules": {},
+    "surrender": {},
+    "reconnect": {},
+    "eliminated": {},
+    "spectator": {},
+    "result": {},
+    "messages": {}
+  },
+  "layout": {
+    "home": {},
+    "welcome": {},
+    "profile": {},
+    "join": {},
+    "updates": {},
+    "achievements": {},
+    "decks": {},
+    "editor": {},
+    "library": {},
+    "import": {},
+    "export": {},
+    "cardbacks": {},
+    "room": {},
+    "roomdeck": {},
+    "setup": {},
+    "setupwait": {},
+    "battle": {},
+    "waiting": {},
+    "target": {},
+    "investigation": {},
+    "support": {},
+    "resolution": {},
+    "tricktarget": {},
+    "card": {},
+    "scene": {},
+    "grave": {},
+    "effectpick": {},
+    "effectorder": {},
+    "effectmove": {},
+    "menu": {},
+    "rules": {},
+    "surrender": {},
+    "reconnect": {},
+    "eliminated": {},
+    "spectator": {},
+    "result": {},
+    "messages": {}
+  },
+  "comments": [
+    {
+      "id": "5fe26273-470f-4e93-83a4-9a97c73565a4",
+      "page": "editor",
+      "createdAt": "2026-12-15T00:48:03.502Z",
+      "scope": "element",
+      "anchor": "v5/@card-row.1/button:0/img:2/image",
+      "anchorLabel": "卡牌列表 · 身份替换",
+      "body": "图像锚点检查",
+      "status": "open",
+      "editedAt": "2026-12-15T00:48:03.502Z"
+    }
+  ],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "自由行动",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "battle"
+    }
+  },
+  "playerData": {
+    "name": "未署名",
+    "avatar": 0,
+    "decks": [
+      {
+        "name": "推理与重建",
+        "cards": [
+          {
+            "id": 1,
+            "blood": false
+          },
+          {
+            "id": 1,
+            "blood": false
+          },
+          {
+            "id": 6,
+            "blood": false
+          },
+          {
+            "id": 6,
+            "blood": false
+          },
+          {
+            "id": 7,
+            "blood": false
+          },
+          {
+            "id": 7,
+            "blood": false
+          },
+          {
+            "id": 12,
+            "blood": false
+          },
+          {
+            "id": 12,
+            "blood": false
+          },
+          {
+            "id": 17,
+            "blood": false
+          },
+          {
+            "id": 17,
+            "blood": false
+          },
+          {
+            "id": 26,
+            "blood": false
+          },
+          {
+            "id": 26,
+            "blood": false
+          },
+          {
+            "id": 32,
+            "blood": false
+          },
+          {
+            "id": 32,
+            "blood": false
+          },
+          {
+            "id": 34,
+            "blood": false
+          },
+          {
+            "id": 34,
+            "blood": false
+          },
+          {
+            "id": 35,
+            "blood": true
+          },
+          {
+            "id": 35,
+            "blood": true
+          },
+          {
+            "id": 38,
+            "blood": false
+          },
+          {
+            "id": 38,
+            "blood": false
+          }
+        ]
+      },
+      {
+        "name": "普通诡计",
+        "cards": [
+          {
+            "id": 1,
+            "blood": false
+          },
+          {
+            "id": 1,
+            "blood": false
+          },
+          {
+            "id": 6,
+            "blood": false
+          },
+          {
+            "id": 6,
+            "blood": false
+          },
+          {
+            "id": 7,
+            "blood": false
+          },
+          {
+            "id": 7,
+            "blood": false
+          },
+          {
+            "id": 12,
+            "blood": false
+          },
+          {
+            "id": 12,
+            "blood": false
+          },
+          {
+            "id": 17,
+            "blood": false
+          },
+          {
+            "id": 17,
+            "blood": false
+          },
+          {
+            "id": 26,
+            "blood": false
+          },
+          {
+            "id": 26,
+            "blood": false
+          },
+          {
+            "id": 32,
+            "blood": false
+          },
+          {
+            "id": 32,
+            "blood": false
+          },
+          {
+            "id": 34,
+            "blood": false
+          },
+          {
+            "id": 34,
+            "blood": false
+          },
+          {
+            "id": 35,
+            "blood": false
+          },
+          {
+            "id": 35,
+            "blood": false
+          },
+          {
+            "id": 38,
+            "blood": false
+          },
+          {
+            "id": 38,
+            "blood": false
+          }
+        ]
+      }
+    ],
+    "muted": false,
+    "achievements": [
+      "lattice"
+    ]
+  }
+}

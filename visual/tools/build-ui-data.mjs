@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,'');
+const current=['visual/cards-v06.json', 'visual/cards-v05.json', 'visual/cards-v04.json','visual/cards-v03.json','visual/cards-v02.json','visual/cards-v01.json'].find(p=>fs.existsSync(path.join(root,p)));
+const deck=JSON.parse(read(current));
+const cast=JSON.parse(read('visual/characters.json')).characters;
+const rows=read('推理小说家的对决 设计06：血染效果审校.md').split('## 普通／血染规范对照')[1].split('## 重复与相近项')[0].split(/\r?\n/).filter(l=>/^\| /.test(l)).slice(2).map(l=>l.split('|').slice(1,-1).map(s=>s.trim()));
+const cards=deck.cards.map(c=>{const row=rows.find(r=>r[0]===c.name);if(!row)throw new Error('Missing effects: '+c.name);return {id:c.id,name:c.name,qualities:c.qualities,explanation:c.explanation,event:c.event,art:'../'+c.art_path.replace(/^visual\//,''),face:'../'+c.card_path.replace(/^visual\//,''),normal:row[1],blood:row[2]};});
+const data={cards,cast:cast.map(c=>({id:c.id,name:c.name,quote:c.quote,image:'../'+c.concept_image})),source_version:deck.version};
+fs.mkdirSync(path.join(root,'visual/prototypes'),{recursive:true});
+fs.writeFileSync(path.join(root,'visual/prototypes/ui-data-v01.js'),'window.UI_DATA='+JSON.stringify(data,null,2)+';\n','utf8');
+console.log('Prepared '+cards.length+' cards and '+cast.length+' characters.');

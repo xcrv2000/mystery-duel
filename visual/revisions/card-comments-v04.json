@@ -1,0 +1,546 @@
+{
+  "version": 4,
+  "date": "2026-12-13",
+  "status": "reviewed",
+  "comment_count": 19,
+  "affected_cards": 16,
+  "source_manifest": "visual/cards-v03.json",
+  "jobs": [
+    {
+      "id": "01",
+      "name": "身份替换",
+      "comments": [
+        2
+      ],
+      "notes": "修正纯白聒噪抓邀请函手臂的肩—肘—腕连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/01.png",
+      "art_path": "visual/assets/cards/art-v04/01.png",
+      "card_path": "visual/assets/cards/deck-v04/01-身份替换.png",
+      "svg_path": "visual/assets/cards/deck-v04/01-身份替换.svg",
+      "prompt_path": "visual/prompts/cards-v04/01.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v03/01.png",
+        "card_path": "visual/assets/cards/deck-v03/01-身份替换.png",
+        "svg_path": "visual/assets/cards/deck-v03/01-身份替换.svg",
+        "prompt_path": "visual/prompts/cards-v03/01.txt"
+      },
+      "status": "reviewed",
+      "review_result": "已重建抓邀请函手臂的肩—上臂—肘—前臂—腕连接，保留画像互换发型及眼部修订。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/01.png",
+          "card_path": "visual/assets/cards/deck-v02/01-身份替换.png",
+          "svg_path": "visual/assets/cards/deck-v02/01-身份替换.svg",
+          "prompt_path": "visual/prompts/cards-v02/01.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/01.png",
+          "card_path": "visual/assets/cards/deck-v03/01-身份替换.png",
+          "svg_path": "visual/assets/cards/deck-v03/01-身份替换.svg",
+          "prompt_path": "visual/prompts/cards-v03/01.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "虚构或隐去人物",
+      "comments": [
+        1,
+        3
+      ],
+      "notes": "删除纯白聒噪伸向画面右外侧的多余手臂；修正金袭的骨盆与腿部连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/02.png",
+      "art_path": "visual/assets/cards/art-v04/02.png",
+      "card_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.png",
+      "svg_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.svg",
+      "prompt_path": "visual/prompts/cards-v04/02.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/02.png",
+        "card_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.png",
+        "svg_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.svg",
+        "prompt_path": "visual/prompts/cards-v01/02.txt"
+      },
+      "status": "reviewed",
+      "review_result": "已删除向画面右侧伸出的多余手臂；金袭改为骨盆、黑色及膝裤、前弓腿与后屈腿连续的蹲弓步。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/02.png",
+          "card_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.png",
+          "svg_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.svg",
+          "prompt_path": "visual/prompts/cards-v01/02.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "视听错认",
+      "comments": [
+        8
+      ],
+      "notes": "修正金袭贴近脸颊的手臂小臂角度与腕肘衔接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/08.png",
+      "art_path": "visual/assets/cards/art-v04/08.png",
+      "card_path": "visual/assets/cards/deck-v04/08-视听错认.png",
+      "svg_path": "visual/assets/cards/deck-v04/08-视听错认.svg",
+      "prompt_path": "visual/prompts/cards-v04/08.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/08.png",
+        "card_path": "visual/assets/cards/deck-v01/08-视听错认.png",
+        "svg_path": "visual/assets/cards/deck-v01/08-视听错认.svg",
+        "prompt_path": "visual/prompts/cards-v01/08.txt"
+      },
+      "status": "reviewed",
+      "review_result": "贴脸手臂具有清楚的下行上臂、低位肘与上行前臂；持面具的另一只手独立保留。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/08.png",
+          "card_path": "visual/assets/cards/deck-v01/08-视听错认.png",
+          "svg_path": "visual/assets/cards/deck-v01/08-视听错认.svg",
+          "prompt_path": "visual/prompts/cards-v01/08.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "因果错置",
+      "comments": [
+        7
+      ],
+      "notes": "修正闻人行托证据胶片手臂的大臂长度与肩肘关系。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/10-refined.png",
+      "art_path": "visual/assets/cards/art-v04/10.png",
+      "card_path": "visual/assets/cards/deck-v04/10-因果错置.png",
+      "svg_path": "visual/assets/cards/deck-v04/10-因果错置.svg",
+      "prompt_path": "visual/prompts/cards-v04/10.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v03/10-refined.png",
+        "card_path": "visual/assets/cards/deck-v03/10-因果错置.png",
+        "svg_path": "visual/assets/cards/deck-v03/10-因果错置.svg",
+        "prompt_path": "visual/prompts/cards-v03/10-refine.txt"
+      },
+      "status": "reviewed",
+      "review_result": "托证据胶片的手臂已重画为肩部下接上臂、近腰肘部及向左上托片的前臂；此前正立椅子保留。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/10.png",
+          "card_path": "visual/assets/cards/deck-v02/10-因果错置.png",
+          "svg_path": "visual/assets/cards/deck-v02/10-因果错置.svg",
+          "prompt_path": "visual/prompts/cards-v02/10.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/10.png",
+          "prompt_path": "visual/prompts/cards-v03/10.txt",
+          "reason": "第一轮倒椅结构仍不够清楚，改用正立椅子与清晰三分之四视图。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/10-refined.png",
+          "card_path": "visual/assets/cards/deck-v03/10-因果错置.png",
+          "svg_path": "visual/assets/cards/deck-v03/10-因果错置.svg",
+          "prompt_path": "visual/prompts/cards-v03/10-refine.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "机关作案",
+      "comments": [
+        6
+      ],
+      "notes": "修正米小洛上方示意手臂的透视与前后连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/11.png",
+      "art_path": "visual/assets/cards/art-v04/11.png",
+      "card_path": "visual/assets/cards/deck-v04/11-机关作案.png",
+      "svg_path": "visual/assets/cards/deck-v04/11-机关作案.svg",
+      "prompt_path": "visual/prompts/cards-v04/11.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/11.png",
+        "card_path": "visual/assets/cards/deck-v02/11-机关作案.png",
+        "svg_path": "visual/assets/cards/deck-v02/11-机关作案.svg",
+        "prompt_path": "visual/prompts/cards-v02/11.txt"
+      },
+      "status": "reviewed",
+      "review_result": "米小洛较高的示意手臂重建为远肩、身旁肘部和向右上伸出的前臂；腕口与掌面透视一致。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/11.png",
+          "card_path": "visual/assets/cards/deck-v02/11-机关作案.png",
+          "svg_path": "visual/assets/cards/deck-v02/11-机关作案.svg",
+          "prompt_path": "visual/prompts/cards-v02/11.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "现场藏匿",
+      "comments": [
+        4,
+        9
+      ],
+      "notes": "重建金袭在沙发上的骨盆与坐姿；修正闻人行蹲姿中手臂、腿和躯干的穿插。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/13.png",
+      "art_path": "visual/assets/cards/art-v04/13.png",
+      "card_path": "visual/assets/cards/deck-v04/13-现场藏匿.png",
+      "svg_path": "visual/assets/cards/deck-v04/13-现场藏匿.svg",
+      "prompt_path": "visual/prompts/cards-v04/13.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/13.png",
+        "card_path": "visual/assets/cards/deck-v02/13-现场藏匿.png",
+        "svg_path": "visual/assets/cards/deck-v02/13-现场藏匿.svg",
+        "prompt_path": "visual/prompts/cards-v02/13.txt"
+      },
+      "status": "reviewed",
+      "review_result": "金袭的骨盆与双腿落在座垫上，黑色裤腿和紫色衣摆分离；闻人行重建蹲姿、持相机臂与撑地臂，米小洛露出的腿和鞋保持独立遮挡。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/13.png",
+          "card_path": "visual/assets/cards/deck-v02/13-现场藏匿.png",
+          "svg_path": "visual/assets/cards/deck-v02/13-现场藏匿.svg",
+          "prompt_path": "visual/prompts/cards-v02/13.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "目击盲区",
+      "comments": [
+        5
+      ],
+      "notes": "修正纯白聒噪桌下机械臂的肩肘位置、长度与连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/14.png",
+      "art_path": "visual/assets/cards/art-v04/14.png",
+      "card_path": "visual/assets/cards/deck-v04/14-目击盲区.png",
+      "svg_path": "visual/assets/cards/deck-v04/14-目击盲区.svg",
+      "prompt_path": "visual/prompts/cards-v04/14.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/14.png",
+        "card_path": "visual/assets/cards/deck-v02/14-目击盲区.png",
+        "svg_path": "visual/assets/cards/deck-v02/14-目击盲区.svg",
+        "prompt_path": "visual/prompts/cards-v02/14.txt"
+      },
+      "status": "reviewed",
+      "review_result": "自由肩臂连接至腰旁肘部，近端被桌面与桌布遮挡，末端为连续机械前臂和夹爪；记者修正后的坐姿保留。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/14.png",
+          "card_path": "visual/assets/cards/deck-v02/14-目击盲区.png",
+          "svg_path": "visual/assets/cards/deck-v02/14-目击盲区.svg",
+          "prompt_path": "visual/prompts/cards-v02/14.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "意想不到的凶器",
+      "comments": [
+        10
+      ],
+      "notes": "修正米小洛抬手示意手臂的大小臂长度与肘部位置。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v03/17.png",
+      "art_path": "visual/assets/cards/art-v04/17.png",
+      "card_path": "visual/assets/cards/deck-v04/17-意想不到的凶器.png",
+      "svg_path": "visual/assets/cards/deck-v04/17-意想不到的凶器.svg",
+      "prompt_path": "visual/prompts/cards-v04/17.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v03/17.png",
+        "card_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.png",
+        "svg_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.svg",
+        "prompt_path": "visual/prompts/cards-v03/17.txt"
+      },
+      "status": "reviewed",
+      "review_result": "米小洛上臂下接身旁肘部，前臂再上举至手掌；实际茶壶和右侧壶嘴影子保留。",
+      "revision_history": [
+        {
+          "version": 2,
+          "art_path": "visual/assets/cards/art-v02/17.png",
+          "card_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.png",
+          "svg_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.svg",
+          "prompt_path": "visual/prompts/cards-v02/17.txt",
+          "reason": "v02交付后，用户追加细节批注。"
+        },
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v03/17.png",
+          "card_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.png",
+          "svg_path": "visual/assets/cards/deck-v03/17-意想不到的凶器.svg",
+          "prompt_path": "visual/prompts/cards-v03/17.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "掩盖真正死因",
+      "comments": [
+        11
+      ],
+      "notes": "修正前景倒地人物右侧手臂、袖口和手掌的连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/20.png",
+      "art_path": "visual/assets/cards/art-v04/20-refined.png",
+      "card_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.png",
+      "svg_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.svg",
+      "prompt_path": "visual/prompts/cards-v04/20-refine.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/20.png",
+        "card_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.png",
+        "svg_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.svg",
+        "prompt_path": "visual/prompts/cards-v02/20.txt"
+      },
+      "status": "reviewed",
+      "review_result": "倒地人物近侧手臂形成肩部、弯肘、横向前臂、袖口和落地手掌的连续结构，头颈与X形眼保留。 另将手掌向画面内收，保证最终卡框内可见完整手掌。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/20.png",
+          "card_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.png",
+          "svg_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.svg",
+          "prompt_path": "visual/prompts/cards-v02/20.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/20.png",
+          "prompt_path": "visual/prompts/cards-v04/20.txt",
+          "reason": "首次结构修正后，将手掌向内收以适配最终卡框裁切。"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "伪造证据",
+      "comments": [
+        12
+      ],
+      "notes": "修正闻人行抬腿与骨盆、腰部的连接及前景遮挡。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/22.png",
+      "art_path": "visual/assets/cards/art-v04/22.png",
+      "card_path": "visual/assets/cards/deck-v04/22-伪造证据.png",
+      "svg_path": "visual/assets/cards/deck-v04/22-伪造证据.svg",
+      "prompt_path": "visual/prompts/cards-v04/22.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/22.png",
+        "card_path": "visual/assets/cards/deck-v01/22-伪造证据.png",
+        "svg_path": "visual/assets/cards/deck-v01/22-伪造证据.svg",
+        "prompt_path": "visual/prompts/cards-v01/22.txt"
+      },
+      "status": "reviewed",
+      "review_result": "闻人行骨盆位于腰带下，及膝裤、抬起的大腿、膝口、条纹小腿和靴子依次连接；前景手臂保持前后遮挡。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/22.png",
+          "card_path": "visual/assets/cards/deck-v01/22-伪造证据.png",
+          "svg_path": "visual/assets/cards/deck-v01/22-伪造证据.svg",
+          "prompt_path": "visual/prompts/cards-v01/22.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "移用真实文书",
+      "comments": [
+        13
+      ],
+      "notes": "修正纯白聒噪持文书时的躯干朝向与双臂肩肘连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/23.png",
+      "art_path": "visual/assets/cards/art-v04/23.png",
+      "card_path": "visual/assets/cards/deck-v04/23-移用真实文书.png",
+      "svg_path": "visual/assets/cards/deck-v04/23-移用真实文书.svg",
+      "prompt_path": "visual/prompts/cards-v04/23.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/23.png",
+        "card_path": "visual/assets/cards/deck-v01/23-移用真实文书.png",
+        "svg_path": "visual/assets/cards/deck-v01/23-移用真实文书.svg",
+        "prompt_path": "visual/prompts/cards-v01/23.txt"
+      },
+      "status": "reviewed",
+      "review_result": "纯白聒噪上身及肩线转向文书；近臂肘部靠近躯干，远臂部分被文书遮住，两只手从不同肩部连接。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/23.png",
+          "card_path": "visual/assets/cards/deck-v01/23-移用真实文书.png",
+          "svg_path": "visual/assets/cards/deck-v01/23-移用真实文书.svg",
+          "prompt_path": "visual/prompts/cards-v01/23.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "证词误导",
+      "comments": [
+        14
+      ],
+      "notes": "修正纯白聒噪举起证词面板手臂的起点、长度及身体朝向。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/24.png",
+      "art_path": "visual/assets/cards/art-v04/24.png",
+      "card_path": "visual/assets/cards/deck-v04/24-证词误导.png",
+      "svg_path": "visual/assets/cards/deck-v04/24-证词误导.svg",
+      "prompt_path": "visual/prompts/cards-v04/24.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/24.png",
+        "card_path": "visual/assets/cards/deck-v01/24-证词误导.png",
+        "svg_path": "visual/assets/cards/deck-v01/24-证词误导.svg",
+        "prompt_path": "visual/prompts/cards-v01/24.txt"
+      },
+      "status": "reviewed",
+      "review_result": "举起的手改握左侧证词面板的近侧边缘，肘部靠近身体，去除过长的屏外伸臂；另一解释手保留。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/24.png",
+          "card_path": "visual/assets/cards/deck-v01/24-证词误导.png",
+          "svg_path": "visual/assets/cards/deck-v01/24-证词误导.svg",
+          "prompt_path": "visual/prompts/cards-v01/24.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "伪装杀人动机",
+      "comments": [
+        15
+      ],
+      "notes": "修正纯白聒噪藏照片的机械臂根部、袖口及肘腕连接，并同步取景画面。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/27.png",
+      "art_path": "visual/assets/cards/art-v04/27.png",
+      "card_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.png",
+      "svg_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.svg",
+      "prompt_path": "visual/prompts/cards-v04/27.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/27.png",
+        "card_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.png",
+        "svg_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.svg",
+        "prompt_path": "visual/prompts/cards-v02/27.txt"
+      },
+      "status": "reviewed",
+      "review_result": "藏照片的手臂从肩部沿肋侧连接至腰旁肘、袖口、机械前臂和夹爪，取景画面同步修改。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/27.png",
+          "card_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.png",
+          "svg_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.svg",
+          "prompt_path": "visual/prompts/cards-v02/27.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "name": "伪装连环案件",
+      "comments": [
+        16
+      ],
+      "notes": "删除闻人行相机下方搭在中间照片上的多余手。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/28.png",
+      "art_path": "visual/assets/cards/art-v04/28.png",
+      "card_path": "visual/assets/cards/deck-v04/28-伪装连环案件.png",
+      "svg_path": "visual/assets/cards/deck-v04/28-伪装连环案件.svg",
+      "prompt_path": "visual/prompts/cards-v04/28.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/28.png",
+        "card_path": "visual/assets/cards/deck-v01/28-伪装连环案件.png",
+        "svg_path": "visual/assets/cards/deck-v01/28-伪装连环案件.svg",
+        "prompt_path": "visual/prompts/cards-v01/28.txt"
+      },
+      "status": "reviewed",
+      "review_result": "已删除相机下方向中间照片垂落的多余手与袖口分支，保留单一持相机手腕及其余合法手臂。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/28.png",
+          "card_path": "visual/assets/cards/deck-v01/28-伪装连环案件.png",
+          "svg_path": "visual/assets/cards/deck-v01/28-伪装连环案件.svg",
+          "prompt_path": "visual/prompts/cards-v01/28.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "name": "多人独立行凶",
+      "comments": [
+        17,
+        18
+      ],
+      "notes": "修正米小洛倾茶手臂长度；修正纯白聒噪放文书手臂的肩肘腕角度。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/30.png",
+      "art_path": "visual/assets/cards/art-v04/30.png",
+      "card_path": "visual/assets/cards/deck-v04/30-多人独立行凶.png",
+      "svg_path": "visual/assets/cards/deck-v04/30-多人独立行凶.svg",
+      "prompt_path": "visual/prompts/cards-v04/30.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/30.png",
+        "card_path": "visual/assets/cards/deck-v01/30-多人独立行凶.png",
+        "svg_path": "visual/assets/cards/deck-v01/30-多人独立行凶.svg",
+        "prompt_path": "visual/prompts/cards-v01/30.txt"
+      },
+      "status": "reviewed",
+      "review_result": "米小洛倾茶机械前臂与上臂重新配长；纯白聒噪放文书的肘、腕和掌面方向连贯。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/30.png",
+          "card_path": "visual/assets/cards/deck-v01/30-多人独立行凶.png",
+          "svg_path": "visual/assets/cards/deck-v01/30-多人独立行凶.svg",
+          "prompt_path": "visual/prompts/cards-v01/30.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "name": "叙述中的时间错接",
+      "comments": [
+        19
+      ],
+      "notes": "修正纯白聒噪解释手臂与波西托表机械臂的前后穿插及关节关系。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/36.png",
+      "art_path": "visual/assets/cards/art-v04/36.png",
+      "card_path": "visual/assets/cards/deck-v04/36-叙述中的时间错接.png",
+      "svg_path": "visual/assets/cards/deck-v04/36-叙述中的时间错接.svg",
+      "prompt_path": "visual/prompts/cards-v04/36.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/36.png",
+        "card_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.png",
+        "svg_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.svg",
+        "prompt_path": "visual/prompts/cards-v02/36.txt"
+      },
+      "status": "reviewed",
+      "review_result": "纯白聒噪解释手臂保留在钟表左侧，与波西的托表机械臂之间留有清晰间隙；托表臂在前，指向臂在后。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/36.png",
+          "card_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.png",
+          "svg_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.svg",
+          "prompt_path": "visual/prompts/cards-v02/36.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        }
+      ]
+    }
+  ],
+  "review_date": "2026-12-13"
+}

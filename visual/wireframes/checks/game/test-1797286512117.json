@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797286515010,
+  "text": {
+    "home": {},
+    "welcome": {},
+    "room": {},
+    "result": {},
+    "profile": {}
+  },
+  "layout": {
+    "home": {},
+    "welcome": {},
+    "room": {},
+    "result": {},
+    "profile": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "首页",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "home"
+    }
+  }
+}

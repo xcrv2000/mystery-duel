@@ -1,0 +1,12 @@
+{
+  "id": "04",
+  "name": "假死与假活",
+  "source_art": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/04.png",
+  "generated_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-606843d3-08d2-4527-b0c2-a5c8e0581882.png",
+  "art_path": "visual/assets/cards/art-v05/04.png",
+  "prompt_path": "visual/prompts/cards-v05/04.txt",
+  "status": "reviewed",
+  "date": "2026-12-13",
+  "final_art_path": "visual/assets/cards/art-v05/04.png",
+  "final_prompt_path": "visual/prompts/cards-v05/04.txt"
+}

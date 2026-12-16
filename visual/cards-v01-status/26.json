@@ -1,0 +1,12 @@
+{
+  "id": "26",
+  "name": "借刀杀人",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/26.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-fa9f4f3f-5f93-46b3-8f86-457a0383903c.png",
+  "prompt_path": "visual/prompts/cards-v01/26.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+  ]
+}

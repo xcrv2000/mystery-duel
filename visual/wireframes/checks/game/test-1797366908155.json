@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797366911906,
+  "text": {
+    "home": {},
+    "battle": {},
+    "scene": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "scene": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "现场",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "scene"
+    }
+  }
+}

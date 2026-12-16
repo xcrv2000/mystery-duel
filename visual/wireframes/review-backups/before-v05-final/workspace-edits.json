@@ -1,0 +1,1809 @@
+{
+  "version": 1,
+  "revision": 4,
+  "updatedAt": 1797258971137,
+  "text": {
+    "home": {
+      "header:0/button:1/1bg32ko": "笔名",
+      "div:1/block-3/small:0/4f6gps": "版本号",
+      "div:1/block-2/div:1/div:0/button:0/9oij25": "卡组",
+      "div:1/block-2/div:1/div:0/button:1/krdo99": "图鉴",
+      "div:1/block-2/h3:0/1mtur9z": "我的素材"
+    },
+    "welcome": {
+      "header:0/div:0/strong:0/34wd9i": "签到",
+      "header:0/div:0/small:1/vkrvb4": "身份与卡组会保存在当前浏览器",
+      "div:1/block-0/h1:0/1rpmj30": "登记你的笔名",
+      "div:1/block-0/p:1/1jbisno": "笔名会保存在本地，请注意备份。",
+      "div:1/block-3/h3:0/rj2pn7": "头像"
+    },
+    "profile": {
+      "header:1/div:1/strong:0/19rzbl8": "你的笔名",
+      "header:1/div:1/small:1/vkrvb4": "笔名与卡组保存在当前浏览器",
+      "div:2/block-0/h1:0/1h6c15p": "修改你的笔名",
+      "div:2/block-3/h3:0/rj2pn7": "头像"
+    },
+    "messages": {
+      "header:0/div:1/small:1/18ud2wx": "也许……存在另一种结局？",
+      "div:1/block-0/div:1/small:0/1taoagh": "刚刚 · 与{name}的对决",
+      "div:1/block-0/div:1/h2:1/160vd35": "{name} 获胜",
+      "div:1/block-0/div:1/p:2/dwj0q": "你离开后，对局继续进行。最终{name}成为唯一未淘汰的玩家。"
+    },
+    "join": {},
+    "room": {},
+    "decks": {
+      "div:1/block-4/2kh7ak": "每套卡组包含20张卡，同名卡最多携带4张。"
+    },
+    "editor": {
+      "header:0/div:1/small:1/16v08g": "同名卡最多携带4张。"
+    },
+    "export": {},
+    "library": {
+      "header:0/div:1/small:1/1c7md29": "共38种"
+    },
+    "card": {},
+    "copies": {},
+    "import": {},
+    "roomdeck": {},
+    "setup": {
+      "header:0/button:1/1yyx3wq": "设置"
+    },
+    "setupwait": {},
+    "battle": {
+      "div:1/block-2/div:0/small:1/1wfoynj": "仅本人可查看"
+    },
+    "waiting": {},
+    "target": {},
+    "investigation": {},
+    "support": {},
+    "resolution": {},
+    "scene": {
+      "div:2/block-0/h3:0/13cwn74": "现场"
+    },
+    "known": {},
+    "grave": {
+      "header:1/div:1/small:1/3u2gsv": "2张"
+    },
+    "effectpick": {},
+    "effectorder": {
+      "header:0/div:0/small:1/1wd1h3s": "请决定同时发生的效果的顺序"
+    },
+    "effectmove": {},
+    "menu": {
+      "header:1/div:1/small:1/1nrmf9y": "游戏仍在进行中",
+      "header:1/div:1/strong:0/id8jbj": "设置"
+    },
+    "rules": {},
+    "surrender": {},
+    "reconnect": {},
+    "eliminated": {},
+    "result": {},
+    "updates": {},
+    "achievements": {},
+    "tricktarget": {},
+    "cardbacks": {},
+    "spectator": {}
+  },
+  "layout": {
+    "home": {},
+    "welcome": {},
+    "profile": {},
+    "messages": {},
+    "join": {},
+    "room": {},
+    "decks": {},
+    "editor": {},
+    "export": {},
+    "library": {},
+    "card": {},
+    "copies": {},
+    "import": {},
+    "roomdeck": {},
+    "setup": {},
+    "setupwait": {},
+    "battle": {},
+    "waiting": {},
+    "target": {},
+    "investigation": {},
+    "support": {},
+    "resolution": {},
+    "scene": {},
+    "known": {},
+    "grave": {},
+    "effectpick": {},
+    "effectorder": {},
+    "effectmove": {},
+    "menu": {},
+    "rules": {},
+    "surrender": {},
+    "reconnect": {},
+    "eliminated": {},
+    "result": {},
+    "updates": {},
+    "achievements": {},
+    "tricktarget": {},
+    "cardbacks": {},
+    "spectator": {}
+  },
+  "comments": [
+    {
+      "id": "b2e6cd42-1f48-4576-a3e6-74eb19c7f6b9",
+      "page": "welcome",
+      "anchor": "div:1/block-4/1ab23zv",
+      "anchorLabel": "身份保存在当前浏览器；清除浏览器数据后需要重新创建。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:08:13.391Z",
+      "originalContext": {
+        "page": "welcome",
+        "anchor": "div:1/block-4/1ab23zv",
+        "anchorLabel": "身份保存在当前浏览器；清除浏览器数据后需要重新创建。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“身份保存在当前浏览器；清除浏览器数据后需要重新创建。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "147a2f2f-3d4b-4dfa-965c-a07942fba370",
+      "page": "home",
+      "anchor": "header:0/button:1/1bg32ko",
+      "anchorLabel": "笔名",
+      "body": "这里到时候显示玩家自己备注的笔名元素",
+      "createdAt": "2026-12-14T11:10:17.403Z",
+      "originalContext": {
+        "page": "home",
+        "anchor": "header:0/button:1/1bg32ko",
+        "anchorLabel": "笔名"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "首页直接显示已登记的玩家笔名，并可打开笔名设置。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "8dd900b7-e627-42c8-9477-564917f0a4a7",
+      "page": "home",
+      "anchor": "div:1/block-3/small:0/4f6gps",
+      "anchorLabel": "版本号",
+      "body": "这里放版本号，点进去之后弹出更新信息",
+      "createdAt": "2026-12-14T11:12:03.927Z",
+      "originalContext": {
+        "page": "home",
+        "anchor": "div:1/block-3/small:0/4f6gps",
+        "anchorLabel": "版本号"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "首页版本号可打开更新信息弹窗。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "275d7554-8ca7-4e87-a238-22faf58a3daf",
+      "page": "home",
+      "anchor": "div:1/block-2/h3:0/1mtur9z",
+      "anchorLabel": "准备与了解",
+      "body": "这个区域增加一个“成就”页。",
+      "createdAt": "2026-12-14T11:12:36.967Z",
+      "originalContext": {
+        "page": "home",
+        "anchor": "div:1/block-2/h3:0/1mtur9z",
+        "anchorLabel": "准备与了解"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "我的素材区增加成就入口；按后续回复，仅做空状态。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "0808e50d-702e-42a4-ade6-1b9170872fcd",
+      "page": "messages",
+      "anchor": "div:1/block-0/div:1/small:0/1taoagh",
+      "anchorLabel": "刚刚 · 与{name}的对决",
+      "body": "这里{name}显示其他玩家的笔名",
+      "createdAt": "2026-12-14T11:15:41.219Z",
+      "originalContext": {
+        "page": "messages",
+        "anchor": "div:1/block-0/div:1/small:0/1taoagh",
+        "anchorLabel": "刚刚 · 与{name}的对决"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "赛果消息从该局其他玩家笔名生成，不显示模板占位符。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "4bd9f262-1948-45de-a034-d1c603de5e98",
+      "page": "profile",
+      "anchor": "div:2/block-0/p:1/1jbisno",
+      "anchorLabel": "无需注册账号。",
+      "body": "删除这个盒子",
+      "createdAt": "2026-12-14T11:20:33.418Z",
+      "originalContext": {
+        "page": "profile",
+        "anchor": "div:2/block-0/p:1/1jbisno",
+        "anchorLabel": "无需注册账号。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“无需注册账号。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "c8a4855a-fec2-4a6b-af37-27e67b8f0f90",
+      "page": "profile",
+      "anchor": "header:1/div:1/small:1/vkrvb4",
+      "anchorLabel": "笔名与卡组保存在当前浏览器",
+      "body": "删除这个盒子",
+      "createdAt": "2026-12-14T11:20:39.020Z",
+      "originalContext": {
+        "page": "profile",
+        "anchor": "header:1/div:1/small:1/vkrvb4",
+        "anchorLabel": "笔名与卡组保存在当前浏览器"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“笔名与卡组保存在当前浏览器”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "d16e2cef-220a-4a8e-bde7-a8565f5b4eab",
+      "page": "welcome",
+      "anchor": "header:0/div:0/small:1/vkrvb4",
+      "anchorLabel": "身份与卡组会保存在当前浏览器",
+      "body": "删除这个盒子",
+      "createdAt": "2026-12-14T11:21:56.408Z",
+      "originalContext": {
+        "page": "welcome",
+        "anchor": "header:0/div:0/small:1/vkrvb4",
+        "anchorLabel": "身份与卡组会保存在当前浏览器"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“身份与卡组会保存在当前浏览器”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "bef960f0-8085-44d2-b9dd-f1399a6d791d",
+      "page": "join",
+      "anchor": "header:1/div:1/small:1/1hglj3m",
+      "anchorLabel": "凭房间码或邀请链接入席",
+      "body": "删除这个盒子",
+      "createdAt": "2026-12-14T11:22:14.853Z",
+      "originalContext": {
+        "page": "join",
+        "anchor": "header:1/div:1/small:1/1hglj3m",
+        "anchorLabel": "凭房间码或邀请链接入席"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“凭房间码或邀请链接入席”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "46ef8029-6276-4262-bcdf-8b1820e9bbe1",
+      "page": "join",
+      "anchor": "div:2/block-3/a926nf",
+      "anchorLabel": "加入后选择本地卡组，再准备。",
+      "body": "删除这个盒子",
+      "createdAt": "2026-12-14T11:22:21.483Z",
+      "originalContext": {
+        "page": "join",
+        "anchor": "div:2/block-3/a926nf",
+        "anchorLabel": "加入后选择本地卡组，再准备。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“加入后选择本地卡组，再准备。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "1ce95305-dafc-477c-9ce4-5d57306192cc",
+      "page": "export",
+      "anchor": "div:2/block-0/label:0/skmhhv",
+      "anchorLabel": "卡组文本",
+      "body": "这里不要导出JSON，而是导出一串可读的纯文本，后面附带一小段简短的校验码，类似炉石。",
+      "createdAt": "2026-12-14T11:24:26.378Z",
+      "originalContext": {
+        "page": "export",
+        "anchor": "div:2/block-0/label:0/skmhhv",
+        "anchorLabel": "卡组文本"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "导出可读卡名、数量与血染标记，附简短校验码，导入支持回读与校验。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "227d745d-a32b-4552-ae24-c641b38b474e",
+      "page": "export",
+      "anchor": "div:2/block-2/133452u",
+      "anchorLabel": "包含卡名对应编号、逐副本血染与卡组名称。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:24:38.315Z",
+      "originalContext": {
+        "page": "export",
+        "anchor": "div:2/block-2/133452u",
+        "anchorLabel": "包含卡名对应编号、逐副本血染与卡组名称。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“包含卡名对应编号、逐副本血染与卡组名称。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "3de0c9a3-0bdf-412c-b390-4b2f072de950",
+      "page": "decks",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:24:55.067Z",
+      "originalContext": {
+        "page": "decks",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "unbound",
+      "status": "superseded",
+      "resolution": "按后续更正，仅删除卡组页副标题；保留整个卡组列表。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "c754a1cf-48fe-48a5-b6b9-d5f05be8c30c",
+      "page": "editor",
+      "anchor": "div:1/block-3/div:0/div:1/span:1/f9vgt1",
+      "anchorLabel": "2",
+      "body": "这个区域还需要一个处理卡片是否【血染】的按键。\n注意：同名卡只能存在血染/非血染的版本，不能同时携带血染和非血染的同名卡。",
+      "createdAt": "2026-12-14T11:28:55.242Z",
+      "originalContext": {
+        "page": "editor",
+        "anchor": "div:1/block-3/div:0/div:1/span:1/f9vgt1",
+        "anchorLabel": "2"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "构筑行内加入版本开关，同名全部副本统一切换；导入与保存校验禁止混带。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "2d6f8c70-0a48-4387-a62d-21430d402b97",
+      "page": "editor",
+      "anchor": "header:0/div:1/small:1/16v08g",
+      "anchorLabel": "同名卡最多携带4张。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:29:03.423Z",
+      "originalContext": {
+        "page": "editor",
+        "anchor": "header:0/div:1/small:1/16v08g",
+        "anchorLabel": "同名卡最多携带4张。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“同名卡最多携带4张。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "4a87ec82-5f60-4d31-9eb2-1ace5e25be1f",
+      "page": "decks",
+      "anchor": "header:0/div:1/small:1/122vc89",
+      "anchorLabel": "保存在当前浏览器",
+      "body": "删除此内容。下面的删除整个内容的批注为错误标注",
+      "createdAt": "2026-12-14T11:29:47.346Z",
+      "originalContext": {
+        "page": "decks",
+        "anchor": "header:0/div:1/small:1/122vc89",
+        "anchorLabel": "保存在当前浏览器"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“保存在当前浏览器”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "97844bce-3449-41cc-b9bf-5606c4a2247f",
+      "page": "card",
+      "anchor": "div:2/block-2/summary:0/1p4bw3d",
+      "anchorLabel": "对照效果 · 血染",
+      "body": "这里不应该是对照效果。普通效果和血染效果的层级是相同的，都是P1。",
+      "createdAt": "2026-12-14T11:31:01.224Z",
+      "originalContext": {
+        "page": "card",
+        "anchor": "div:2/block-2/summary:0/1p4bw3d",
+        "anchorLabel": "对照效果 · 血染"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "普通与血染效果并列显示，同为P1；仅用小标记指出当前版本。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "01f9d7fa-62a4-4f1a-8958-6932107ae891",
+      "page": "editor",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "整个页面逻辑有问题。1. 一副卡组中同名卡要么是血染，要么是非血染。两者不能同时存在。2. 这个功能不应该拉一个单独的页面。",
+      "createdAt": "2026-12-14T11:32:37.462Z",
+      "originalContext": {
+        "page": "copies",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "page",
+      "status": "implemented",
+      "resolution": "取消独立副本配置页，合并到构筑列表中的同名版本开关。",
+      "implementedAt": "2026-12-14T12:18:01.023Z",
+      "originalPage": "copies"
+    },
+    {
+      "id": "91ac84e3-2ad0-4e8c-a238-7bda917bbf57",
+      "page": "import",
+      "anchor": "header:1/div:1/small:1/myqs5e",
+      "anchorLabel": "导入后形成一套新的本地卡组",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:32:46.826Z",
+      "originalContext": {
+        "page": "import",
+        "anchor": "header:1/div:1/small:1/myqs5e",
+        "anchorLabel": "导入后形成一套新的本地卡组"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“导入后形成一套新的本地卡组”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "7099a381-1c45-4899-804d-564ddd07861a",
+      "page": "import",
+      "anchor": "div:2/block-2/17ixi0c",
+      "anchorLabel": "校验20张、同名最多4张，以及卡牌与版本是否合法。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:32:48.738Z",
+      "originalContext": {
+        "page": "import",
+        "anchor": "div:2/block-2/17ixi0c",
+        "anchorLabel": "校验20张、同名最多4张，以及卡牌与版本是否合法。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“校验20张、同名最多4张，以及卡牌与版本是否合法。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "3753f931-cc0c-4db0-8d6e-fccff444c581",
+      "page": "export",
+      "anchor": "header:1/div:1/small:1/1o0um4j",
+      "anchorLabel": "普通诡计",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:32:54.804Z",
+      "originalContext": {
+        "page": "export",
+        "anchor": "header:1/div:1/small:1/1o0um4j",
+        "anchorLabel": "普通诡计"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“普通诡计”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "e792c0dd-7bbe-4720-b655-34c5ff1c07ff",
+      "page": "room",
+      "anchor": "div:1/block-3/mjotzq",
+      "anchorLabel": "2—4席；电脑与真人可混合。角色创作力3，当前没有技能。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:33:09.240Z",
+      "originalContext": {
+        "page": "room",
+        "anchor": "div:1/block-3/mjotzq",
+        "anchorLabel": "2—4席；电脑与真人可混合。角色创作力3，当前没有技能。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“2—4席；电脑与真人可混合。角色创作力3，当前没有技能。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "9b4ca6f8-7993-45d8-9ca3-721f13fc2e01",
+      "page": "roomdeck",
+      "anchor": "header:1/div:1/small:1/v4bmxh",
+      "anchorLabel": "选完返回房间",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:33:15.002Z",
+      "originalContext": {
+        "page": "roomdeck",
+        "anchor": "header:1/div:1/small:1/v4bmxh",
+        "anchorLabel": "选完返回房间"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“选完返回房间”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "3459db5a-f036-40c0-af6a-db9d06173168",
+      "page": "setup",
+      "anchor": "div:1/block-0/div:1/small:0/qfuqti",
+      "anchorLabel": "中心可私下查看；误导背面追加在最外侧。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:33:46.153Z",
+      "originalContext": {
+        "page": "setup",
+        "anchor": "div:1/block-0/div:1/small:0/qfuqti",
+        "anchorLabel": "中心可私下查看；误导背面追加在最外侧。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“中心可私下查看；误导背面追加在最外侧。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "872dde5d-666c-4427-85bd-4ba62dfccdf2",
+      "page": "setup",
+      "anchor": "div:1/block-1/small:1/14plumc",
+      "anchorLabel": "可全部保留，也可点牌布置。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:33:49.724Z",
+      "originalContext": {
+        "page": "setup",
+        "anchor": "div:1/block-1/small:1/14plumc",
+        "anchorLabel": "可全部保留，也可点牌布置。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“可全部保留，也可点牌布置。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "2ab841d6-d9e6-451e-bb99-6d9b2c38243c",
+      "page": "setup",
+      "anchor": "div:1/block-1/div:2/button:0/small:2/qpyr0s",
+      "anchorLabel": "普通 · 归属你",
+      "body": "不要写{归属你}。如果来自别人，标记那个人的名字。否则默认隐藏。",
+      "createdAt": "2026-12-14T11:34:19.472Z",
+      "originalContext": {
+        "page": "setup",
+        "anchor": "div:1/block-1/div:2/button:0/small:2/qpyr0s",
+        "anchorLabel": "普通 · 归属你"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "自己携带入局的牌不显示归属说明，来自其他人的牌只标其笔名。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "9e01e1e8-6b83-43a7-8f0a-57907351b8bc",
+      "page": "setupwait",
+      "anchor": "div:1/block-2/xp760k",
+      "anchorLabel": "全员完成或超时后，统一补满至5张手牌，进入回合。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:34:32.345Z",
+      "originalContext": {
+        "page": "setupwait",
+        "anchor": "div:1/block-2/xp760k",
+        "anchorLabel": "全员完成或超时后，统一补满至5张手牌，进入回合。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“全员完成或超时后，统一补满至5张手牌，进入回合。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "11246b4d-6bf1-49f5-ae0c-221d06401cd2",
+      "page": "battle",
+      "anchor": "div:1/block-2/div:0/small:1/1wfoynj",
+      "anchorLabel": "仅本人可查看",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:34:56.339Z",
+      "originalContext": {
+        "page": "battle",
+        "anchor": "div:1/block-2/div:0/small:1/1wfoynj",
+        "anchorLabel": "仅本人可查看"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“仅本人可查看”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "5ab10cbf-466f-4380-bd3c-a82e416c5f61",
+      "page": "battle",
+      "anchor": "div:1/block-3/small:1/l7yql",
+      "anchorLabel": "点牌 → 读效果 → 选择用途。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:00.285Z",
+      "originalContext": {
+        "page": "battle",
+        "anchor": "div:1/block-3/small:1/l7yql",
+        "anchorLabel": "点牌 → 读效果 → 选择用途。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“点牌 → 读效果 → 选择用途。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "87509bfa-e5f1-44ca-a6cc-35c14b65f296",
+      "page": "waiting",
+      "anchor": "div:1/block-3/small:1/yfci0b",
+      "anchorLabel": "可阅读；当前不能主动布置或调查。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:10.961Z",
+      "originalContext": {
+        "page": "waiting",
+        "anchor": "div:1/block-3/small:1/yfci0b",
+        "anchorLabel": "可阅读；当前不能主动布置或调查。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“可阅读；当前不能主动布置或调查。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "9c6389fb-8f70-42e8-bf96-bde211ee9c8e",
+      "page": "waiting",
+      "anchor": "div:1/block-2/div:0/small:1/1wfoynj",
+      "anchorLabel": "仅本人可查看",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:13.099Z",
+      "originalContext": {
+        "page": "waiting",
+        "anchor": "div:1/block-2/div:0/small:1/1wfoynj",
+        "anchorLabel": "仅本人可查看"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“仅本人可查看”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "c792995a-9c36-4715-823e-f1be10616e60",
+      "page": "target",
+      "anchor": "header:0/div:1/small:1/1xvs9ec",
+      "anchorLabel": "确认前可以取消",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:19.835Z",
+      "originalContext": {
+        "page": "target",
+        "anchor": "header:0/div:1/small:1/1xvs9ec",
+        "anchorLabel": "确认前可以取消"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“确认前可以取消”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "61bb6f03-75c0-4b0f-aec1-a4796943638e",
+      "page": "target",
+      "anchor": "div:1/block-3/1bdq6un",
+      "anchorLabel": "切换对手保留所选牌与用途，需要重新选择现场。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:25.187Z",
+      "originalContext": {
+        "page": "target",
+        "anchor": "div:1/block-3/1bdq6un",
+        "anchorLabel": "切换对手保留所选牌与用途，需要重新选择现场。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“切换对手保留所选牌与用途，需要重新选择现场。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "33e7b3cf-c37c-4ea3-be1d-a6b705dd2f7a",
+      "page": "investigation",
+      "anchor": "div:1/block-3/zaym9s",
+      "anchorLabel": "未知的下一张牌不在此处预览。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:35:41.079Z",
+      "originalContext": {
+        "page": "investigation",
+        "anchor": "div:1/block-3/zaym9s",
+        "anchorLabel": "未知的下一张牌不在此处预览。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“未知的下一张牌不在此处预览。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "8e03436e-35db-4d7b-91dc-f00b8e59b6e6",
+      "page": "support",
+      "anchor": "div:1/block-1/label:1/div:1/small:2/127517w",
+      "anchorLabel": "归属你 · 展示后仍在手中",
+      "body": "信息过分冗余。除非来自其它人，否则本区域不需要任何小字说明。",
+      "createdAt": "2026-12-14T11:36:23.218Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": "div:1/block-1/label:1/div:1/small:2/127517w",
+        "anchorLabel": "归属你 · 展示后仍在手中"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "佐证候选只显示卡名、素质与血染标记；仅外来牌补充笔名。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "615d9b9e-e8a4-4529-b504-7af0bc767ab9",
+      "page": "support",
+      "anchor": "div:1/block-2/qxz8xz",
+      "anchorLabel": "调查牌已退出可用手牌，不出现在候选区。一次选定、同时展示，随后立即恢复非公开；本次贡献保留。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:36:25.886Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": "div:1/block-2/qxz8xz",
+        "anchorLabel": "调查牌已退出可用手牌，不出现在候选区。一次选定、同时展示，随后立即恢复非公开；本次贡献保留。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“调查牌已退出可用手牌，不出现在候选区。一次选定、同时展示，随后立即恢复非公开；本次贡献保留。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "a16535c5-5a90-4aff-8640-ba8bd3bf9d70",
+      "page": "support",
+      "anchor": "footer:2/div:0/aacdq8",
+      "anchorLabel": "允许素质不足时提交并接受失败。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:36:30.298Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": "footer:2/div:0/aacdq8",
+        "anchorLabel": "允许素质不足时提交并接受失败。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“允许素质不足时提交并接受失败。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "8931ccda-a90c-4f32-914c-3ce1698a93f3",
+      "page": "support",
+      "anchor": "footer:2/button:1/1nufr41",
+      "anchorLabel": "0张佐证，直接检验",
+      "body": "此处应该显示{素质不足，确认检验}或{提交检验}。",
+      "createdAt": "2026-12-14T11:37:10.325Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": "footer:2/button:1/1nufr41",
+        "anchorLabel": "0张佐证，直接检验"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "根据素质覆盖显示“素质不足，确认检验”或“提交检验”。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "f337ba33-74e8-4bf7-b09b-813d599fc8ef",
+      "page": "resolution",
+      "anchor": "div:1/block-2/17kjm9d",
+      "anchorLabel": "整局尚未结束。每次淘汰都会立即检查唯一胜者。",
+      "body": "本页完全都是冗余。本内容不应该是一个单独的页面，而是一个简要的结算弹窗",
+      "createdAt": "2026-12-14T11:37:40.476Z",
+      "originalContext": {
+        "page": "resolution",
+        "anchor": "div:1/block-2/17kjm9d",
+        "anchorLabel": "整局尚未结束。每次淘汰都会立即检查唯一胜者。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "调查结果改为桌面上的短弹窗，仅保留结果和必要数量变化。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "66888b63-3ec1-4c36-9e79-812bc4b6624b",
+      "page": "card",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "本页面不应该是一个完整的页面，而应该是一个悬浮窗",
+      "createdAt": "2026-12-14T11:38:07.655Z",
+      "originalContext": {
+        "page": "card",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "page",
+      "status": "implemented",
+      "resolution": "卡牌详情改为覆盖原页面的悬浮窗。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "a60ffdab-2793-40a0-a715-a49849edd5da",
+      "page": "scene",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "本页面不应当是一个单独的页面，而应该是一个悬浮窗",
+      "createdAt": "2026-12-14T11:38:27.259Z",
+      "originalContext": {
+        "page": "scene",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "page",
+      "status": "implemented",
+      "resolution": "现场改为覆盖桌面的悬浮窗。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "976ae402-38c1-4f99-862e-51cc22b4d0aa",
+      "page": "scene",
+      "anchor": "div:2/block-0/div:1/small:0/khx6lq",
+      "anchorLabel": "由上到下，先处理后放置的误导。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:38:39.167Z",
+      "originalContext": {
+        "page": "scene",
+        "anchor": "div:2/block-0/div:1/small:0/khx6lq",
+        "anchorLabel": "由上到下，先处理后放置的误导。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“由上到下，先处理后放置的误导。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "a13cde02-6210-4813-a7de-13ea41be868c",
+      "page": "scene",
+      "anchor": "header:1/div:1/small:1/n0yahx",
+      "anchorLabel": "最外侧 → 内层 → 中心",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:38:43.848Z",
+      "originalContext": {
+        "page": "scene",
+        "anchor": "header:1/div:1/small:1/n0yahx",
+        "anchorLabel": "最外侧 → 内层 → 中心"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“最外侧 → 内层 → 中心”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "1fa2ee3d-558b-4197-9b11-93a3969f4c23",
+      "page": "card",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "本页面不应当是一个单独的页面。公开过的信息应该直接在那张牌上有小标记，点击后跳出悬浮窗",
+      "createdAt": "2026-12-14T11:39:30.871Z",
+      "originalContext": {
+        "page": "known",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "page",
+      "status": "implemented",
+      "resolution": "删除独立已知记录页，从牌上“已知”标记打开统一卡牌详情。",
+      "implementedAt": "2026-12-14T12:18:01.023Z",
+      "originalPage": "known"
+    },
+    {
+      "id": "428884a3-8ee9-4bf1-b04b-1ea731da7ed3",
+      "page": "effectpick",
+      "anchor": "div:1/block-2/1tvonv",
+      "anchorLabel": "本次只显示效果允许查看的区域。选择牌库牌时，查看权限由具体效果授予。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:40:01.475Z",
+      "originalContext": {
+        "page": "effectpick",
+        "anchor": "div:1/block-2/1tvonv",
+        "anchorLabel": "本次只显示效果允许查看的区域。选择牌库牌时，查看权限由具体效果授予。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“本次只显示效果允许查看的区域。选择牌库牌时，查看权限由具体效果授予。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "44e4569b-e901-4175-b51b-1d6e9cc52808",
+      "page": "effectpick",
+      "anchor": "header:0/div:0/small:1/132my6t",
+      "anchorLabel": "效果来源：尸体身份伪装 · 普通",
+      "body": "本说明不清楚在说什么",
+      "createdAt": "2026-12-14T11:40:18.737Z",
+      "originalContext": {
+        "page": "effectpick",
+        "anchor": "header:0/div:0/small:1/132my6t",
+        "anchorLabel": "效果来源：尸体身份伪装 · 普通"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "改为卡名“尸体身份伪装”与清楚的当前动作“从墓地选1张加入手牌”。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "cf818a10-ce00-4551-a2e5-dde7fb76d0fc",
+      "page": "effectorder",
+      "anchor": "div:1/block-4/pmbe6v",
+      "anchorLabel": "此处的甲／乙／丙仅是排序布局占位，不定义新卡牌效果。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:40:42.965Z",
+      "originalContext": {
+        "page": "effectorder",
+        "anchor": "div:1/block-4/pmbe6v",
+        "anchorLabel": "此处的甲／乙／丙仅是排序布局占位，不定义新卡牌效果。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“此处的甲／乙／丙仅是排序布局占位，不定义新卡牌效果。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "b7dfd8e9-dc04-4ab5-9a5d-8f18a3a1c9f1",
+      "page": "effectmove",
+      "anchor": "div:1/block-0/h3:0/6bl5fj",
+      "anchorLabel": "自己的中心诡计不动",
+      "body": "这里应该是卡名。",
+      "createdAt": "2026-12-14T11:41:15.908Z",
+      "originalContext": {
+        "page": "effectmove",
+        "anchor": "div:1/block-0/h3:0/6bl5fj",
+        "anchorLabel": "自己的中心诡计不动"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "误导重分配界面使用来源卡名“伪造死亡时间”。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "3739c093-2142-4060-a38c-47b21e97e2c2",
+      "page": "effectmove",
+      "anchor": "div:1/block-4/1kjqs8",
+      "anchorLabel": "同一现场的误导按本列表从上到下排列，顶部为最外层。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:41:19.786Z",
+      "originalContext": {
+        "page": "effectmove",
+        "anchor": "div:1/block-4/1kjqs8",
+        "anchorLabel": "同一现场的误导按本列表从上到下排列，顶部为最外层。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“同一现场的误导按本列表从上到下排列，顶部为最外层。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "de231421-b3a9-4eaf-a285-80442cfe598c",
+      "page": "effectmove",
+      "anchor": "div:1/block-4/1kjqs8",
+      "anchorLabel": "同一现场的误导按本列表从上到下排列，顶部为最外层。",
+      "body": "本页面的操作逻辑完全错误。应当是一栏栏可以自由拖拽的方框。",
+      "createdAt": "2026-12-14T11:41:56.006Z",
+      "originalContext": {
+        "page": "effectmove",
+        "anchor": "div:1/block-4/1kjqs8",
+        "anchorLabel": "同一现场的误导按本列表从上到下排列，顶部为最外层。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "改为三栏可自由拖拽方框，可跨现场及在栏内调整顺序，中心固定。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "93f70439-3d07-44c2-92e8-043ef84ea2af",
+      "page": "menu",
+      "anchor": "div:2/block-0/button:2/1jvayb9",
+      "anchorLabel": "公共墓地",
+      "body": "墓地不应该放在这个菜单里，墓地是局内元素，入口应该放在局内相关位置",
+      "createdAt": "2026-12-14T11:43:07.992Z",
+      "originalContext": {
+        "page": "menu",
+        "anchor": "div:2/block-0/button:2/1jvayb9",
+        "anchorLabel": "公共墓地"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "墓地移出设置；入口留在桌面手牌区域。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "0a24b97c-34b7-487e-93e5-216a3e70ba36",
+      "page": "rules",
+      "anchor": "header:1/div:1/small:1/1cp9c3d",
+      "anchorLabel": "眼前需要的基本约定",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:43:15.873Z",
+      "originalContext": {
+        "page": "rules",
+        "anchor": "header:1/div:1/small:1/1cp9c3d",
+        "anchorLabel": "眼前需要的基本约定"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“眼前需要的基本约定”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "95cb0048-0df5-47b3-964a-7bd729905807",
+      "page": "surrender",
+      "anchor": "header:1/div:1/small:1/1x5x96z",
+      "anchorLabel": "立即淘汰",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:43:23.605Z",
+      "originalContext": {
+        "page": "surrender",
+        "anchor": "header:1/div:1/small:1/1x5x96z",
+        "anchorLabel": "立即淘汰"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“立即淘汰”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "304d3cc7-ecdd-4080-bbbe-aa34d1ca60ee",
+      "page": "reconnect",
+      "anchor": "div:1/block-1/h3:0/lf94ro",
+      "anchorLabel": "原任务保留",
+      "body": "此区域不应该向玩家解释，而是应该显示正在等待的房间",
+      "createdAt": "2026-12-14T11:44:00.293Z",
+      "originalContext": {
+        "page": "reconnect",
+        "anchor": "div:1/block-1/h3:0/lf94ro",
+        "anchorLabel": "原任务保留"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "重连窗口显示房间码和等待中的玩家，移除任务与计时实现说明。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "5743d2a1-f43d-4ccd-8755-0da28de0ed76",
+      "page": "eliminated",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "本页面应当做成一个弹窗而非新页面。另外，本页面缺少玩家可以留在对局中继续观战的选项",
+      "createdAt": "2026-12-14T11:44:30.179Z",
+      "originalContext": {
+        "page": "eliminated",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "scope": "page",
+      "status": "implemented",
+      "resolution": "淘汰改为短弹窗，提供继续观战；观战只显示公开信息。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "49c40ab9-ba31-44a0-9d85-b79a2e3c30f6",
+      "page": "result",
+      "anchor": "div:1/block-1/div:1/div:1/strong:1/vtzu9w",
+      "anchorLabel": "最后一处现场失守",
+      "body": "这里应该写其它所有角色的失败原因，而非对局失败原因",
+      "createdAt": "2026-12-14T11:45:07.555Z",
+      "originalContext": {
+        "page": "result",
+        "anchor": "div:1/block-1/div:1/div:1/strong:1/vtzu9w",
+        "anchorLabel": "最后一处现场失守"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "终局按玩家逐人显示失败原因。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "bced7c38-24ee-40ea-9256-c9e41f21dbf8",
+      "page": "result",
+      "anchor": "div:1/block-0/p:2/8k7ex0",
+      "anchorLabel": "波西失去最后一处现场，整局立即结束。",
+      "body": "这里应该突出胜利而非失败",
+      "createdAt": "2026-12-14T11:45:16.989Z",
+      "originalContext": {
+        "page": "result",
+        "anchor": "div:1/block-0/p:2/8k7ex0",
+        "anchorLabel": "波西失去最后一处现场，整局立即结束。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "终局主标题突出胜利和胜者。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "4ad6d7fd-7116-4252-b967-85896c800cd8",
+      "page": "result",
+      "anchor": "div:1/block-2/cepk9g",
+      "anchorLabel": "终局截断尚未执行的后续结算。再次对决请进入新房间。",
+      "body": "删除此内容",
+      "createdAt": "2026-12-14T11:45:19.412Z",
+      "originalContext": {
+        "page": "result",
+        "anchor": "div:1/block-2/cepk9g",
+        "anchorLabel": "终局截断尚未执行的后续结算。再次对决请进入新房间。"
+      },
+      "scope": "element",
+      "status": "implemented",
+      "resolution": "已删除“终局截断尚未执行的后续结算。再次对决请进入新房间。”说明，保留所在功能。",
+      "implementedAt": "2026-12-14T12:18:01.023Z"
+    },
+    {
+      "id": "8247d786-fbbc-4c1f-b564-6d009b37ccec",
+      "page": "editor",
+      "createdAt": "2026-12-14T12:23:11.341Z",
+      "scope": "element",
+      "anchor": "v2/@card-row.1/button:2/u1g76s",
+      "anchorLabel": "血染",
+      "body": "将这个血染按钮放在加号右边",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:23:11.341Z",
+      "originalContext": {
+        "page": "editor",
+        "anchor": "v2/@card-row.1/button:2/u1g76s",
+        "anchorLabel": "血染"
+      },
+      "resolution": "血染开关已移到加号右侧，与数量控件同一行。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "ce2316c6-ffd7-4784-bfb2-77a5840d45dc",
+      "page": "setup",
+      "createdAt": "2026-12-14T12:24:52.053Z",
+      "scope": "element",
+      "anchor": "v2/div:1/block-1/div:0/h3:0/vei7i7",
+      "anchorLabel": "手牌 3",
+      "body": "这里的手牌区应该下对齐，和游戏中一样。中间区是给效果的。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:24:52.053Z",
+      "originalContext": {
+        "page": "setup",
+        "anchor": "v2/div:1/block-1/div:0/h3:0/vei7i7",
+        "anchorLabel": "手牌 3"
+      },
+      "resolution": "出题与对局共用底部固定手牌区，中间区域留给辅助窗。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "6f0860a5-a401-4e58-abe8-de173b5258d7",
+      "page": "setup",
+      "createdAt": "2026-12-14T12:25:46.480Z",
+      "scope": "element",
+      "anchor": "v2/div:1/block-0/div:1/article:0/button:0/1efkv5p",
+      "anchorLabel": "现场Ⅰ",
+      "body": "这里的现场应该像空当接龙一样直接放在桌面上，每个现场是一列，然后诡计一张叠一张向下展开。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:25:46.480Z",
+      "originalContext": {
+        "page": "setup",
+        "anchor": "v2/div:1/block-0/div:1/article:0/button:0/1efkv5p",
+        "anchorLabel": "现场Ⅰ"
+      },
+      "resolution": "现场改为桌面上的三列叠牌，误导逐张露出并朝中央展开。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "845b3aaf-d8c5-4a8a-9ddf-989b89909bce",
+      "page": "setupwait",
+      "createdAt": "2026-12-14T12:26:47.754Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这里不要做成一个单独的页。出题阶段也应该和游戏阶段的UI通用，是游戏开始的一个环节。直接在头像上显示对勾和灰色加载中圆圈即可。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:26:47.754Z",
+      "originalContext": {
+        "page": "setupwait",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "完成出题后保留原牌桌，在头像显示对勾或灰色等待圈。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "5d67c474-334e-42ca-a703-e23ec43fdaf9",
+      "page": "battle",
+      "createdAt": "2026-12-14T12:28:34.080Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这里的界面逻辑可以参考皇室战争。\n最上面一行是对手头像。\n中上区是当前选中的对手的现场，像空当接龙一样放在桌面上。这部分会占据大部分\n中下区是我的现场，从我方向中间延伸\n下方是我的手牌区。然后是回合控件。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:28:34.080Z",
+      "originalContext": {
+        "page": "battle",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "固定对手头像、对手场区、中央辅助区、己方场区、手牌与回合控件。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "da201045-3b5f-4f4c-89be-f2eb96e8bc02",
+      "page": "target",
+      "createdAt": "2026-12-14T12:30:18.645Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这里不要做成一个单独的页。在玩家打出卡时，用从己方下半场手牌区指向桌面上现场的箭头让玩家选择对象。\n如果选择的是诡计，先选择现场，然后在二级界面选择诡计。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:30:18.645Z",
+      "originalContext": {
+        "page": "target",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "选牌与现场之间用箭头连线，确认后才提交；具体诡计目标先选现场再二级选牌。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "98067204-7575-4a85-aab6-de832bb569fe",
+      "page": "investigation",
+      "createdAt": "2026-12-14T12:31:16.485Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "类似的，这里不要建一个单独的界面。整个游戏界面的逻辑应该是一个桌面，玩家在上面打牌。然后用悬浮窗和类似AR信息辅助的悬浮窗来进行具体选择和信息呈现。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:31:16.485Z",
+      "originalContext": {
+        "page": "investigation",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "调查在同一牌桌上进行，中央半透明辅助窗呈现信息和当前选择。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "6cd1c081-2c65-47aa-bfd7-e8c10334d5f0",
+      "page": "support",
+      "createdAt": "2026-12-14T12:31:56.893Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "同理。此处不应该是一个单独的页面，而是自己的手牌区高亮，玩家在自己的手牌区选择，被选择的浮动到中央的悬浮窗。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:31:56.893Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "底部手牌高亮并可直接选佐证；选中牌投影到中央，原牌仍保留在手中。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "fdb0b7df-3f74-4e34-8e27-49f7537489e4",
+      "page": "resolution",
+      "createdAt": "2026-12-14T12:32:20.371Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "此处应该是一个简单的气泡。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T12:32:20.371Z",
+      "originalContext": {
+        "page": "resolution",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "调查结算改为不阻塞操作、自动收起的气泡。",
+      "implementedAt": "2026-12-14T13:33:11.376Z"
+    },
+    {
+      "id": "2cdd49af-24cf-4cfd-9fa9-1f15ec5c5591",
+      "page": "home",
+      "createdAt": "2026-12-14T13:38:19.015Z",
+      "scope": "element",
+      "anchor": "v3/@home.material/h3:0/1wn6h20",
+      "anchorLabel": "我的素材",
+      "body": "这个区域，还需要一个【牌背】功能，展示玩家拥有的牌背。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:38:19.015Z",
+      "originalContext": {
+        "page": "home",
+        "anchor": "v3/@home.material/h3:0/1wn6h20",
+        "anchorLabel": "我的素材"
+      },
+      "resolution": "首页“我的素材”增加牌背入口，展示原型中拥有的三款牌背。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "4b2501f7-71c8-4fab-be91-5e3261e937f0",
+      "page": "decks",
+      "createdAt": "2026-12-14T13:39:15.736Z",
+      "scope": "element",
+      "anchor": "v3/div:1/block-0/div:0/strong:0/m9a84c",
+      "anchorLabel": "推理与重建",
+      "body": "这个区域，在卡组左侧还需要一个box，显示当前卡组使用的牌背。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:39:15.736Z",
+      "originalContext": {
+        "page": "decks",
+        "anchor": "v3/div:1/block-0/div:0/strong:0/m9a84c",
+        "anchorLabel": "推理与重建"
+      },
+      "resolution": "每套卡组名称左侧显示该卡组使用的牌背缩略图。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "fa802f53-13bb-449d-ad17-c119da0dd217",
+      "page": "editor",
+      "createdAt": "2026-12-14T13:40:41.117Z",
+      "scope": "element",
+      "anchor": "v3/div:1/block-0/strong:1/v9r0wy",
+      "anchorLabel": "20/20",
+      "body": "这个区域，在卡组名左侧还需要一个新的box，展示当前卡组的牌背。点击弹出下拉彩蛋让玩家选择牌背。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:40:41.117Z",
+      "originalContext": {
+        "page": "editor",
+        "anchor": "v3/div:1/block-0/strong:1/v9r0wy",
+        "anchorLabel": "20/20"
+      },
+      "resolution": "构筑页卡组名左侧增加牌背框，点击下拉选择，随卡组保存并恢复。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "057544d3-aec7-4b07-8f54-71a672b0b2ed",
+      "page": "editor",
+      "createdAt": "2026-12-14T13:41:01.063Z",
+      "scope": "element",
+      "anchor": "v3/div:1/block-0/strong:1/v9r0wy",
+      "anchorLabel": "20/20",
+      "body": "搜索卡名和卡组元信息之间拉一条分割线。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:41:01.063Z",
+      "originalContext": {
+        "page": "editor",
+        "anchor": "v3/div:1/block-0/strong:1/v9r0wy",
+        "anchorLabel": "20/20"
+      },
+      "resolution": "卡组元信息与搜索卡名之间增加分割线。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "59dc9316-d3e7-47f1-b761-b12a0312f6a5",
+      "page": "target",
+      "createdAt": "2026-12-14T13:43:05.945Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/div:2/div:0/span:1/g7pf0d",
+      "anchorLabel": "伪造死亡时间",
+      "body": "选好目标后，在这个悬浮窗右边放一个小小的对勾按钮作为确认。点击这个窗以外的地方取消或重新选择。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:43:05.945Z",
+      "originalContext": {
+        "page": "target",
+        "anchor": "v3/@table.root/div:2/div:0/span:1/g7pf0d",
+        "anchorLabel": "伪造死亡时间"
+      },
+      "resolution": "选好现场后在悬浮窗右侧显示小对勾确认；点其他现场重新选择，点空白或按Esc取消，提交前不消耗卡。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "04e9b266-2493-4dc8-adb3-1b2c810068a5",
+      "page": "waiting",
+      "createdAt": "2026-12-14T13:44:37.361Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/footer:5/div:2/span:0/1h6pl0f",
+      "anchorLabel": "等待行动",
+      "body": "只有这里有等待行动不太明显。在对应的玩家头像上也加一个旋转的UI告诉玩家“正在等待谁的的行动”。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:44:37.361Z",
+      "originalContext": {
+        "page": "waiting",
+        "anchor": "v3/@table.root/footer:5/div:2/span:0/1h6pl0f",
+        "anchorLabel": "等待行动"
+      },
+      "resolution": "等待行动时，当前行动者的头像外显示旋转圆环，与查看哪个对手相互独立。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "0896a082-eab7-4acd-9c85-7375c21a1d56",
+      "page": "waiting",
+      "createdAt": "2026-12-14T13:45:46.519Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/footer:5/div:2/span:0/1h6pl0f",
+      "anchorLabel": "等待行动",
+      "body": "另外，当在自己的回合外需要进行自己的行动时，需要一个很明显的“你现在需要行动”的信息。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:45:46.519Z",
+      "originalContext": {
+        "page": "waiting",
+        "anchor": "v3/@table.root/footer:5/div:2/span:0/1h6pl0f",
+        "anchorLabel": "等待行动"
+      },
+      "resolution": "回合外需要响应时，中央、本人头像和底部操作区同时显示“需要你行动”；可完成选牌后返回原回合。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "73cff8ce-c122-40f4-a2c9-12bcbbe025c8",
+      "page": "battle",
+      "createdAt": "2026-12-14T13:46:26.715Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/footer:5/button:0/1vmubx9",
+      "anchorLabel": "设置",
+      "body": "设置键放到整个界面右上。用一个画着齿轮的按钮。设置左边再放一个静音按钮。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:46:26.715Z",
+      "originalContext": {
+        "page": "battle",
+        "anchor": "v3/@table.root/footer:5/button:0/1vmubx9",
+        "anchorLabel": "设置"
+      },
+      "resolution": "设置改成牌桌右上角齿轮按钮，左侧为可切换并记住状态的静音按钮。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "545f7b55-3419-4933-a451-e66b7ae086e9",
+      "page": "investigation",
+      "createdAt": "2026-12-14T13:48:49.470Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+      "anchorLabel": "已识破 · 重建",
+      "body": "注意：悬浮窗应该出现在不完全挡住当前玩家正在关注的元素的位置。如果玩家在调查左侧或中间的现场，悬浮窗应该在桌面中间靠右。如果在调查右边，悬浮窗应该在中间靠左。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:48:49.470Z",
+      "originalContext": {
+        "page": "investigation",
+        "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+        "anchorLabel": "已识破 · 重建"
+      },
+      "resolution": "调查左列或中列时窗口靠右，调查右列时靠左，保留目标现场的可见部分。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "d47c5cc6-844d-4fd1-9882-b092d4f8bd75",
+      "page": "investigation",
+      "createdAt": "2026-12-14T13:49:38.450Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+      "anchorLabel": "已识破 · 重建",
+      "body": "调查悬浮窗的逻辑应该是竖排的。下方是自己打出的卡，上方是对方正在相应的卡。不要忘记玩家可以点击卡片查看具体效果。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:49:38.450Z",
+      "originalContext": {
+        "page": "investigation",
+        "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+        "anchorLabel": "已识破 · 重建"
+      },
+      "resolution": "调查窗口改为竖排，对方响应牌在上、自己的调查牌在下，两张均可点击查阅效果。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "0a3a37cc-fd75-411d-879f-a3d78249605e",
+      "page": "support",
+      "createdAt": "2026-12-14T13:51:42.903Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1nj2j7t",
+      "anchorLabel": "不可靠叙述者",
+      "body": "佐证的悬浮窗可以更大，覆盖界面中上区域。此时玩家几乎不需要查看对手的现场信息，只需要选择手牌。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:51:42.903Z",
+      "originalContext": {
+        "page": "support",
+        "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1nj2j7t",
+        "anchorLabel": "不可靠叙述者"
+      },
+      "resolution": "佐证窗口扩大至中上区域，保留底部手牌可操作，投影与覆盖结果同步更新。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "86ed5a0a-8e4c-4516-ad4f-b3ef0b687670",
+      "page": "investigation",
+      "createdAt": "2026-12-14T13:51:59.108Z",
+      "scope": "element",
+      "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+      "anchorLabel": "已识破 · 重建",
+      "body": "另一件事是悬浮窗最小化后需要明显的挂载在界面左边界，告诉玩家“你还有事情没做完”。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:51:59.108Z",
+      "originalContext": {
+        "page": "investigation",
+        "anchor": "v3/@table.root/div:2/section:0/div:0/strong:0/1fd2yth",
+        "anchorLabel": "已识破 · 重建"
+      },
+      "resolution": "窗口收起后挂载左边界，标记“调查待完成”或“佐证待完成”；展开保留当前进度。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "58906fb0-e014-43b7-be77-d595911c3f28",
+      "page": "resolution",
+      "createdAt": "2026-12-14T13:54:25.981Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "结算是一个持续时间较短的状态。做成一个从界面右侧进入的，在界面中上方的，半张卡宽的banner。三秒钟后自动移动出屏幕即可。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:54:25.981Z",
+      "originalContext": {
+        "page": "resolution",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "结算为半张手牌宽的短横幅，从右侧进入界面中上方，三秒后自动滑出。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "413e8b7e-9c03-4d60-a9f2-a256388d43b9",
+      "page": "tricktarget",
+      "createdAt": "2026-12-14T13:55:37.058Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "悬浮窗需要选择自己桌面上的元素时，可以遮挡中上区域的元素。需要选择对手桌面上的元素时，可以遮挡中下方的元素。以此类推。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:55:37.058Z",
+      "originalContext": {
+        "page": "tricktarget",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "按操作对象安排窗口：选己方现场或误导时窗口在上部，选对手现场时提示在下部。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "cbb77bf7-7fcf-4740-8032-e1a40e4b78a5",
+      "page": "card",
+      "createdAt": "2026-12-14T13:57:31.118Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这里的布局应当是：\n上方是卡名\n第二行是卡图，右侧是对应素质\n然后分割线，大约在1/3高度。\n然后是当前选中的模式的效果\n然后是没有被选中的效果\n最后是额外的风味文字。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:57:31.118Z",
+      "originalContext": {
+        "page": "card",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "详情依次为卡名、已有卡图与右侧素质、约三分之一高度分割线、当前模式、另一模式、附加文字；图鉴可切换阅读模式。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "4854f122-04b0-4bc1-9fa0-eee048960329",
+      "page": "scene",
+      "createdAt": "2026-12-14T13:58:38.341Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这里误导和中心的顺序应该和桌面统一。最上方是敌人的中心，最下面是敌人误导的最前端。\n如果是自己的现场，则自己的中心在最下面，最前端的误导在最上面。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:58:38.341Z",
+      "originalContext": {
+        "page": "scene",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "对手现场按中心到最外侧误导排列；自己的现场反向排列，中心在底部。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "94f1b581-8ea1-408f-bc2e-9afad5ef1bf9",
+      "page": "grave",
+      "createdAt": "2026-12-14T13:59:01.911Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "注意 墓地里如果是自己的卡，也需要标注名字。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T13:59:01.911Z",
+      "originalContext": {
+        "page": "grave",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "resolution": "墓地全部卡牌都标出所属玩家笔名，包括自己的牌；详情中同样保留名字。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "6cce6ba0-0a33-409e-867d-1e78f21fc764",
+      "page": "effectorder",
+      "createdAt": "2026-12-14T14:00:01.766Z",
+      "scope": "element",
+      "anchor": "v3/@effectorder.title/1rohoo5",
+      "anchorLabel": "安排顺序",
+      "body": "这里下方需要一行小字解释：当前有多个事件同时发生，请决定它们的顺序",
+      "status": "implemented",
+      "editedAt": "2026-12-14T14:00:01.766Z",
+      "originalContext": {
+        "page": "effectorder",
+        "anchor": "v3/@effectorder.title/1rohoo5",
+        "anchorLabel": "安排顺序"
+      },
+      "resolution": "安排顺序标题下增加“当前有多个事件同时发生，请决定它们的顺序”。",
+      "implementedAt": "2026-12-14T14:21:49.835Z"
+    },
+    {
+      "id": "fc6dc892-c5f9-4a1b-b1ea-be96d25088da",
+      "page": "target",
+      "createdAt": "2026-12-14T14:29:23.153Z",
+      "scope": "element",
+      "anchor": "v4/@table.root/div:2/div:0/div:0/strong:0/1h86n9w",
+      "anchorLabel": "布置",
+      "body": "这个悬浮窗稍微加大一点。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:29:23.153Z"
+    },
+    {
+      "id": "7ce9fe9a-12ff-4811-bb60-d1f412c54452",
+      "page": "target",
+      "createdAt": "2026-12-14T14:29:59.853Z",
+      "scope": "element",
+      "anchor": "v4/@table.root/div:2/div:0/div:0/strong:0/1h86n9w",
+      "anchorLabel": "布置",
+      "body": "之前我说悬浮窗右侧要用对勾，清换成【确认】。现在看起来有些让玩家不理解需要点击。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:29:59.853Z"
+    },
+    {
+      "id": "812f0ea1-abc7-4b0e-aaf2-f7d39748478d",
+      "page": "effectmove",
+      "createdAt": "2026-12-14T14:31:00.094Z",
+      "scope": "element",
+      "anchor": "v4/@table.root/div:2/section:0/small:1/eztjpy",
+      "anchorLabel": "重新分配误导",
+      "body": "这里将自己的三个现场也放进悬浮窗，让玩家在悬浮窗中操作，而非操作自己的桌面。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:31:00.094Z"
+    },
+    {
+      "id": "daaaba1c-b44b-4098-a0e6-f7c80cd2f7e2",
+      "page": "effectmove",
+      "createdAt": "2026-12-14T14:32:22.588Z",
+      "scope": "element",
+      "anchor": "v4/@table.south.field.0/button:0/1efkv5p",
+      "anchorLabel": "现场Ⅰ",
+      "body": "不要让现场中出现滚动条。如果误导太多，只显示最远端一张，最靠近自己的一张，中间的用【剩余……张】进行折叠。对于对手的现场，也是如此。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:32:22.588Z"
+    },
+    {
+      "id": "6cecfbac-4043-4022-946e-aebec79b478f",
+      "page": "scene",
+      "createdAt": "2026-12-14T14:33:16.242Z",
+      "scope": "element",
+      "anchor": "v4/div:1/block-0/div:1/small:0/10eebpi",
+      "anchorLabel": "误导",
+      "body": "这里将【误导】和【中心】这种说明放到卡图下方。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:33:16.242Z"
+    },
+    {
+      "id": "f3520425-e378-45a5-8b9e-b77796cc06e4",
+      "page": "grave",
+      "createdAt": "2026-12-14T14:33:42.604Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "这个界面也需要卡图。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:33:42.604Z"
+    },
+    {
+      "id": "cc093c00-0996-4a2b-975f-d96ecf854554",
+      "page": "battle",
+      "createdAt": "2026-12-14T14:34:33.238Z",
+      "scope": "element",
+      "anchor": "v4/@table.root/section:4/div:0/button:1/2omtr7",
+      "anchorLabel": "墓地 3",
+      "body": "将【墓地】放在整个页面界面的左上角，用和玩家头像一样大的按钮。",
+      "status": "open",
+      "editedAt": "2026-12-14T14:35:03.407Z",
+      "anchorHistory": [
+        {
+          "anchor": null,
+          "anchorLabel": null,
+          "scope": "page"
+        }
+      ]
+    }
+  ],
+  "widgetState": {
+    "modelContent": {
+      "version": 4,
+      "currentScreen": "首页",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "home"
+    }
+  },
+  "revisionMigrations": [
+    {
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-14T12:18:01.023Z",
+      "commentIds": [
+        "b2e6cd42-1f48-4576-a3e6-74eb19c7f6b9",
+        "147a2f2f-3d4b-4dfa-965c-a07942fba370",
+        "8dd900b7-e627-42c8-9477-564917f0a4a7",
+        "275d7554-8ca7-4e87-a238-22faf58a3daf",
+        "0808e50d-702e-42a4-ade6-1b9170872fcd",
+        "4bd9f262-1948-45de-a034-d1c603de5e98",
+        "c8a4855a-fec2-4a6b-af37-27e67b8f0f90",
+        "d16e2cef-220a-4a8e-bde7-a8565f5b4eab",
+        "bef960f0-8085-44d2-b9dd-f1399a6d791d",
+        "46ef8029-6276-4262-bcdf-8b1820e9bbe1",
+        "1ce95305-dafc-477c-9ce4-5d57306192cc",
+        "227d745d-a32b-4552-ae24-c641b38b474e",
+        "3de0c9a3-0bdf-412c-b390-4b2f072de950",
+        "c754a1cf-48fe-48a5-b6b9-d5f05be8c30c",
+        "2d6f8c70-0a48-4387-a62d-21430d402b97",
+        "4a87ec82-5f60-4d31-9eb2-1ace5e25be1f",
+        "97844bce-3449-41cc-b9bf-5606c4a2247f",
+        "01f9d7fa-62a4-4f1a-8958-6932107ae891",
+        "91ac84e3-2ad0-4e8c-a238-7bda917bbf57",
+        "7099a381-1c45-4899-804d-564ddd07861a",
+        "3753f931-cc0c-4db0-8d6e-fccff444c581",
+        "e792c0dd-7bbe-4720-b655-34c5ff1c07ff",
+        "9b4ca6f8-7993-45d8-9ca3-721f13fc2e01",
+        "3459db5a-f036-40c0-af6a-db9d06173168",
+        "872dde5d-666c-4427-85bd-4ba62dfccdf2",
+        "2ab841d6-d9e6-451e-bb99-6d9b2c38243c",
+        "9e01e1e8-6b83-43a7-8f0a-57907351b8bc",
+        "11246b4d-6bf1-49f5-ae0c-221d06401cd2",
+        "5ab10cbf-466f-4380-bd3c-a82e416c5f61",
+        "87509bfa-e5f1-44ca-a6cc-35c14b65f296",
+        "9c6389fb-8f70-42e8-bf96-bde211ee9c8e",
+        "c792995a-9c36-4715-823e-f1be10616e60",
+        "61bb6f03-75c0-4b0f-aec1-a4796943638e",
+        "33e7b3cf-c37c-4ea3-be1d-a6b705dd2f7a",
+        "8e03436e-35db-4d7b-91dc-f00b8e59b6e6",
+        "615d9b9e-e8a4-4529-b504-7af0bc767ab9",
+        "a16535c5-5a90-4aff-8640-ba8bd3bf9d70",
+        "8931ccda-a90c-4f32-914c-3ce1698a93f3",
+        "f337ba33-74e8-4bf7-b09b-813d599fc8ef",
+        "66888b63-3ec1-4c36-9e79-812bc4b6624b",
+        "a60ffdab-2793-40a0-a715-a49849edd5da",
+        "976ae402-38c1-4f99-862e-51cc22b4d0aa",
+        "a13cde02-6210-4813-a7de-13ea41be868c",
+        "1fa2ee3d-558b-4197-9b11-93a3969f4c23",
+        "428884a3-8ee9-4bf1-b04b-1ea731da7ed3",
+        "44e4569b-e901-4175-b51b-1d6e9cc52808",
+        "cf818a10-ce00-4551-a2e5-dde7fb76d0fc",
+        "b7dfd8e9-dc04-4ab5-9a5d-8f18a3a1c9f1",
+        "3739c093-2142-4060-a38c-47b21e97e2c2",
+        "de231421-b3a9-4eaf-a285-80442cfe598c",
+        "93f70439-3d07-44c2-92e8-043ef84ea2af",
+        "0a24b97c-34b7-487e-93e5-216a3e70ba36",
+        "95cb0048-0df5-47b3-964a-7bd729905807",
+        "304d3cc7-ecdd-4080-bbbe-aa34d1ca60ee",
+        "5743d2a1-f43d-4ccd-8755-0da28de0ed76",
+        "49c40ab9-ba31-44a0-9d85-b79a2e3c30f6",
+        "bced7c38-24ee-40ea-9256-c9e41f21dbf8",
+        "4ad6d7fd-7116-4252-b967-85896c800cd8"
+      ]
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-14T13:33:11.376Z",
+      "previousScreen": "menu",
+      "commentIds": [
+        "8247d786-fbbc-4c1f-b564-6d009b37ccec",
+        "ce2316c6-ffd7-4784-bfb2-77a5840d45dc",
+        "6f0860a5-a401-4e58-abe8-de173b5258d7",
+        "845b3aaf-d8c5-4a8a-9ddf-989b89909bce",
+        "5d67c474-334e-42ca-a703-e23ec43fdaf9",
+        "da201045-3b5f-4f4c-89be-f2eb96e8bc02",
+        "98067204-7575-4a85-aab6-de832bb569fe",
+        "6cd1c081-2c65-47aa-bfd7-e8c10334d5f0",
+        "fdb0b7df-3f74-4e34-8e27-49f7537489e4"
+      ]
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "at": "2026-12-14T14:21:49.835Z",
+      "previousScreen": "profile",
+      "commentIds": [
+        "2cdd49af-24cf-4cfd-9fa9-1f15ec5c5591",
+        "4b2501f7-71c8-4fab-be91-5e3261e937f0",
+        "fa802f53-13bb-449d-ad17-c119da0dd217",
+        "057544d3-aec7-4b07-8f54-71a672b0b2ed",
+        "59dc9316-d3e7-47f1-b761-b12a0312f6a5",
+        "04e9b266-2493-4dc8-adb3-1b2c810068a5",
+        "0896a082-eab7-4acd-9c85-7375c21a1d56",
+        "73cff8ce-c122-40f4-a2c9-12bcbbe025c8",
+        "545f7b55-3419-4933-a451-e66b7ae086e9",
+        "d47c5cc6-844d-4fd1-9882-b092d4f8bd75",
+        "0a3a37cc-fd75-411d-879f-a3d78249605e",
+        "86ed5a0a-8e4c-4516-ad4f-b3ef0b687670",
+        "58906fb0-e014-43b7-be77-d595911c3f28",
+        "413e8b7e-9c03-4d60-a9f2-a256388d43b9",
+        "cbb77bf7-7fcf-4740-8032-e1a40e4b78a5",
+        "4854f122-04b0-4bc1-9fa0-eee048960329",
+        "94f1b581-8ea1-408f-bc2e-9afad5ef1bf9",
+        "6cce6ba0-0a33-409e-867d-1e78f21fc764"
+      ]
+    }
+  ]
+}

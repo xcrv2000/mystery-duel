@@ -1,0 +1,13 @@
+{
+  "id": "03",
+  "name": "尸体身份伪装",
+  "comments": [
+    2,
+    3,
+    4
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-a3e4c9e6-8e04-4002-aa62-4f3fcfe585fc.png",
+  "art_path": "visual/assets/cards/art-v02/03.png",
+  "prompt_path": "visual/prompts/cards-v02/03.txt"
+}

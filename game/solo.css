@@ -1,0 +1,312 @@
+/* Local entry point for the A+ phone layout. */
+html {
+  color-scheme: dark;
+  background: #0b0b10;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(#fff8ef0a 1px, transparent 1px) 0 0 / 5px 5px,
+    linear-gradient(145deg, #240d16 0 26%, #0f0e14 26% 74%, #1f0c14 74%);
+}
+#mystery-wireframe-review.ap-game {
+  &.dragging #wr-phone .ar-target-cue,
+  &.dragging #wr-phone .ar-target-cue * {
+    pointer-events: none;
+  }
+  width: min(100%, 480px);
+  min-width: 0;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  & #wr-phone {
+    & [data-bot] {
+      max-width: 43%;
+      min-height: 38px;
+      padding: 4px;
+      border: 0;
+      border-bottom: 1px solid #fff8ef55;
+      background: #242228;
+      color: var(--paper);
+      font-size: 13px;
+    }
+    max-width: none;
+    height: clamp(590px, calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 960px);
+    box-shadow: 0 0 55px #0009;
+    & .gx-avatar.p0 {
+      background-image: url('../visual/assets/characters/c01-chunbai-guozao-concept-v01.png');
+    }
+    & .gx-avatar.p1 {
+      background-image: url('../visual/assets/characters/c02-boxi-concept-v02.png');
+    }
+    & .gx-avatar.p2 {
+      background-image: url('../visual/assets/characters/c03-jin-xi-concept-v01.png');
+    }
+    & .gx-avatar.p3 {
+      background-image: url('../visual/assets/characters/c04-mi-xiao-luo-concept-v01.png');
+    }
+    & .gx-avatar.p4 {
+      background-image: url('../visual/assets/characters/c05-gairui-concept-v02.png');
+    }
+    & .gx-avatar.p5 {
+      background-image: url('../visual/assets/characters/c06-wen-ren-xing-concept-v01.png');
+    }
+    & [data-card-back='classic'].wf-back-thumb,
+    & .vr-table-card.back[data-card-back='classic'] {
+      background-image: url('../visual/assets/ui/card-back-v01.svg');
+    }
+    & .vr-hand-card {
+      touch-action: pan-x;
+      user-select: none;
+    }
+    & .vr-hand-card > strong {
+      line-height: 12px;
+      min-height: 24px;
+    }
+    & .vr-hand-dock {
+      padding-bottom: 0;
+    }
+    & .vr-hand-card .gx-card {
+      height: 88px;
+    }
+    & .vr-hand-scroll {
+      height: calc(100% - 20px);
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x;
+    }
+    & .vr-table-card.back .vr-known {
+      color: var(--black);
+    }
+    & .wf-top strong,
+    & .wf-list-row strong {
+      overflow-wrap: anywhere;
+    }
+    & .gx-card-rail text {font-family: 'Noto Sans SC','Microsoft YaHei',sans-serif; font-weight: 900; fill: #fff8e8}
+    & .gx-card-rail .quality-label {fill: #111116}
+    & svg.gx-card {display: block; flex-shrink: 0}
+    & .wf-scene-face .gx-card {width: 54px; height: 81px}
+    & .ar-target-label .wf-card-meta {margin-top: 4px}
+    & .wf-top .wf-library-modes {align-self: center}
+    & .wf-floating .deck-preview-card {background: transparent; border: 0; border-bottom: 1px solid #96ecff3b; color: var(--ice)}
+    & .wf-floating .deck-preview-card:hover {background: #49e6ff0e}
+    & .wf-floating[data-screen='response'] .wf-content {
+      gap: 6px;
+    }
+    & .choice {
+      gap: 8px;
+      align-items: stretch;
+    }
+    & .choice > .quiet {
+      width: 40px;
+      padding: 0;
+      border: 0;
+    }
+    & .choice .gx-card {
+      width: 40px;
+    }
+    & .pick-option {
+      flex: 1;
+      text-align: left;
+      gap: 12px;
+      justify-content: flex-start;
+      line-height: 1.5;
+      font-size: 14px;
+      padding: 7px 10px;
+      overflow-wrap: anywhere;
+      min-height: 44px;
+    }
+    & .pick-option b {
+      display: grid;
+      place-items: center;
+      min-width: 23px;
+      height: 23px;
+      border: 1px solid currentColor;
+    }
+    & .pick-option[aria-pressed='true'] {
+      background: var(--blue);
+      color: var(--black);
+    }
+    & .pick-option[aria-pressed='true'] small {
+      color: inherit;
+    }
+    & .pick-option .wf-qualities {
+      margin: 3px 0;
+    }
+    & .response-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      overflow-wrap: anywhere;
+    }
+    & .response-info .ar-card-detail {
+      width: 42px;
+      flex: 0 0 42px;
+      padding: 0;
+    }
+    & .response-info .ar-mini-card {
+      display: block;
+      width: 42px;
+      height: auto;
+    }
+    & .response-info .ar-mini-card :is(strong, small) {
+      display: none;
+    }
+    & .response-info .gx-card {
+      width: 100%;
+      height: auto;
+    }
+    & .response-info strong {
+      font-size: 15px;
+      font-weight: 600;
+    }
+    & .broadcast {
+      position: absolute;
+      top: 45%;
+      left: 5%;
+      right: 5%;
+      z-index: 15;
+      pointer-events: none;
+      padding: 6px 12px;
+      text-align: center;
+      background: #031b26ed;
+      color: var(--blue);
+      border-block: 1px solid #49e6ff75;
+      font-size: 12px;
+      line-height: 1.5;
+      text-wrap: pretty;
+    }
+    & .vr-tabletop:has(.ar-panel, .ar-target-cue) .broadcast {
+      display: none;
+    }
+  }
+  & #notice:not(:empty) {
+    position: fixed;
+    z-index: 999;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 88vw;
+    color: var(--ice);
+    background: #04394b;
+    padding: 8px 14px;
+    border: 1px solid var(--blue);
+    pointer-events: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keep the lesson in the gap between both fields. Card selection and
+   investigation use the same projection layer as a regular match. */
+#mystery-wireframe-review.ap-game #wr-phone {
+  & .is-tutorial {
+    grid-template-rows: 68px minmax(0, 1.42fr) minmax(86px, auto) minmax(0, 1fr) var(--hand-h) var(--turn-h);
+  }
+  & .is-tutorial .vr-hand-card {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  & .is-tutorial .vr-hand-card .gx-card {
+    max-width: 100%;
+  }
+  & .is-tutorial .ar-support-projection .ar-mini-card {
+    justify-content: center;
+  }
+  & .is-tutorial .ar-support-projection strong {
+    display: none;
+  }
+  & .is-tutorial .vr-aux-stage:has(.lesson-guide) {
+    position: relative;
+    grid-row: 3;
+    align-self: center;
+    pointer-events: auto;
+  }
+  & .lesson-guide {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 9px;
+    padding: 9px 13px;
+    background: #072735;
+    color: var(--ice);
+    border-block: 1px solid #49e6ff91;
+    clip-path: var(--cut);
+    text-wrap: pretty;
+  }
+  & .lesson-guide h3 {
+    color: var(--blue);
+    font-size: 15px;
+    margin-bottom: 3px;
+  }
+  & .lesson-guide h3 span {
+    font: 700 12px/1.5 var(--body);
+    letter-spacing: .05em;
+    padding-right: 11px;
+    color: var(--dim);
+  }
+  & .lesson-guide p, & .lesson-note {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  & .lesson-guide .wf-button {
+    flex: none;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    background: transparent;
+    min-height: 42px;
+  }
+  & .lesson-guide .wf-button:hover {
+    background: var(--blue);
+    color: var(--black);
+  }
+  & .open-field {
+    background: #062932;
+    color: var(--blue);
+    font-size: 11px;
+    padding: 2px 7px;
+  }
+  & .new-draw::after {
+    content: '补入';
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--blue);
+    color: var(--black);
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 4px;
+  }
+  & .lesson-recap {display: grid; gap: 14px; line-height: 1.7}
+  & .lesson-recap h3 {color: var(--blue)}
+  & .lesson-recap p:last-child {padding-top: 14px; border-top: var(--thin); color: var(--dim)}
+  & .wf-page:has(.lesson-recap) .wf-footer {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  & .wf-page:has(.lesson-recap) [data-act=practice] {grid-column: 1 / -1}
+  & .is-tutorial .ar-investigation .lesson-note {font-size: 12px}
+  & .is-tutorial .ar-investigation {top: 42%}
+  @container phone (max-height: 730px) {
+    & .is-tutorial {--hand-h: 144px; --turn-h: 51px}
+    & .is-tutorial .ar-support {gap: 7px; padding: 9px 12px}
+    & .is-tutorial .ar-support-target {min-height: 92px}
+    & .is-tutorial .ar-support-target .ar-mini-card {height: 84px}
+    & .is-tutorial .ar-support .ar-projection-row {min-height: 56px; padding: 4px}
+    & .is-tutorial .ar-support .ar-support-projection .ar-mini-card {height: 52px}
+    & .is-tutorial .ar-support .ar-empty-slot {min-height: 50px}
+    & .lesson-guide {padding: 6px 10px}
+    & .lesson-guide p, & .lesson-note {font-size: 12px}
+    & .is-tutorial .vr-hand-heading {height: 19px}
+  }
+}

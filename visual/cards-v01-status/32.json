@@ -1,0 +1,12 @@
+{
+  "id": "32",
+  "name": "他杀伪装成自杀或意外",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/32.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-57626f2b-1b41-4e9e-b1e6-dc124ea2a3df.png",
+  "prompt_path": "visual/prompts/cards-v01/32.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+  ]
+}

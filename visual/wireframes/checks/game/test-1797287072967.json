@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797287076391,
+  "text": {
+    "home": {},
+    "battle": {},
+    "target": {},
+    "support": {},
+    "effectmove": {},
+    "card": {},
+    "editor": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "target": {},
+    "support": {},
+    "effectmove": {},
+    "card": {},
+    "editor": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "首页",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "home"
+    }
+  }
+}

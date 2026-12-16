@@ -1,0 +1,14 @@
+{
+  "id": "11",
+  "name": "机关作案",
+  "comments": [
+    6
+  ],
+  "status": "reviewed",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-6f0c0da4-a60d-49fd-8e44-d362cc7c4451.png",
+  "edit_target": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/11.png",
+  "art_path": "visual/assets/cards/art-v04/11.png",
+  "prompt_path": "visual/prompts/cards-v04/11.txt",
+  "final_art_path": "visual/assets/cards/art-v04/11.png",
+  "final_prompt_path": "visual/prompts/cards-v04/11.txt"
+}

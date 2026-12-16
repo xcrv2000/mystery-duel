@@ -1,0 +1,11 @@
+{
+  "id": "10",
+  "name": "因果错置",
+  "comments": [
+    6
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-c4807c7f-6720-490a-b7c0-cb502f53494a.png",
+  "art_path": "visual/assets/cards/art-v02/10.png",
+  "prompt_path": "visual/prompts/cards-v02/10.txt"
+}

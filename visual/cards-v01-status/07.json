@@ -1,0 +1,13 @@
+{
+  "id": "07",
+  "name": "伪造案发时刻",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/07.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-3f863da9-6cd6-42f7-9a17-2a46abf869ed.png",
+  "prompt_path": "visual/prompts/cards-v01/07.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

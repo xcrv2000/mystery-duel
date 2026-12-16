@@ -1,0 +1,211 @@
+{
+  "pass": true,
+  "source_manifest": "visual/cards-v06.json",
+  "date": "2026-12-13",
+  "viewports": [
+    {
+      "pass": true,
+      "width": 390,
+      "height": 844,
+      "runtimeErrors": [],
+      "tests": [
+        {
+          "name": "三种尺寸主要画面无外溢，固定操作区可见",
+          "pass": true
+        },
+        {
+          "name": "10字卡名与素质书签不重叠",
+          "pass": true
+        },
+        {
+          "name": "8张手牌仍保留完整标题，可横向浏览",
+          "pass": true
+        },
+        {
+          "name": "详情使用实际效果，阅读不重置计时",
+          "pass": true
+        },
+        {
+          "name": "选择用途后切换对手保留手牌并重选目标",
+          "pass": true
+        },
+        {
+          "name": "布置追加到自己现场最外侧且不公开",
+          "pass": true
+        },
+        {
+          "name": "未知牌、已知记录与私下查看区分",
+          "pass": true
+        },
+        {
+          "name": "识破后才开放中断，调查牌不再可用",
+          "pass": true
+        },
+        {
+          "name": "一次多选佐证、恢复手牌并保留贡献",
+          "pass": true
+        },
+        {
+          "name": "0张佐证可提交，不产生佐证事件",
+          "pass": true
+        },
+        {
+          "name": "主动中断不展示尚未揭示的中心",
+          "pass": true
+        },
+        {
+          "name": "构筑筛选、20张限制、同名4张与逐副本血染",
+          "pass": true
+        },
+        {
+          "name": "卡组文本导入校验与本地保存",
+          "pass": true
+        },
+        {
+          "name": "房间准备、电脑席位与开局校验",
+          "pass": true
+        },
+        {
+          "name": "主要触控区至少44px",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "pass": true,
+      "width": 360,
+      "height": 640,
+      "runtimeErrors": [],
+      "tests": [
+        {
+          "name": "三种尺寸主要画面无外溢，固定操作区可见",
+          "pass": true
+        },
+        {
+          "name": "10字卡名与素质书签不重叠",
+          "pass": true
+        },
+        {
+          "name": "8张手牌仍保留完整标题，可横向浏览",
+          "pass": true
+        },
+        {
+          "name": "详情使用实际效果，阅读不重置计时",
+          "pass": true
+        },
+        {
+          "name": "选择用途后切换对手保留手牌并重选目标",
+          "pass": true
+        },
+        {
+          "name": "布置追加到自己现场最外侧且不公开",
+          "pass": true
+        },
+        {
+          "name": "未知牌、已知记录与私下查看区分",
+          "pass": true
+        },
+        {
+          "name": "识破后才开放中断，调查牌不再可用",
+          "pass": true
+        },
+        {
+          "name": "一次多选佐证、恢复手牌并保留贡献",
+          "pass": true
+        },
+        {
+          "name": "0张佐证可提交，不产生佐证事件",
+          "pass": true
+        },
+        {
+          "name": "主动中断不展示尚未揭示的中心",
+          "pass": true
+        },
+        {
+          "name": "构筑筛选、20张限制、同名4张与逐副本血染",
+          "pass": true
+        },
+        {
+          "name": "卡组文本导入校验与本地保存",
+          "pass": true
+        },
+        {
+          "name": "房间准备、电脑席位与开局校验",
+          "pass": true
+        },
+        {
+          "name": "主要触控区至少44px",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "pass": true,
+      "width": 430,
+      "height": 932,
+      "runtimeErrors": [],
+      "tests": [
+        {
+          "name": "三种尺寸主要画面无外溢，固定操作区可见",
+          "pass": true
+        },
+        {
+          "name": "10字卡名与素质书签不重叠",
+          "pass": true
+        },
+        {
+          "name": "8张手牌仍保留完整标题，可横向浏览",
+          "pass": true
+        },
+        {
+          "name": "详情使用实际效果，阅读不重置计时",
+          "pass": true
+        },
+        {
+          "name": "选择用途后切换对手保留手牌并重选目标",
+          "pass": true
+        },
+        {
+          "name": "布置追加到自己现场最外侧且不公开",
+          "pass": true
+        },
+        {
+          "name": "未知牌、已知记录与私下查看区分",
+          "pass": true
+        },
+        {
+          "name": "识破后才开放中断，调查牌不再可用",
+          "pass": true
+        },
+        {
+          "name": "一次多选佐证、恢复手牌并保留贡献",
+          "pass": true
+        },
+        {
+          "name": "0张佐证可提交，不产生佐证事件",
+          "pass": true
+        },
+        {
+          "name": "主动中断不展示尚未揭示的中心",
+          "pass": true
+        },
+        {
+          "name": "构筑筛选、20张限制、同名4张与逐副本血染",
+          "pass": true
+        },
+        {
+          "name": "卡组文本导入校验与本地保存",
+          "pass": true
+        },
+        {
+          "name": "房间准备、电脑席位与开局校验",
+          "pass": true
+        },
+        {
+          "name": "主要触控区至少44px",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

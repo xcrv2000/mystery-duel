@@ -1,0 +1,12 @@
+{
+  "id": "08",
+  "name": "视听错认",
+  "source_art": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/08.png",
+  "generated_source": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-fc7b9c48-1345-4713-b154-aa5077213daa.png",
+  "art_path": "visual/assets/cards/art-v05/08.png",
+  "prompt_path": "visual/prompts/cards-v05/08.txt",
+  "status": "reviewed",
+  "date": "2026-12-13",
+  "final_art_path": "visual/assets/cards/art-v05/08.png",
+  "final_prompt_path": "visual/prompts/cards-v05/08.txt"
+}

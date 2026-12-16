@@ -1,0 +1,48 @@
+#mystery-wireframe-review.ap-game #wr-phone {
+  & [data-screen=lessonletter] > .wf-content {padding:16px 14px}
+  & .lesson-letter {padding:22px 20px 26px; color:#242126; background:var(--paper); clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%); box-shadow:0 10px 20px #0005; font-size:14px; line-height:1.9}
+  & .lesson-letter-head {display:flex; justify-content:space-between; align-items:center; padding-bottom:12px; border-bottom:2px solid #242126; font-size:11px; letter-spacing:.12em}
+  & .lesson-letter-head b {border:2px solid var(--red); color:var(--red); padding:2px 5px; font-size:14px; transform:rotate(-8deg)}
+  & .lesson-letter h1 {font-size:25px; line-height:1.4; margin:20px 0 24px; color:#17141c}
+  & .lesson-letter p {margin:0 0 16px; text-wrap:pretty}
+  & .lesson-letter .lesson-salutation {font-weight:700}
+  & .lesson-letter .lesson-signature {text-align:right; margin:24px 0 0}
+  & [data-screen=lessonflow] > .wf-content {padding:16px 18px}
+  & .lesson-flow {display:grid; gap:18px}
+  & .lesson-flow-path {list-style:none; margin:0; padding:0; display:grid; gap:22px}
+  & .lesson-flow-path > li {position:relative; display:grid; grid-template-columns:32px 1fr; gap:12px}
+  & .lesson-flow-path > li:not(:last-child)::after {content:'↓'; position:absolute; left:9px; bottom:-22px; height:22px; line-height:22px; color:var(--blue); font-size:17px}
+  & .lesson-flow-path > li > b {font-size:13px; width:32px; height:32px; display:grid; place-items:center; background:var(--blue); color:var(--black); clip-path:var(--cut)}
+  & .lesson-flow h3 {font-size:16px; margin:1px 0 5px}
+  & .lesson-flow p {font-size:12px; line-height:1.65; margin:0; color:var(--dim)}
+  & .lesson-turn-path {list-style:none; padding:8px 11px; margin:8px 0; border:1px solid #79e7ff65; background:#072735; display:grid; gap:8px}
+  & .lesson-turn-path li {font-size:12px; color:var(--ice); position:relative}
+  & .lesson-turn-path li + li {border-top:1px solid #79e7ff30; padding-top:8px}
+  & .lesson-flow .lesson-cycle-note {font-size:11px; color:var(--blue)}
+  & .lesson-win {border-block:1px solid var(--red); background:#330d19c4; padding:12px 14px}
+  & .lesson-win h3 {color:var(--paper); font-size:15px}
+  & .lesson-win ul {margin:7px 0 0; padding-left:17px; font-size:12px; line-height:1.8}
+  & .lesson-flow .lesson-flow-practice {color:var(--paper)}
+  & .lesson-tour-stage {position:absolute; inset:0; overflow:hidden; isolation:isolate}
+  & .lesson-tour-board {position:absolute; inset:0; pointer-events:none}
+  & .lesson-tour-board .vr-tabletop {height:100%; grid-template-rows:72px minmax(151px,1.55fr) 30px minmax(119px,1fr) var(--hand-h) var(--turn-h)}
+  & .lesson-tour-board .lesson-guide {visibility:hidden}
+  & .lesson-tour-shade {position:absolute; inset:0; background:#050b1433; pointer-events:none}
+  & .lesson-tour-lines {position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none; z-index:7}
+  & .lesson-tour-lines path {stroke:var(--blue); fill:none; stroke-width:1.2; opacity:.9}
+  & .lesson-tour-marker {position:absolute; width:7px; height:7px; margin:-3.5px 0 0 -3.5px; border:1px solid var(--ice); background:var(--blue); box-shadow:0 0 8px #49e6ffaa; border-radius:50%; pointer-events:none; z-index:8}
+  & .lesson-callout {position:absolute; width:130px; max-width:42%; height:48px; display:flex; flex-direction:column; padding:6px 9px; color:var(--ice); background:#062d40ed; border:1px solid #49e6ffb0; box-shadow:0 0 13px #2bdfff22; z-index:9}
+  & .lesson-callout h2 {font-size:12px; line-height:1.3; margin:0 0 2px; color:var(--blue); flex:none; max-height:1.3em; overflow:auto}
+  & .lesson-callout-copy {overflow:auto; min-height:0; overscroll-behavior:contain; scrollbar-width:thin}
+  & .lesson-callout-copy p {font-size:10px; line-height:1.35; margin:0; text-wrap:pretty}
+  & .lesson-tour-turn {position:absolute; bottom:0; left:0; right:0; height:59px; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:5px 14px; background:var(--black); z-index:6}
+  & .lesson-tour-turn .vr-turn-status strong {font-size:13px}
+  & .lesson-tour-turn .vr-turn-status small {font-size:11px}
+  & .lesson-tour-turn .vr-turn-actions {display:flex; align-items:center; justify-content:flex-end}
+  @container phone (max-height:730px) {& .lesson-tour-turn {height:51px}}
+  @container phone (max-width:350px) {
+    & .lesson-callout {width:118px; padding-inline:7px}
+    & .lesson-letter {padding:18px 16px; font-size:13px}
+    & .lesson-letter h1 {font-size:23px}
+  }
+}

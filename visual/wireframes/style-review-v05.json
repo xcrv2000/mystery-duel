@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797284746050,
+  "text": {
+    "style-a": {},
+    "style-b": {},
+    "style-c": {},
+    "style-a2": {}
+  },
+  "layout": {
+    "style-a": {},
+    "style-b": {},
+    "style-c": {},
+    "style-a2": {}
+  },
+  "comments": [
+    {
+      "id": "72cac35b-8958-4316-96d4-3379e62e0789",
+      "page": "style-a2",
+      "createdAt": "2026-12-14T17:26:10.607Z",
+      "scope": "element",
+      "anchor": "v5/@a2.read.1/div:2/button:1/u1g76s",
+      "anchorLabel": "血染",
+      "body": "这里做了普通/血染切换，所以不要写两次。让他们呆在各自的标签里",
+      "status": "implemented",
+      "editedAt": "2026-12-14T17:28:12.754Z",
+      "originalContext": {
+        "page": "style-a2",
+        "scope": "element",
+        "anchor": "v5/@a2.effect.1.blood/h3:0/u1g76s",
+        "anchorLabel": "血染"
+      },
+      "anchorHistory": [
+        {
+          "anchor": "v5/@a2.effect.1.blood/h3:0/u1g76s",
+          "anchorLabel": "血染",
+          "scope": "element"
+        }
+      ],
+      "implementedAt": "2026-12-14T17:35:56.808Z",
+      "resolution": "普通与血染各自只显示所选标签的效果正文，移除重复的效果标题。切换时标签和操作区保持原位。"
+    },
+    {
+      "id": "6e514d0f-70e4-493f-b2ee-5e47d3dee7b4",
+      "page": "style-a2",
+      "createdAt": "2026-12-14T17:27:05.793Z",
+      "scope": "page",
+      "anchor": null,
+      "anchorLabel": null,
+      "body": "当前的卡是有一个外边框的，请找到并应用，见附图，",
+      "status": "implemented",
+      "editedAt": "2026-12-14T17:27:05.793Z",
+      "originalContext": {
+        "page": "style-a2",
+        "scope": "page",
+        "anchor": null,
+        "anchorLabel": null
+      },
+      "implementedAt": "2026-12-14T17:35:56.808Z",
+      "resolution": "现场、手牌、调查对照、佐证和详情改用 v06 清单中的成品卡面，包含切角边框、竖排牌名和素质书签。卡面可直接点选批注。"
+    },
+    {
+      "id": "e1bafa9c-8a8b-4f82-9fdf-4b199b7faff1",
+      "page": "style-a2",
+      "createdAt": "2026-12-14T17:29:22.083Z",
+      "scope": "element",
+      "anchor": "v5/@a2.read.1/div:1/div:1/div:0/span:1/1tdwyf7",
+      "anchorLabel": "推理",
+      "body": "这里应该是有现成的UI的，请使用那个。",
+      "status": "implemented",
+      "editedAt": "2026-12-14T17:29:22.083Z",
+      "originalContext": {
+        "page": "style-a2",
+        "scope": "element",
+        "anchor": "v5/@a2.read.1/div:1/div:1/div:0/span:1/1tdwyf7",
+        "anchorLabel": "推理"
+      },
+      "implementedAt": "2026-12-14T17:35:56.808Z",
+      "resolution": "详情、共同素质和佐证沿用原有的六色素质标签及 SVG 图形，当前缺少的素质用虚线描边。"
+    }
+  ],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "黑红切面"
+    },
+    "privateContent": {
+      "screen": "style-a2",
+      "studyVisited": true
+    }
+  }
+}

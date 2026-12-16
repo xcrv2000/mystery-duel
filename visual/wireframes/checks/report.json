@@ -1,0 +1,508 @@
+{
+  "passed": true,
+  "screens": 34,
+  "checks": 125,
+  "browserErrors": [],
+  "details": [
+    {
+      "name": "34 screens and states registered",
+      "passed": true
+    },
+    {
+      "name": "welcome layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "home layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "profile layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "join layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "decks layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "editor layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "library layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "copies layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "import layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "export layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "room layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "roomdeck layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "setup layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "setupwait layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "battle layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "waiting layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "target layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "investigation layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "support layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "resolution layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "card layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "scene layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "known layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "grave layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "effectpick layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "effectorder layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "effectmove layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "menu layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "rules layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "surrender layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "reconnect layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "eliminated layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "result layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "messages layout at 320px",
+      "passed": true
+    },
+    {
+      "name": "welcome layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "home layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "profile layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "join layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "decks layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "editor layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "library layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "copies layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "import layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "export layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "room layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "roomdeck layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "setup layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "setupwait layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "battle layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "waiting layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "target layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "investigation layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "support layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "resolution layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "card layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "scene layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "known layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "grave layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "effectpick layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "effectorder layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "effectmove layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "menu layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "rules layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "surrender layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "reconnect layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "eliminated layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "result layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "messages layout at 390px",
+      "passed": true
+    },
+    {
+      "name": "welcome layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "home layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "profile layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "join layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "decks layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "editor layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "library layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "copies layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "import layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "export layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "room layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "roomdeck layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "setup layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "setupwait layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "battle layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "waiting layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "target layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "investigation layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "support layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "resolution layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "card layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "scene layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "known layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "grave layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "effectpick layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "effectorder layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "effectmove layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "menu layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "rules layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "surrender layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "reconnect layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "eliminated layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "result layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "messages layout at 1024px",
+      "passed": true
+    },
+    {
+      "name": "empty nickname validation",
+      "passed": true
+    },
+    {
+      "name": "identity to home",
+      "passed": true
+    },
+    {
+      "name": "room setup and battle path",
+      "passed": true
+    },
+    {
+      "name": "hand opens rule-first detail",
+      "passed": true
+    },
+    {
+      "name": "switching opponent clears only target",
+      "passed": true
+    },
+    {
+      "name": "no interruption before success window",
+      "passed": true
+    },
+    {
+      "name": "interruption only after resolving success",
+      "passed": true
+    },
+    {
+      "name": "investigation card excluded from support",
+      "passed": true
+    },
+    {
+      "name": "viewing table cannot end committed investigation",
+      "passed": true
+    },
+    {
+      "name": "viewing table preserves current input",
+      "passed": true
+    },
+    {
+      "name": "zero support accepted and fails example",
+      "passed": true
+    },
+    {
+      "name": "multiple supports cover all requirements",
+      "passed": true
+    },
+    {
+      "name": "blood support remains in hand",
+      "passed": true
+    },
+    {
+      "name": "reconnect returns to original task",
+      "passed": true
+    },
+    {
+      "name": "edit copies blood and save path",
+      "passed": true
+    },
+    {
+      "name": "import validation error",
+      "passed": true
+    },
+    {
+      "name": "ordering changes actual list",
+      "passed": true
+    },
+    {
+      "name": "surrender produces personal elimination",
+      "passed": true
+    },
+    {
+      "name": "clickable atlas contains every screen",
+      "passed": true
+    },
+    {
+      "name": "all review notes fit host state budget",
+      "passed": true
+    },
+    {
+      "name": "review notes restore from saved host state",
+      "passed": true
+    },
+    {
+      "name": "no browser runtime errors",
+      "passed": true
+    }
+  ]
+}

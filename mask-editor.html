@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>血染涂脸层 · 校准工具</title>
+  <link rel="icon" href="visual/assets/ui/card-back-v01.svg">
+  <link rel="stylesheet" href="game/mask-editor.css">
+</head>
+<body>
+  <header class="editor-top">
+    <div><small>推理小说家的对决 / 卡面校准</small><h1>血染涂脸层</h1></div>
+    <p id="save-status" role="status" aria-live="polite">正在读取坐标…</p>
+    <button id="save-all" class="primary" disabled>保存全部调整</button>
+  </header>
+  <main class="editor-layout">
+    <aside class="cards-panel" aria-label="选择卡牌">
+      <label for="card-search">卡牌 <span>38</span></label>
+      <input id="card-search" type="search" placeholder="搜索卡名或编号">
+      <div id="card-list" class="card-list"></div>
+      <div class="file-actions"><button id="export">导出坐标</button><label class="button" for="import">导入坐标</label><input id="import" type="file" accept="application/json,.json" hidden></div>
+      <a href="review.html#tutorial" target="_blank" rel="noopener">打开游戏批注 ↗</a>
+    </aside>
+    <section class="canvas-panel" aria-label="卡面预览与拖动调整">
+      <div class="canvas-toolbar"><div class="card-pager"><button id="previous" aria-label="上一张卡">←</button><strong id="card-title"></strong><button id="next" aria-label="下一张卡">→</button></div><div><button id="zoom-out" aria-label="缩小预览">−</button><button id="fit">适应</button><button id="zoom-in" aria-label="放大预览">＋</button></div></div>
+      <div class="preview-options"><label><input id="show-masks" type="checkbox" checked> 显示涂抹层</label><label><input id="show-boxes" type="checkbox" checked> 定位框</label><label><input id="solo-mask" type="checkbox"> 只看选中层</label></div>
+      <div class="canvas-scroll" id="canvas-scroll"><div class="canvas-space"><svg id="mask-canvas" viewBox="0 0 1024 1536" aria-label="拖动定位框移动，拖动四角缩放" role="img"></svg></div></div>
+      <p class="canvas-help">拖动定位框移动 · 四角缩放 · 顶部圆柄旋转 · Shift 保持比例或按 15° 旋转</p>
+    </section>
+    <aside class="properties-panel" aria-label="涂抹层参数">
+      <div class="panel-heading"><h2>本张涂抹层</h2><span id="face-count"></span></div>
+      <div id="face-list" class="face-list"></div>
+      <div class="layer-actions"><button id="add-face">＋ 添加</button><button id="duplicate-face">复制</button><button id="delete-face">删除</button></div>
+      <section class="bounds-section"><h2 id="selected-title">选中层</h2><small>卡面坐标 · 1024 × 1536 像素</small>
+        <div class="bounds-fields">
+          <label>中心 X<input id="bound-x" type="number" step="1"></label>
+          <label>中心 Y<input id="bound-y" type="number" step="1"></label>
+          <label>宽度<input id="bound-w" type="number" min="2" step="1"></label>
+          <label>高度<input id="bound-h" type="number" min="2" step="1"></label>
+          <label class="angle-field">旋转角度<input id="bound-angle" type="number" min="-360" max="360" step="1"></label>
+        </div>
+        <label class="lock-ratio"><input id="lock-ratio" type="checkbox"> 修改宽高时保持比例</label>
+      </section>
+      <div class="history-actions"><button id="undo" disabled>撤销</button><button id="redo" disabled>重做</button></div>
+      <button id="restore-card" class="restore">恢复本张已保存的位置</button>
+      <p class="save-help">调整后点「保存全部调整」写入项目。刷新游戏和界面原型即可看到新位置。原卡图保持不变。</p>
+    </aside>
+  </main>
+  <script src="game/catalog.js"></script>
+  <script src="game/face-mark-positions.js"></script>
+  <script src="game/face-marks.js"></script>
+  <script src="game/mask-editor.js"></script>
+</body>
+</html>

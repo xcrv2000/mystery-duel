@@ -1,0 +1,13 @@
+{
+  "id": "25",
+  "name": "利用习惯作案",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/25.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-2776b639-34c9-40e4-b6ff-948ea5f371a7.png",
+  "prompt_path": "visual/prompts/cards-v01/25.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "version": 2,
+  "status": "reviewed",
+  "comment_count": 25,
+  "affected_cards": 18,
+  "jobs": [
+    {
+      "id": "01",
+      "name": "身份替换",
+      "comments": [
+        1
+      ],
+      "notes": [
+        "两幅画框内人物交换发型与发色，主场景二人保持原样。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/01.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/01.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/01.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/01.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/01-身份替换.png",
+      "review_result": "上方两幅画像发型与发色已互换，主场景人物保留。"
+    },
+    {
+      "id": "03",
+      "name": "尸体身份伪装",
+      "comments": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "米小洛戴金袭的手套。",
+        "金袭双手脱掉手套，露出自然肤色。",
+        "金袭改穿米小洛款式的低跟黑色方扣鞋。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/03.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/03.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/03.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/03.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/03-尸体身份伪装.png",
+      "review_result": "米小洛戴白色手套及紫色袖口；金袭双手裸露，改穿圆头低跟方扣鞋；最终卡面可见换鞋线索。"
+    },
+    {
+      "id": "09",
+      "name": "发现时作案",
+      "comments": [
+        5
+      ],
+      "notes": [
+        "纯白聒噪藏在身后的机械装置末端改为工业夹爪。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/09.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/09.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/09.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/09.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/09-发现时作案.png",
+      "review_result": "隐藏工具末端为工业机械夹爪。"
+    },
+    {
+      "id": "10",
+      "name": "因果错置",
+      "comments": [
+        6
+      ],
+      "notes": [
+        "上方证据照片中的倒椅重画为结构正确的完整椅子。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/10.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/10.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/10.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/10.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/10-因果错置.png",
+      "review_result": "证据照片中的倒椅座面、靠背和可见椅腿连贯。"
+    },
+    {
+      "id": "11",
+      "name": "机关作案",
+      "comments": [
+        7
+      ],
+      "notes": [
+        "移除波西的钟表，调整目光看向机关。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/11.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/11.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/11.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/11.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/11-机关作案.png",
+      "review_result": "波西钟表已移除，视线指向机关。"
+    },
+    {
+      "id": "12",
+      "name": "假密室",
+      "comments": [
+        8,
+        9
+      ],
+      "notes": [
+        "移除波西的钟表。",
+        "链条从两锁环之间的空隙穿过，修正前后遮挡，不把两门真正锁在一起。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/12.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/12.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/12.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/12.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/12-假密室.png",
+      "review_result": "无钟表；链条松穿门环间隙，右端自由垂落，挂锁不形成封闭锁门结构。"
+    },
+    {
+      "id": "13",
+      "name": "现场藏匿",
+      "comments": [
+        10
+      ],
+      "notes": [
+        "屏风旁露出的腿改为藏匿的米小洛的腿与鞋。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/13.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/13.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/13.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c04-mi-xiao-luo-concept-v01.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/13.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/13-现场藏匿.png",
+      "review_result": "露出的短腿、裙边与低跟扣鞋属于米小洛。"
+    },
+    {
+      "id": "14",
+      "name": "目击盲区",
+      "comments": [
+        11,
+        12
+      ],
+      "notes": [
+        "桌下递稿的手改为连接清楚的机械臂和夹爪。",
+        "重建闻人行下半身，两条腿自然连接骨盆与脚。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/14.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/14.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/14.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/14.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/14-目击盲区.png",
+      "review_result": "桌下为连续机械臂与夹爪；记者两腿连接与坐姿已重建。"
+    },
+    {
+      "id": "15",
+      "name": "足迹诡计",
+      "comments": [
+        13,
+        14
+      ],
+      "notes": [
+        "金袭一只鞋踩实反向脚印。",
+        "强调脚印朝左下的轨迹方向。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/15.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/15.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/15.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/15.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/15-足迹诡计.png",
+      "review_result": "金袭鞋底压住反向脚印，脚印轨迹朝左下。"
+    },
+    {
+      "id": "17",
+      "name": "意想不到的凶器",
+      "comments": [
+        15
+      ],
+      "notes": [
+        "茶壶左侧修正为闭合把手，右侧保留唯一壶嘴。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/17.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/17.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/17.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/17.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/17-意想不到的凶器.png",
+      "review_result": "左侧为两点连接的闭合把手，右侧保留唯一壶嘴。"
+    },
+    {
+      "id": "18",
+      "name": "现场复原",
+      "comments": [
+        16,
+        17
+      ],
+      "notes": [
+        "移除所有可见钟表。",
+        "重绘为波西单人亲手复原现场，移除米小洛。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/18.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/18.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/18.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/18.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/18-现场复原.png",
+      "review_result": "波西独自扶正椅子并拉动地毯；无米小洛、无钟表。"
+    },
+    {
+      "id": "20",
+      "name": "掩盖真正死因",
+      "comments": [
+        18
+      ],
+      "notes": [
+        "修正米小洛与倒地人物的颈部、领口和肩部衔接。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/20.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/20.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/20.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/20.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.png",
+      "review_result": "米小洛及倒地人物的头颈、领口和肩部连接已修复。"
+    },
+    {
+      "id": "21",
+      "name": "移尸",
+      "comments": [
+        19
+      ],
+      "notes": [
+        "修正波西所持荧光屏的统一透视、图案平面与手指遮挡。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/21.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/21.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/21.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/21.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/21-移尸.png",
+      "review_result": "荧光屏为统一平面，图形遵循同一透视，前方手指正确遮挡屏框。"
+    },
+    {
+      "id": "27",
+      "name": "伪装杀人动机",
+      "comments": [
+        20
+      ],
+      "notes": [
+        "修正纯白聒噪双手姿态，藏在衣下取照片的手改为机械夹爪，投影同步。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/27.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/27.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/27.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/27.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.png",
+      "review_result": "举手姿势已修正，藏照片的手改为夹爪，证据投影同步。"
+    },
+    {
+      "id": "34",
+      "name": "不可靠叙述者",
+      "comments": [
+        21,
+        22
+      ],
+      "notes": [
+        "改为纯白聒噪单人卡，移除记者与相机。",
+        "修正双手和腕臂连接，以自然持笔和身后藏稿动作表现不可靠叙述。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/34-refine.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/34.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/34.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/34-refined.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.png",
+      "review_result": "纯白聒噪单人，两只主场景手自然持笔及藏稿；右上投影多余写字手已再次局部删除。",
+      "revision_history": [
+        {
+          "art_path": "visual/assets/cards/art-v02/34.png",
+          "prompt_path": "visual/prompts/cards-v02/34.txt",
+          "reason": "初次修订，单人构图；后续修正右上投影多余手臂。"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "name": "叙述中的身份误认",
+      "comments": [
+        23
+      ],
+      "notes": [
+        "重绘上方两幅画像的头颅、面部轮廓与颈肩连接。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/35.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/35.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/35.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c03-jin-xi-concept-v01.png",
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/35.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/35-叙述中的身份误认.png",
+      "review_result": "上方两幅头像具备完整头颅轮廓及颈肩连接。"
+    },
+    {
+      "id": "36",
+      "name": "叙述中的时间错接",
+      "comments": [
+        24
+      ],
+      "notes": [
+        "修正中央手臂的肩—肘—腕连续结构、持表承重和透视遮挡。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/36.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/36.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/36.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/36.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/36-叙述中的时间错接.png",
+      "review_result": "指向画面、托住钟表及抬手解释的手臂结构和遮挡连贯。"
+    },
+    {
+      "id": "37",
+      "name": "叙述中的地点误认",
+      "comments": [
+        25
+      ],
+      "notes": [
+        "删除金袭中间托面具的第三只手臂，保留双手拉帷幕。"
+      ],
+      "prompt_path": "visual/prompts/cards-v02/37.txt",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/37.png",
+      "references": [
+        "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/37.png"
+      ],
+      "art_path": "visual/assets/cards/art-v02/37.png",
+      "status": "reviewed",
+      "card_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.png",
+      "review_result": "金袭仅保留双手拉帷幕，第三条手臂删除，面具独立悬浮。"
+    }
+  ],
+  "review_date": "2026-12-13"
+}

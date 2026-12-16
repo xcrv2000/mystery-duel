@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797287315681,
+  "text": {
+    "home": {},
+    "investigation": {
+      "v5/@table.root/div:2/section:0/div:0/strong:1/1tr6tk7": "调查提示测试"
+    }
+  },
+  "layout": {
+    "home": {},
+    "investigation": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "调查",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "investigation"
+    }
+  }
+}

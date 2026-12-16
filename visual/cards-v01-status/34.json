@@ -1,0 +1,12 @@
+{
+  "id": "34",
+  "name": "不可靠叙述者",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/34.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-9d0f8986-452b-4ee9-9d1d-26c3cf81607d.png",
+  "prompt_path": "visual/prompts/cards-v01/34.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png"
+  ]
+}

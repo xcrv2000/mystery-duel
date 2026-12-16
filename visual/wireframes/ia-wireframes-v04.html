@@ -1,0 +1,14 @@
+<div id="mystery-wireframe-review" class="hide-priority" aria-label="推理小说家的对决，界面验收">
+  <header class="wr-head"><div><strong>推理小说家的对决</strong><span class="wr-muted">UI逻辑验收 · 第四版</span></div><button type="button" class="wr-control" data-review="map">架构总览</button></header>
+  <div class="wr-toolbar"><label>查看界面<select id="wr-screen-picker" aria-label="查看界面"></select></label><button type="button" class="wr-control" data-review="previous" aria-label="上一个界面">←</button><button type="button" class="wr-control" data-review="next" aria-label="下一个界面">→</button><label class="wr-toggle"><input type="checkbox" id="wr-hierarchy">层级标注</label></div>
+  <div id="wr-map" hidden></div>
+  <div id="wr-workbench" class="wr-workbench">
+    <div class="wr-stage"><div class="wr-device-label"><span id="wr-screen-code"></span><span id="wr-screen-type"></span></div><main id="wr-phone" class="wr-phone" aria-label="手机牌桌交互"></main><div class="wr-stage-caption">牌桌与辅助信息交互</div></div>
+    <aside class="wr-inspector" aria-label="设计验收信息"><div class="wr-eyebrow">当前界面</div><h3 id="wr-inspector-title"></h3><div id="wr-priorities"></div><div class="wr-inspector-block"><strong>信息取舍</strong><p id="wr-rationale"></p></div><div class="wr-inspector-block"><strong>关联界面</strong><div id="wr-related" class="wr-related"></div></div><div class="wr-inspector-block" id="wr-demo"></div><div class="wr-inspector-block"><label for="wr-verdict">验收标记</label><select id="wr-verdict"><option value="pending">待验收</option><option value="approved">通过</option><option value="revise">需调整</option></select><label for="wr-note" class="wr-note-label">本页意见</label><textarea id="wr-note" rows="2" maxlength="100"></textarea></div><div class="wr-muted" id="wr-review-count"></div></aside>
+  </div>
+  <div id="wr-feedback" role="status" aria-live="polite"></div>
+</div>
+<link rel="stylesheet" href="/wireframe-v04.css">
+<script src="/wireframe-data-v02.js"></script>
+<script src="/deck-codec-v02.js"></script>
+<script src="/wireframe-v04.js"></script>

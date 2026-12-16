@@ -1,0 +1,429 @@
+{
+  "version": 5,
+  "date": "2026-12-13",
+  "status": "reviewed",
+  "comment_count": 13,
+  "affected_cards": 11,
+  "source_manifest": "visual/cards-v04.json",
+  "jobs": [
+    {
+      "id": "02",
+      "name": "虚构或隐去人物",
+      "comments": [
+        1
+      ],
+      "notes": "修正纯白聒噪握羽毛笔的手势。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/02.png",
+      "art_path": "visual/assets/cards/art-v05/02.png",
+      "card_path": "visual/assets/cards/deck-v05/02-虚构或隐去人物.png",
+      "svg_path": "visual/assets/cards/deck-v05/02-虚构或隐去人物.svg",
+      "prompt_path": "visual/prompts/cards-v05/02.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/02.png",
+        "card_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.png",
+        "svg_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.svg",
+        "prompt_path": "visual/prompts/cards-v04/02.txt"
+      },
+      "status": "reviewed",
+      "review_result": "羽毛笔改用拇指与食指夹持、中指承托的紧凑握笔姿势；保留两臂数量、金袭蹲姿与隐藏来宾。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/02.png",
+          "card_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.png",
+          "svg_path": "visual/assets/cards/deck-v01/02-虚构或隐去人物.svg",
+          "prompt_path": "visual/prompts/cards-v01/02.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/02.png",
+          "card_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.png",
+          "svg_path": "visual/assets/cards/deck-v04/02-虚构或隐去人物.svg",
+          "prompt_path": "visual/prompts/cards-v04/02.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "假死与假活",
+      "comments": [
+        13
+      ],
+      "notes": "修正金袭抬起的全息操控手指。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v01/04.png",
+      "art_path": "visual/assets/cards/art-v05/04.png",
+      "card_path": "visual/assets/cards/deck-v05/04-假死与假活.png",
+      "svg_path": "visual/assets/cards/deck-v05/04-假死与假活.svg",
+      "prompt_path": "visual/prompts/cards-v05/04.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v01/04.png",
+        "card_path": "visual/assets/cards/deck-v01/04-假死与假活.png",
+        "svg_path": "visual/assets/cards/deck-v01/04-假死与假活.svg",
+        "prompt_path": "visual/prompts/cards-v01/04.txt"
+      },
+      "status": "reviewed",
+      "review_result": "抬手改为食指自然点控，拇指分开、其余三指弯曲；保留沙发上的另一只手与原有姿势。",
+      "revision_history": [
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v01/04.png",
+          "card_path": "visual/assets/cards/deck-v01/04-假死与假活.png",
+          "svg_path": "visual/assets/cards/deck-v01/04-假死与假活.svg",
+          "prompt_path": "visual/prompts/cards-v01/04.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "视听错认",
+      "comments": [
+        2,
+        3
+      ],
+      "notes": "将金袭的双左手修正为一左一右，核对拇指、掌背与手腕连接。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/08.png",
+      "art_path": "visual/assets/cards/art-v05/08.png",
+      "card_path": "visual/assets/cards/deck-v05/08-视听错认.png",
+      "svg_path": "visual/assets/cards/deck-v05/08-视听错认.svg",
+      "prompt_path": "visual/prompts/cards-v05/08.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/08.png",
+        "card_path": "visual/assets/cards/deck-v04/08-视听错认.png",
+        "svg_path": "visual/assets/cards/deck-v04/08-视听错认.svg",
+        "prompt_path": "visual/prompts/cards-v04/08.txt"
+      },
+      "status": "reviewed",
+      "review_result": "持面具手与触脸手分别重绘，握持与拇指朝向不再重复；两腕连回对应袖口，保留已修正的手肘。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/08.png",
+          "card_path": "visual/assets/cards/deck-v01/08-视听错认.png",
+          "svg_path": "visual/assets/cards/deck-v01/08-视听错认.svg",
+          "prompt_path": "visual/prompts/cards-v01/08.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/08.png",
+          "card_path": "visual/assets/cards/deck-v04/08-视听错认.png",
+          "svg_path": "visual/assets/cards/deck-v04/08-视听错认.svg",
+          "prompt_path": "visual/prompts/cards-v04/08.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "掩盖真正死因",
+      "comments": [
+        4,
+        5
+      ],
+      "notes": "重建倒地人物的肩膀与自然弯曲手臂。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/20-refined.png",
+      "art_path": "visual/assets/cards/art-v05/20.png",
+      "card_path": "visual/assets/cards/deck-v05/20-掩盖真正死因.png",
+      "svg_path": "visual/assets/cards/deck-v05/20-掩盖真正死因.svg",
+      "prompt_path": "visual/prompts/cards-v05/20.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/20-refined.png",
+        "card_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.png",
+        "svg_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.svg",
+        "prompt_path": "visual/prompts/cards-v04/20-refine.txt"
+      },
+      "status": "reviewed",
+      "review_result": "将近侧肩膀连回胸颈旁，重建上臂、自然弯曲的肘与横搭腹前的前臂；完整五指留在卡框内。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/20.png",
+          "card_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.png",
+          "svg_path": "visual/assets/cards/deck-v02/20-掩盖真正死因.svg",
+          "prompt_path": "visual/prompts/cards-v02/20.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/20.png",
+          "prompt_path": "visual/prompts/cards-v04/20.txt",
+          "reason": "首次结构修正后，将手掌向内收以适配最终卡框裁切。"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/20-refined.png",
+          "card_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.png",
+          "svg_path": "visual/assets/cards/deck-v04/20-掩盖真正死因.svg",
+          "prompt_path": "visual/prompts/cards-v04/20-refine.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "伪造证据",
+      "comments": [
+        6
+      ],
+      "notes": "补齐前景按指纹手的第五根手指。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/22.png",
+      "art_path": "visual/assets/cards/art-v05/22.png",
+      "card_path": "visual/assets/cards/deck-v05/22-伪造证据.png",
+      "svg_path": "visual/assets/cards/deck-v05/22-伪造证据.svg",
+      "prompt_path": "visual/prompts/cards-v05/22.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/22.png",
+        "card_path": "visual/assets/cards/deck-v04/22-伪造证据.png",
+        "svg_path": "visual/assets/cards/deck-v04/22-伪造证据.svg",
+        "prompt_path": "visual/prompts/cards-v04/22.txt"
+      },
+      "status": "reviewed",
+      "review_result": "按指纹手重画为食指按压、三指弯曲及侧面独立拇指，五指可辨，扫描膜与指纹不变。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/22.png",
+          "card_path": "visual/assets/cards/deck-v01/22-伪造证据.png",
+          "svg_path": "visual/assets/cards/deck-v01/22-伪造证据.svg",
+          "prompt_path": "visual/prompts/cards-v01/22.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/22.png",
+          "card_path": "visual/assets/cards/deck-v04/22-伪造证据.png",
+          "svg_path": "visual/assets/cards/deck-v04/22-伪造证据.svg",
+          "prompt_path": "visual/prompts/cards-v04/22.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "移用真实文书",
+      "comments": [
+        7
+      ],
+      "notes": "补齐上方拿文书手的拇指。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/23.png",
+      "art_path": "visual/assets/cards/art-v05/23.png",
+      "card_path": "visual/assets/cards/deck-v05/23-移用真实文书.png",
+      "svg_path": "visual/assets/cards/deck-v05/23-移用真实文书.svg",
+      "prompt_path": "visual/prompts/cards-v05/23.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/23.png",
+        "card_path": "visual/assets/cards/deck-v04/23-移用真实文书.png",
+        "svg_path": "visual/assets/cards/deck-v04/23-移用真实文书.svg",
+        "prompt_path": "visual/prompts/cards-v04/23.txt"
+      },
+      "status": "reviewed",
+      "review_result": "上方文书手增加压在纸面上的拇指，与绕过纸边的四指形成夹持；保留上下两臂与纸张位置。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/23.png",
+          "card_path": "visual/assets/cards/deck-v01/23-移用真实文书.png",
+          "svg_path": "visual/assets/cards/deck-v01/23-移用真实文书.svg",
+          "prompt_path": "visual/prompts/cards-v01/23.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/23.png",
+          "card_path": "visual/assets/cards/deck-v04/23-移用真实文书.png",
+          "svg_path": "visual/assets/cards/deck-v04/23-移用真实文书.svg",
+          "prompt_path": "visual/prompts/cards-v04/23.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "证词误导",
+      "comments": [
+        8
+      ],
+      "notes": "修正抬起托住证词框手的左右朝向。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/24.png",
+      "art_path": "visual/assets/cards/art-v05/24.png",
+      "card_path": "visual/assets/cards/deck-v05/24-证词误导.png",
+      "svg_path": "visual/assets/cards/deck-v05/24-证词误导.svg",
+      "prompt_path": "visual/prompts/cards-v05/24.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/24.png",
+        "card_path": "visual/assets/cards/deck-v04/24-证词误导.png",
+        "svg_path": "visual/assets/cards/deck-v04/24-证词误导.svg",
+        "prompt_path": "visual/prompts/cards-v04/24.txt"
+      },
+      "status": "reviewed",
+      "review_result": "持证词框手重画为拇指在框前、四指从边缘绕后，纠正手掌朝向与腕部连接。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/24.png",
+          "card_path": "visual/assets/cards/deck-v01/24-证词误导.png",
+          "svg_path": "visual/assets/cards/deck-v01/24-证词误导.svg",
+          "prompt_path": "visual/prompts/cards-v01/24.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/24.png",
+          "card_path": "visual/assets/cards/deck-v04/24-证词误导.png",
+          "svg_path": "visual/assets/cards/deck-v04/24-证词误导.svg",
+          "prompt_path": "visual/prompts/cards-v04/24.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "伪装杀人动机",
+      "comments": [
+        9
+      ],
+      "notes": "修正心形画框旁举起手掌的左右朝向，并同步取景画面。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/27.png",
+      "art_path": "visual/assets/cards/art-v05/27.png",
+      "card_path": "visual/assets/cards/deck-v05/27-伪装杀人动机.png",
+      "svg_path": "visual/assets/cards/deck-v05/27-伪装杀人动机.svg",
+      "prompt_path": "visual/prompts/cards-v05/27.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/27.png",
+        "card_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.png",
+        "svg_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.svg",
+        "prompt_path": "visual/prompts/cards-v04/27.txt"
+      },
+      "status": "reviewed",
+      "review_result": "举起的人手改成清楚的掌面与对应拇指方向；下方取景画面同步，机械持照片手臂保留。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v02/27.png",
+          "card_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.png",
+          "svg_path": "visual/assets/cards/deck-v02/27-伪装杀人动机.svg",
+          "prompt_path": "visual/prompts/cards-v02/27.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/27.png",
+          "card_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.png",
+          "svg_path": "visual/assets/cards/deck-v04/27-伪装杀人动机.svg",
+          "prompt_path": "visual/prompts/cards-v04/27.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "name": "伪装连环案件",
+      "comments": [
+        10
+      ],
+      "notes": "重画金袭握印章的手掌、拇指与四指。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v04/28.png",
+      "art_path": "visual/assets/cards/art-v05/28.png",
+      "card_path": "visual/assets/cards/deck-v05/28-伪装连环案件.png",
+      "svg_path": "visual/assets/cards/deck-v05/28-伪装连环案件.svg",
+      "prompt_path": "visual/prompts/cards-v05/28.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v04/28.png",
+        "card_path": "visual/assets/cards/deck-v04/28-伪装连环案件.png",
+        "svg_path": "visual/assets/cards/deck-v04/28-伪装连环案件.svg",
+        "prompt_path": "visual/prompts/cards-v04/28.txt"
+      },
+      "status": "reviewed",
+      "review_result": "印章改为四指环握柄身、拇指对向压住的完整握拳；另一只压照片的手与印章底面保留。",
+      "revision_history": [
+        {
+          "version": 3,
+          "art_path": "visual/assets/cards/art-v01/28.png",
+          "card_path": "visual/assets/cards/deck-v01/28-伪装连环案件.png",
+          "svg_path": "visual/assets/cards/deck-v01/28-伪装连环案件.svg",
+          "prompt_path": "visual/prompts/cards-v01/28.txt",
+          "reason": "人体结构批注修订前的当前版本"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v04/28.png",
+          "card_path": "visual/assets/cards/deck-v04/28-伪装连环案件.png",
+          "svg_path": "visual/assets/cards/deck-v04/28-伪装连环案件.svg",
+          "prompt_path": "visual/prompts/cards-v04/28.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "name": "不可靠叙述者",
+      "comments": [
+        11
+      ],
+      "notes": "将纯白聒噪握羽毛笔的动作改为自然握笔。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/34-refined.png",
+      "art_path": "visual/assets/cards/art-v05/34.png",
+      "card_path": "visual/assets/cards/deck-v05/34-不可靠叙述者.png",
+      "svg_path": "visual/assets/cards/deck-v05/34-不可靠叙述者.svg",
+      "prompt_path": "visual/prompts/cards-v05/34.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/34-refined.png",
+        "card_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.png",
+        "svg_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.svg",
+        "prompt_path": "visual/prompts/cards-v02/34-refine.txt"
+      },
+      "status": "reviewed",
+      "review_result": "羽毛笔改用自然紧凑握笔，拇指、食指及承托指关系清楚；保持单人卡与上方两幅叙述画面。",
+      "revision_history": [
+        {
+          "art_path": "visual/assets/cards/art-v02/34.png",
+          "prompt_path": "visual/prompts/cards-v02/34.txt",
+          "reason": "初次修订，单人构图；后续修正右上投影多余手臂。"
+        },
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v02/34-refined.png",
+          "card_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.png",
+          "svg_path": "visual/assets/cards/deck-v02/34-不可靠叙述者.svg",
+          "prompt_path": "visual/prompts/cards-v02/34-refine.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "name": "叙述中的地点误认",
+      "comments": [
+        12
+      ],
+      "notes": "修正金袭画面左侧拉帷幕手的朝向。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v02/37.png",
+      "art_path": "visual/assets/cards/art-v05/37.png",
+      "card_path": "visual/assets/cards/deck-v05/37-叙述中的地点误认.png",
+      "svg_path": "visual/assets/cards/deck-v05/37-叙述中的地点误认.svg",
+      "prompt_path": "visual/prompts/cards-v05/37.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v02/37.png",
+        "card_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.png",
+        "svg_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.svg",
+        "prompt_path": "visual/prompts/cards-v02/37.txt"
+      },
+      "status": "reviewed",
+      "review_result": "画面左侧抓帷幕手重画为四指卷握布料、拇指对向压住，修正掌背朝向；保持两臂与悬浮面具。",
+      "revision_history": [
+        {
+          "version": 4,
+          "art_path": "visual/assets/cards/art-v02/37.png",
+          "card_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.png",
+          "svg_path": "visual/assets/cards/deck-v02/37-叙述中的地点误认.svg",
+          "prompt_path": "visual/prompts/cards-v02/37.txt",
+          "reason": "v05手部细节批注修订前的当前版本"
+        }
+      ]
+    }
+  ],
+  "review_date": "2026-12-13"
+}

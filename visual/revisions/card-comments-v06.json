@@ -1,0 +1,88 @@
+{
+  "version": 6,
+  "date": "2026-12-13",
+  "status": "reviewed",
+  "comment_count": 2,
+  "affected_cards": 2,
+  "source_manifest": "visual/cards-v05.json",
+  "jobs": [
+    {
+      "id": "22",
+      "name": "伪造证据",
+      "comments": [
+        1
+      ],
+      "notes": "重画按指纹手的掌骨、五指与扫描台透视。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v05/22.png",
+      "art_path": "visual/assets/cards/art-v06/22-redraw.png",
+      "card_path": "visual/assets/cards/deck-v06/22-伪造证据.png",
+      "svg_path": "visual/assets/cards/deck-v06/22-伪造证据.svg",
+      "prompt_path": "visual/prompts/cards-v06/22-redraw.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v05/22.png",
+        "card_path": "visual/assets/cards/deck-v05/22-伪造证据.png",
+        "svg_path": "visual/assets/cards/deck-v05/22-伪造证据.svg",
+        "prompt_path": "visual/prompts/cards-v05/22.txt"
+      },
+      "status": "reviewed",
+      "review_result": "按最终要求整张重绘为数码羽毛笔复制全息指纹、打印机输出伪造证物、闻人行拍摄的新构图。移除大手按压动作，人物使用常规比例手势，保持粗黑线、象牙白平涂和几何阴影。",
+      "refinement_history": [
+        {
+          "art_path": "visual/assets/cards/art-v06/22.png",
+          "prompt_path": "visual/prompts/cards-v06/22.txt",
+          "reason": "首次透视修正后继续明确五指"
+        },
+        {
+          "art_path": "visual/assets/cards/art-v06/22-refined.png",
+          "prompt_path": "visual/prompts/cards-v06/22-refine.txt",
+          "reason": "用户指出需统一指形比例、平涂风格及纠正手掌朝向"
+        },
+        {
+          "art_path": "visual/assets/cards/art-v06/22-style-refined.png",
+          "prompt_path": "visual/prompts/cards-v06/22-style-refine.txt",
+          "reason": "用户明确证词夹持遮挡层级，并要求伪造证据整张改动作重绘"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "证词误导",
+      "comments": [
+        2
+      ],
+      "notes": "将举手改为拇指与食指夹住证词框角、其余三指自然收拢。",
+      "source": "E:/2025+/AI编程/推理小说家的对决/visual/assets/cards/art-v05/24.png",
+      "art_path": "visual/assets/cards/art-v06/24-occlusion-refine.png",
+      "card_path": "visual/assets/cards/deck-v06/24-证词误导.png",
+      "svg_path": "visual/assets/cards/deck-v06/24-证词误导.svg",
+      "prompt_path": "visual/prompts/cards-v06/24-occlusion-refine.txt",
+      "previous": {
+        "art_path": "visual/assets/cards/art-v05/24.png",
+        "card_path": "visual/assets/cards/deck-v05/24-证词误导.png",
+        "svg_path": "visual/assets/cards/deck-v05/24-证词误导.svg",
+        "prompt_path": "visual/prompts/cards-v05/24.txt"
+      },
+      "status": "reviewed",
+      "review_result": "重画夹持处，明确拇指压在证言前面、证言居中、其余四指被证言遮挡在后；手腕连回原袖口，并保留统一的平涂几何画风。",
+      "refinement_history": [
+        {
+          "art_path": "visual/assets/cards/art-v06/24.png",
+          "prompt_path": "visual/prompts/cards-v06/24.txt",
+          "reason": "用户指出需统一指形比例、平涂风格及纠正手掌朝向"
+        },
+        {
+          "art_path": "visual/assets/cards/art-v06/24-style-refined.png",
+          "prompt_path": "visual/prompts/cards-v06/24-style-refine.txt",
+          "reason": "用户明确证词夹持遮挡层级，并要求伪造证据整张改动作重绘"
+        }
+      ]
+    }
+  ],
+  "additional_user_direction": [
+    "伪造证据：手指大小不均且风格不同，必要时整手重画。",
+    "证词误导：手画反了且风格不同，必要时整手重画。",
+    "证词误导：拇指在前、证言在中、其余四指在后。",
+    "伪造证据：整张重绘，换一个动作。"
+  ],
+  "review_date": "2026-12-13"
+}

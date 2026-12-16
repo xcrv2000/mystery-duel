@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797366294756,
+  "text": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "scene": {},
+    "investigation": {},
+    "effectmove": {},
+    "room": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "scene": {},
+    "investigation": {},
+    "effectmove": {},
+    "room": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "自由行动",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "battle"
+    }
+  }
+}

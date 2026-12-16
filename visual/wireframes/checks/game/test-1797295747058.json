@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797295750707,
+  "text": {
+    "home": {},
+    "tricktarget": {},
+    "battle": {},
+    "editor": {},
+    "target": {}
+  },
+  "layout": {
+    "home": {},
+    "tricktarget": {},
+    "battle": {},
+    "editor": {},
+    "target": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "卡组构筑",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "editor"
+    }
+  }
+}

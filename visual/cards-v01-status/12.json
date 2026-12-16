@@ -1,0 +1,13 @@
+{
+  "id": "12",
+  "name": "假密室",
+  "status": "art_complete",
+  "art_path": "visual/assets/cards/art-v01/12.png",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-e1536fc2-f65b-43ec-880f-1af1f47fa1ef.png",
+  "prompt_path": "visual/prompts/cards-v01/12.txt",
+  "reference_images": [
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c01-chunbai-guozao-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c06-wen-ren-xing-concept-v01.png",
+    "E:/2025+/AI编程/推理小说家的对决/visual/assets/characters/c02-boxi-concept-v02.png"
+  ]
+}

@@ -1,0 +1,63 @@
+#mystery-wireframe-review.ap-game #wr-phone {
+    & .gx-sprite {position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none}
+    & .wf-grid-spaced {margin-top: 10px}
+    & .wf-stack-spaced {margin-top: 12px}
+    & .wf-rule-text {margin-top: 6px}
+    & .wf-quality[data-quality='观察'] {--q: #FFD43B}
+    & .wf-quality[data-quality='重建'] {--q: #25DCE3}
+    & .wf-quality[data-quality='推理'] {--q: #467DFF}
+    & .wf-quality[data-quality='科学'] {--q: #64EE61}
+    & .wf-quality[data-quality='心理'] {--q: #B06AFF}
+    & .wf-quality[data-quality='语用'] {--q: #FF983D}
+    & .vr-stack-inner[data-card-count='0'] {--card-count: 0}
+    & .vr-stack-inner[data-card-count='1'] {--card-count: 1}
+    & .vr-stack-inner[data-card-count='2'] {--card-count: 2}
+    & .vr-stack-inner[data-card-count='3'] {--card-count: 3}
+    & .vr-stack-inner[data-card-count='4'] {--card-count: 4}
+    & .vr-stack-inner[data-card-count='5'] {--card-count: 5}
+    & .vr-table-card[data-order='0'] {--order: 0; z-index: 1}
+    & .vr-table-card[data-order='1'] {--order: 1; z-index: 2}
+    & .vr-table-card[data-order='2'] {--order: 2; z-index: 3}
+    & .vr-table-card[data-order='3'] {--order: 3; z-index: 4}
+    & .vr-table-card[data-order='4'] {--order: 4; z-index: 5}
+    & .vr-hand-card[data-fan='-4'] {--fan: -4deg}
+    & .vr-hand-card[data-fan='-3'] {--fan: -3deg}
+    & .vr-hand-card[data-fan='-2'] {--fan: -2deg}
+    & .vr-hand-card[data-fan='-1'] {--fan: -1deg}
+    & .vr-hand-card[data-fan='0'] {--fan: 0deg}
+    & .vr-hand-card[data-fan='1'] {--fan: 1deg}
+    & .vr-hand-card[data-fan='2'] {--fan: 2deg}
+    & .vr-hand-card[data-fan='3'] {--fan: 3deg}
+    & .vr-hand-card[data-fan='4'] {--fan: 4deg}
+    & .room-lead, & .room-note {font-size: 13px; line-height: 1.8; color: var(--dim)}
+    & .room-size-options {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-block: 14px}
+    & .room-size-options .wf-button, & .room-tutorial {flex-direction: column; gap: 6px; padding: 14px 6px; min-height: 80px}
+    & .room-size-options strong {font-size: 23px}
+    & .room-size-options small, & .room-tutorial small {font-size: 11px; line-height: 1.5; color: inherit}
+    & :is(.room-size-options,.wf-section) .wf-button[aria-pressed=true] {background: var(--blue); color: var(--black)}
+    & .room-tutorial {align-items: flex-start; padding-inline: 16px; border: 1px solid var(--blue); margin-top: 12px}
+    & .room-tutorial strong {font-size: 18px}
+    & .room-open-slot {min-height: 70px}
+    & .room-deck-row > div:first-of-type {flex: 1; min-width: 0}
+    & .room-deck-actions {display: flex; gap: 6px; flex: none}
+    & .room-deck-actions .wf-button {min-height: 40px; padding-inline: 10px}
+    & .deck-preview-list {display: grid; gap: 0}
+    & .deck-preview-card {background: transparent; clip-path: none; border-bottom: 1px solid #96ecff3b; justify-content: flex-start; text-align: left; padding: 12px 0; gap: 14px}
+    & .deck-preview-card .gx-card {width: 48px; height: 72px; flex: none}
+    & .deck-preview-card > div {flex: 1; min-width: 0}
+    & .deck-preview-card strong {display: block; font-size: 14px; line-height: 1.5}
+    & .deck-preview-card .wf-qualities {margin-top: 7px}
+    & .deck-preview-card > b {font-size: 17px; color: var(--blue)}
+    & .wf-back-trigger {min-height: 44px; gap: 6px; padding-right: 4px}
+    & .wf-back-chevron {width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; flex: none; transition: transform .15s}
+    & .wf-back-trigger[aria-expanded=true] .wf-back-chevron {transform: rotate(180deg)}
+    & .vr-hand-scroll-tip {font-size: 10px; color: var(--dim); display:none}
+    & .vr-hand-dock[data-hand-scroll=true] .vr-hand-scroll-tip {display:inline}
+    & .vr-hand-scroll {gap:0; padding-inline:4px; scroll-padding-inline:4px}
+    & .vr-hand-scroll .vr-hand-card {flex:0 0 74px; min-width:74px; z-index:var(--hand-order,1); transform:none}
+    & .vr-hand-scroll .vr-hand-card + .vr-hand-card {margin-left:calc(var(--hand-step,80px) - var(--hand-card-width,74px))}
+    & .vr-hand-scroll[data-overlap=true] .vr-hand-card {--fan:0deg !important}
+    & .vr-hand-card:focus-visible {outline:2px solid var(--blue); outline-offset:1px}
+    & .vr-hand-card .gx-card {width:74px; height:111px; max-width:none; object-fit:contain}
+}
+

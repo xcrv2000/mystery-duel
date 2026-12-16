@@ -1,0 +1,576 @@
+{
+  "passed": true,
+  "checks": 142,
+  "pages": 36,
+  "errors": [],
+  "details": [
+    {
+      "passed": true,
+      "name": "v03 preview initialized"
+    },
+    {
+      "passed": true,
+      "name": "welcome fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "home fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "profile fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "join fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "updates fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "achievements fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "decks fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "editor fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "library fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "import fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "export fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "room fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "setup fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "battle fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "waiting fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "target fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "investigation fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "support fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "resolution fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "tricktarget fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "card fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "scene fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "grave fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "menu fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "rules fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "surrender fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "spectator fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "result fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "messages fits at 320px"
+    },
+    {
+      "passed": true,
+      "name": "welcome fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "home fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "profile fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "join fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "updates fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "achievements fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "decks fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "editor fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "library fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "import fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "export fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "room fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "setup fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "battle fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "waiting fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "target fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "investigation fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "support fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "resolution fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "tricktarget fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "card fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "scene fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "grave fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "menu fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "rules fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "surrender fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "spectator fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "result fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "messages fits at 390px"
+    },
+    {
+      "passed": true,
+      "name": "welcome fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "home fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "profile fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "join fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "updates fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "achievements fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "decks fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "editor fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "library fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "import fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "export fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "room fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "roomdeck fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "setup fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "setupwait fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "battle fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "waiting fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "target fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "investigation fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "support fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "resolution fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "tricktarget fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "card fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "scene fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "grave fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectpick fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectorder fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "effectmove fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "menu fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "rules fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "surrender fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "reconnect fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "eliminated fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "spectator fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "result fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "messages fits at 1024px"
+    },
+    {
+      "passed": true,
+      "name": "blood toggle sits to the right of plus"
+    },
+    {
+      "passed": true,
+      "name": "shared table keeps hand bottom-aligned and gives opponent more room"
+    },
+    {
+      "passed": true,
+      "name": "setup placement changes actual column while keeping bottom hand anchored"
+    },
+    {
+      "passed": true,
+      "name": "finishing setup keeps the same table node"
+    },
+    {
+      "passed": true,
+      "name": "setup completion appears on portraits"
+    },
+    {
+      "passed": true,
+      "name": "no separate setup waiting page"
+    },
+    {
+      "passed": true,
+      "name": "normal turns reuse setup table"
+    },
+    {
+      "passed": true,
+      "name": "opponent cards fan toward table centre"
+    },
+    {
+      "passed": true,
+      "name": "own cards mirror toward table centre"
+    },
+    {
+      "passed": true,
+      "name": "card popup leaves the live table in place"
+    },
+    {
+      "passed": true,
+      "name": "target selection stays on same table"
+    },
+    {
+      "passed": true,
+      "name": "target selection draws source-to-table arrow"
+    },
+    {
+      "passed": true,
+      "name": "investigation uses an AR panel over the table"
+    },
+    {
+      "passed": true,
+      "name": "support selection highlights same bottom hand"
+    },
+    {
+      "passed": true,
+      "name": "investigation card cannot be selected as support"
+    },
+    {
+      "passed": true,
+      "name": "selected hand cards project into central window without leaving hand"
+    },
+    {
+      "passed": true,
+      "name": "support coverage updates decision label"
+    },
+    {
+      "passed": true,
+      "name": "resolution is a nonblocking bubble on same table"
+    },
+    {
+      "passed": true,
+      "name": "result permits next action and support cards stay in hand"
+    },
+    {
+      "passed": true,
+      "name": "large hands scroll horizontally instead of shrinking cards"
+    },
+    {
+      "passed": true,
+      "name": "result bubble disappears automatically without blocking another action"
+    },
+    {
+      "passed": true,
+      "name": "opponent switch retains card and clears previous target"
+    },
+    {
+      "passed": true,
+      "name": "cancel only clears the draft action"
+    },
+    {
+      "passed": true,
+      "name": "specific-card targeting first opens scene-level card picker"
+    },
+    {
+      "passed": true,
+      "name": "second-level card can be selected"
+    },
+    {
+      "passed": true,
+      "name": "specific misdirection returns to hand on confirmation"
+    },
+    {
+      "passed": true,
+      "name": "dragging a hand card selects a target but waits for confirmation"
+    },
+    {
+      "passed": true,
+      "name": "annotation works on shared table after partial renders"
+    },
+    {
+      "passed": true,
+      "name": "misdirection can be reassigned directly on mirrored table without accidental popup"
+    },
+    {
+      "passed": true,
+      "name": "defensive rearrangement returns to waiting on same board"
+    },
+    {
+      "passed": true,
+      "name": "spectator uses public table without private hand"
+    },
+    {
+      "passed": true,
+      "name": "short viewport keeps hand and turn controls on board"
+    },
+    {
+      "passed": true,
+      "name": "no browser runtime errors"
+    }
+  ]
+}

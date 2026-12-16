@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797380010409,
+  "text": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "library": {},
+    "card": {},
+    "editor": {},
+    "target": {},
+    "scene": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "library": {},
+    "card": {},
+    "editor": {},
+    "target": {},
+    "scene": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "卡牌详情",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "card"
+    }
+  }
+}

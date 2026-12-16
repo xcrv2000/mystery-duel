@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797286772946,
+  "text": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "waiting": {},
+    "support": {},
+    "investigation": {},
+    "effectmove": {},
+    "target": {},
+    "card": {},
+    "grave": {},
+    "scene": {},
+    "spectator": {},
+    "rules": {},
+    "menu": {},
+    "reconnect": {},
+    "room": {},
+    "editor": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "waiting": {},
+    "support": {},
+    "investigation": {},
+    "effectmove": {},
+    "target": {},
+    "card": {},
+    "grave": {},
+    "scene": {},
+    "spectator": {},
+    "rules": {},
+    "menu": {},
+    "reconnect": {},
+    "room": {},
+    "editor": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "重新分配误导",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "effectmove"
+    }
+  }
+}

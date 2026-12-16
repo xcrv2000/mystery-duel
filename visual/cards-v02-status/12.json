@@ -1,0 +1,12 @@
+{
+  "id": "12",
+  "name": "假密室",
+  "comments": [
+    8,
+    9
+  ],
+  "status": "edited",
+  "source_image": "C:\\Users\\Dell\\.codex\\generated_images\\01a26e41-32a8-7913-a642-a2c2c9e35a02\\exec-73941c28-363a-419d-a11b-59adc2babcd2.png",
+  "art_path": "visual/assets/cards/art-v02/12.png",
+  "prompt_path": "visual/prompts/cards-v02/12.txt"
+}

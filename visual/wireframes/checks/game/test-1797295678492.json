@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797295681518,
+  "text": {
+    "home": {},
+    "target": {},
+    "tricktarget": {},
+    "editor": {}
+  },
+  "layout": {
+    "home": {},
+    "target": {},
+    "tricktarget": {},
+    "editor": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "卡组构筑",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "editor"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "revision": 5,
+  "updatedAt": 1797366153076,
+  "text": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "scene": {},
+    "investigation": {},
+    "support": {},
+    "effectmove": {},
+    "effectpick": {},
+    "effectorder": {},
+    "room": {}
+  },
+  "layout": {
+    "home": {},
+    "battle": {},
+    "setup": {},
+    "scene": {},
+    "investigation": {},
+    "support": {},
+    "effectmove": {},
+    "effectpick": {},
+    "effectorder": {},
+    "room": {}
+  },
+  "comments": [],
+  "widgetState": {
+    "modelContent": {
+      "version": 5,
+      "currentScreen": "出题",
+      "reviews": {},
+      "notes": {}
+    },
+    "privateContent": {
+      "screen": "setup"
+    }
+  }
+}

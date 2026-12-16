@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>推理小说家的对决 · 游戏批注</title>
+  <link rel="icon" href="visual/assets/ui/card-back-v01.svg">
+  <link rel="stylesheet" href="visual/wireframes/workspace-editor-v05.css">
+  <link rel="stylesheet" href="visual/wireframes/wireframe-v05.css">
+  <link rel="stylesheet" href="visual/wireframes/game-ui.css">
+  <link rel="stylesheet" href="game/solo.css">
+  <link rel="stylesheet" href="game/shared-ui.css">
+  <link rel="stylesheet" href="game/tutorial-intro.css">
+  <link rel="stylesheet" href="game/music.css">
+  <link rel="stylesheet" href="game/review.css">
+</head>
+<body class="solo-review">
+  <div id="mystery-wireframe-review" class="ap-game hide-priority">
+    <header class="wr-head"><div><strong>推理小说家的对决</strong><span class="wr-muted">游戏批注</span></div><a class="wr-control" href="index.html" target="_blank" rel="noopener">打开游戏</a></header>
+    <div class="wr-toolbar"><span id="review-current">首页</span><label>预览宽度<select id="review-width" aria-label="预览宽度"><option value="390">390 px</option><option value="320">320 px</option><option value="430">430 px</option><option value="480">480 px</option></select></label><button class="wr-control" id="review-reload" type="button">刷新界面</button><button class="wr-control" id="review-export" type="button">导出批注</button></div>
+    <div class="review-workbench">
+      <div class="review-stage"><main id="wr-phone" class="wr-phone" aria-label="可操作的游戏"></main></div>
+      <aside class="wr-inspector" aria-label="游戏界面批注"><div class="wr-eyebrow">当前界面</div><h3 id="review-title">首页</h3><p class="review-intro">用操作预览进入想调整的界面，再切换到点选批注，选中文字、卡面或按钮。</p></aside>
+    </div>
+    <div role="status" id="notice"></div>
+  </div>
+  <script src="visual/wireframes/deck-codec-v02.js"></script>
+  <script src="game/catalog.js"></script>
+  <script src="game/card-overlays.js"></script>
+  <script src="game/face-mark-positions.js"></script>
+  <script src="game/face-marks.js"></script>
+  <script src="game/rules.js"></script>
+  <script src="game/effects.js"></script>
+  <script src="game/tutorial.js"></script>
+  <script src="game/tutorial-intro.js"></script>
+  <script src="game/identity.js"></script>
+  <script src="game/releases.js"></script>
+  <script src="game/rule-sections.js"></script>
+  <script src="game/skin.js"></script>
+  <script src="game/room-views.js"></script>
+  <script src="game/music-catalog.js"></script>
+  <script src="game/music.js"></script>
+  <script src="game/views.js"></script>
+  <script src="game/hand-layout.js"></script>
+  <script src="game/online-client.js"></script>
+  <script src="game/review.js"></script>
+</body>
+</html>

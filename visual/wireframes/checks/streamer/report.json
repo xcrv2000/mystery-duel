@@ -1,0 +1,245 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "name": "mode is off initially"
+    },
+    {
+      "ok": true,
+      "name": "normal room shows player nicknames"
+    },
+    {
+      "ok": true,
+      "name": "toggle also redraws the room behind the profile dialog"
+    },
+    {
+      "ok": true,
+      "name": "own nickname stays editable and its draft survives toggle"
+    },
+    {
+      "ok": true,
+      "name": "mode saves immediately without committing an unfinished nickname"
+    },
+    {
+      "ok": true,
+      "name": "changing own avatar leaves own nickname intact"
+    },
+    {
+      "ok": true,
+      "name": "saving retains own nickname and masks opponents"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · welcome"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · home"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · profile"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · join"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · updates"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · achievements"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · decks"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · editor"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · library"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · import"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · export"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · cardbacks"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · room"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · roomdeck"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · prepare"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · deckpreview"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · setup"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · setupwait"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · battle"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · waiting"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · target"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · investigation"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · support"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · resolution"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · tricktarget"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · card"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · scene"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · grave"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · effectpick"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · effectorder"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · effectmove"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · menu"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · rules"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · surrender"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · reconnect"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · eliminated"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · spectator"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · result"
+    },
+    {
+      "ok": true,
+      "name": "all player labels use role names · messages"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · welcome at 320"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · profile at 320"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · welcome at 390"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · profile at 390"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · welcome at 1024"
+    },
+    {
+      "ok": true,
+      "name": "switch below editable name field fits · profile at 1024"
+    },
+    {
+      "ok": true,
+      "name": "opponents display names matching their avatar characters"
+    },
+    {
+      "ok": true,
+      "name": "turning mode off restores opponent nicknames and preserves self"
+    },
+    {
+      "ok": true,
+      "name": "setting and own nickname persist after reload"
+    },
+    {
+      "ok": true,
+      "name": "reloaded mode still hides opponent nicknames only"
+    },
+    {
+      "ok": true,
+      "name": "raw self nickname and avatar are stored without replacement"
+    },
+    {
+      "ok": true,
+      "name": "wire view keeps the same own nickname"
+    },
+    {
+      "ok": true,
+      "name": "wire view uses the same opponent name setting"
+    },
+    {
+      "ok": true,
+      "name": "no browser errors"
+    }
+  ],
+  "errors": []
+}
