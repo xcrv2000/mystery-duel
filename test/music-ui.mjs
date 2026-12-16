@@ -36,6 +36,7 @@ try{
     Object.defineProperty(window,'MYSTERY_MUSIC_TRACKS',{configurable:true,get(){return this.__musicFixtures},set(list){list.forEach(t=>t.src='audio/music/test-tone.wav?track='+t.id);this.__musicFixtures=list}});
   `});
   await cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
   await cdp('Page.navigate',{url:base+'/review.html'});
   await waitFor('Boolean(window.DuelMusic?.current?.current&&document.querySelector("#we-tools"))');
   await waitFor('DuelMusic.current.audio.readyState>=1');
@@ -75,6 +76,7 @@ try{
   phase='return home';
   await evaluate('DuelMusic.current.audio.currentTime=61;window.__homeLoads=0;DuelMusic.current.audio.addEventListener("loadstart",()=>__homeLoads++)');
   await act('menu');await pause(300);
+  await waitFor('document.querySelector("[data-music-title]").getAnimations().length>0');
   const beforeHome=await audioState();
   const scrollBefore=await evaluate('document.querySelector("[data-music-title]").getAnimations()[0].currentTime');
   await click('[data-page=home]');
