@@ -1,0 +1,91 @@
+{
+  "method": "BS.1770 K-weighted integrated loudness; 400 ms blocks, 100 ms step; -70 LUFS absolute and -10 LU relative gate",
+  "tracks": [
+    {
+      "id": "take-the-a-train",
+      "file": "Take the A Train · Duke Ellington .m4a",
+      "integratedLUFS": -12.514204138400135,
+      "samplePeakDb": -5.458423441723489,
+      "seconds": 196.60766666666666,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -7.53,
+      "playbackVolume": 0.168097,
+      "playbackLUFS": -28.003
+    },
+    {
+      "id": "take-five",
+      "file": "Take Five · The Dave Brubeck Quartet .m4a",
+      "integratedLUFS": -15.515288330449133,
+      "samplePeakDb": 0.3091659281602243,
+      "seconds": 324.22,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -4.53,
+      "playbackVolume": 0.237443,
+      "playbackLUFS": -28.004
+    },
+    {
+      "id": "giant-steps",
+      "file": "Giant Steps · John Coltrane .m4a",
+      "integratedLUFS": -17.193742158792105,
+      "samplePeakDb": -5.2137323992534625,
+      "seconds": 287.0183333333333,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -2.85,
+      "playbackVolume": 0.288111,
+      "playbackLUFS": -28.003
+    },
+    {
+      "id": "strike-up-the-band",
+      "file": "Strike Up the Band · Ella Fitzgerald .m4a",
+      "integratedLUFS": -9.587780542930703,
+      "samplePeakDb": 1.292240311122361,
+      "seconds": 153.57654166666666,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -10.45,
+      "playbackVolume": 0.120105,
+      "playbackLUFS": -27.997
+    },
+    {
+      "id": "west-end-blues",
+      "file": "West End Blues · Louis Armstrong .mp3",
+      "integratedLUFS": -17.47230759607597,
+      "samplePeakDb": -0.6059156025034502,
+      "seconds": 202.92,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -2.57,
+      "playbackVolume": 0.29755,
+      "playbackLUFS": -28.001
+    },
+    {
+      "id": "impressions",
+      "file": "Impressions · John Coltrane .m4a",
+      "integratedLUFS": -25.371658446566848,
+      "samplePeakDb": -10.330834151825668,
+      "seconds": 845.48475,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": 5.33,
+      "playbackVolume": 0.738856,
+      "playbackLUFS": -28.0
+    },
+    {
+      "id": "stardust",
+      "file": "Stardust · Nat King Cole .m4a",
+      "integratedLUFS": -16.306232473737175,
+      "samplePeakDb": 0.013570208339618292,
+      "seconds": 195.46533333333332,
+      "channels": 2,
+      "sampleRate": 48000,
+      "gainDb": -3.73,
+      "playbackVolume": 0.260351,
+      "playbackLUFS": -27.995
+    }
+  ],
+  "targetPlaybackLUFS": -28,
+  "masterVolume": 0.4
+}

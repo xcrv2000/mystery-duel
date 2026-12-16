@@ -7,3 +7,11 @@ visual/*.zip
 *.log
 .env
 .env.*
+__pycache__/
+.ipynb_checkpoints/
+training/_run/
+training/data/
+training/artifacts/
+.training-*/
+*.pt
+*.onnx

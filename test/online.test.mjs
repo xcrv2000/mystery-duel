@@ -24,6 +24,10 @@ async function withServer(options, run) {
 }
 
 async function call(base, path, {token, method = 'GET', body} = {}) {
+  if (path.endsWith('/answer') && body && !('requestId' in body)) {
+    const current=await call(base,path.slice(0,-7),{token});
+    body={...body,requestId:current.data.requestId};
+  }
   const headers = {Accept: 'application/json'};
   if (token) headers['X-Player-Token'] = token;
   if (body !== undefined) headers['Content-Type'] = 'application/json';
@@ -118,12 +122,49 @@ test('生产入口提供严格 CSP、路径前缀，并隐藏开发工具页面'
     assert.equal((await fetch(base + '/api/review-state')).status, 404);
     assert.equal((await fetch(base + '/../../README.md')).status, 404);
     assert.equal((await fetch(base + '/api/online/health')).status, 200);
+    for(const file of ['The Best Is Yet to Come · Frank Sinatra .m4a','What a Wonderful World · Louis Armstrong .m4a'])
+      assert.equal((await fetch(base+'/audio/music/'+encodeURIComponent(file))).status,404);
   });
   await withServer({}, async ({base}) => {
     const root = base.replace(/\/mystery-duel$/, '');
     const redirect = await fetch(root + '/mystery-duel', {redirect: 'manual'});
     assert.equal(redirect.status, 302);
     assert.equal(redirect.headers.get('location'), '/mystery-duel/');
+  });
+});
+
+test('新增牌背可从生产前缀加载，经创建、加入和换卡组后保留到所有玩家视角', async () => {
+  await withServer({}, async ({base, hub}) => {
+    const backs = globalThis.MYSTERY_CARD_BACKS.filter(back => back.image);
+    for (const back of backs) {
+      const image = await fetch(base + '/' + back.image);
+      assert.equal(image.status, 200);
+      assert.equal(image.headers.get('content-type'), 'image/png');
+      assert.ok((await image.arrayBuffer()).byteLength > 1000);
+    }
+    const tokens = [TOKEN_A, TOKEN_B, TOKEN_C];
+    const room = await newRoom(base, TOKEN_A, {...payload('甲'), capacity: 3, cardBack: backs[0].id});
+    const endpoint = `/api/online/rooms/${room.code}`;
+    for (let i = 1; i < tokens.length; i++) {
+      const joined = await call(base, endpoint + '/join', {
+        token: tokens[i], method: 'POST', body: {...payload('玩家' + i, i), cardBack: backs[i].id},
+      });
+      assert.equal(joined.status, 200);
+    }
+    for (const back of [...backs, {id: 'unknown'}, backs[0]]) {
+      const changed = await call(base, endpoint + '/loadout', {
+        token: TOKEN_A, method: 'POST', body: {...payload('甲'), cardBack: back.id},
+      });
+      assert.equal(changed.status, 200);
+      assert.equal(hub.rooms.get(room.code).members[0].cardBack, back.id === 'unknown' ? 'classic' : back.id);
+    }
+    for (const token of tokens) await call(base, endpoint + '/ready', {token, method: 'POST', body: {ready: true}});
+    assert.equal((await call(base, endpoint + '/start', {token: TOKEN_A, method: 'POST'})).status, 200);
+    for (let i = 0; i < tokens.length; i++) {
+      const current = await state(base, tokens[i], room.code);
+      assert.equal(current.view.players[0].back, backs[i].id);
+      assert.deepEqual(current.view.players.map(player => player.back).sort(), backs.map(back => back.id).sort());
+    }
   });
 });
 
@@ -284,6 +325,51 @@ test('每个响应窗口由服务端计时，超时后自动采用默认行动',
     }, {timeout: 1000, interval: 5});
     assert.ok(timedOut, 'server timer should submit a timeout');
     assert.ok(timedOut.match.history.some(([answer]) => answer === 'timeout'));
+  });
+});
+
+test('共享房间卡组选择校验权限、取消真人准备，并支持房主配置机器人', async()=>{
+  await withServer({},async({base,hub})=>{
+    const room=await newRoom(base);
+    await join(base,room.code,TOKEN_B,'乙');
+    const path=`/api/online/rooms/${room.code}`;
+    await call(base,path+'/ready',{token:TOKEN_B,method:'POST',body:{ready:true}});
+    const changed=await call(base,path+'/loadout',{token:TOKEN_B,method:'POST',body:{...payload('乙'),deckName:'换过的卡组'}});
+    assert.equal(changed.status,200);
+    assert.equal(changed.data.members.find(m=>m.name==='乙').ready,false);
+    const target=hub.rooms.get(room.code).members[0];
+    const denied=await call(base,path+'/loadout',{token:TOKEN_B,method:'POST',body:{...payload('篡改'),memberId:target.id}});
+    assert.equal(denied.status,403);
+    const invalid=await call(base,path+'/loadout',{token:TOKEN_B,method:'POST',body:{deck:[]}});
+    assert.equal(invalid.status,400);
+    assert.equal(hub.rooms.get(room.code).members[1].deckName,'换过的卡组');
+    await call(base,path+'/leave',{token:TOKEN_B,method:'POST'});
+    const added=await call(base,path+'/bots',{token:TOKEN_A,method:'POST',body:{action:'add'}});
+    const bot=added.data.members.find(m=>m.bot);
+    const configured=await call(base,path+'/loadout',{token:TOKEN_A,method:'POST',body:{...payload('电脑'),memberId:bot.id,deckIndex:2}});
+    assert.equal(configured.status,200);
+    assert.equal(configured.data.members.find(m=>m.bot).deckIndex,2);
+  });
+});
+
+test('重复或缺失窗口编号的答案不能变成下一次布置',async()=>{
+  await withServer({},async({base,hub})=>{
+    const code=await prepareTwoHumans(base);
+    await call(base,`/api/online/rooms/${code}/start`,{token:TOKEN_A,method:'POST'});
+    const token=await activeToken(base,code,[TOKEN_A,TOKEN_B]);
+    const before=await state(base,token,code);
+    const answer=[before.view.request.options.findIndex(o=>o.action==='place')];
+    assert.ok(answer[0]>=0);
+    const path=`/api/online/rooms/${code}/answer`;
+    const sent=await call(base,path,{token,method:'POST',body:{answer,requestId:before.requestId}});
+    assert.equal(sent.status,200);
+    const count=hub.rooms.get(code).match.history.length;
+    const replay=await call(base,path,{token,method:'POST',body:{answer,requestId:before.requestId}});
+    assert.equal(replay.status,400);
+    assert.match(replay.data.error,/行动窗口已结束/);
+    const missing=await call(base,path,{token,method:'POST',body:{answer,requestId:null}});
+    assert.equal(missing.status,400);
+    assert.equal(hub.rooms.get(code).match.history.length,count);
   });
 });
 

@@ -4,16 +4,16 @@
   window.MysteryRoomViews = function({S,header,body,footer,B,L,backThumb,availableBack,face,c,esc,qualities,cardMeta,playerAvatar,playerName,error,joinAction='submit-join'}) {
   function joinRoom() {
     return header('加入房间') +
-      body(`<label class="wf-label" for="wf-room-code">房间号</label><input id="wf-room-code" class="wf-field" maxlength="32" value="${esc(S.joinCode)}" autocomplete="off" placeholder="输入房主提供的房间号"><p class="room-note">输入联机大厅生成的 6 位房间号。加入后会使用当前笔名和卡组进入联机房间；对局由游戏服务器裁定。</p>${error()}`) +
+      body(`<label class="wf-label" for="wf-room-code">房间号</label><input id="wf-room-code" class="wf-field" maxlength="6" value="${esc(S.joinCode)}" autocomplete="off" placeholder="输入房主提供的房间号">${error()}`) +
       footer(B('加入房间',joinAction,'main'));
   }
   function roomPreparation() {
-    return header('单人对战') +
+    return header('创建房间') +
       body(`<section class="wf-section"><h3>房间人数</h3>
         <div class="room-size-options" role="group" aria-label="房间人数">${[2,3,4].map(n=>B(
           '<strong>'+n+' 人</strong>','room-mode','',
           `data-mode="${n}" aria-pressed="${S.roomMode===String(n)}"`)).join('')}</div>
-        </section>
+        </section>${S.roomConnection !== undefined ? `<section class="wf-section"><h3>对战方式</h3><div class="room-size-options room-connection-options" role="group" aria-label="对战方式">${B('联机对战','room-connection','',`data-mode="online" aria-pressed="${S.roomConnection==='online'}"`)}${B('单人练习','room-connection','',`data-mode="local" aria-pressed="${S.roomConnection==='local'}"`)}</div></section>` : ''}
         <section class="wf-section"><h3>第一次游玩</h3>${B('<strong>单人教程</strong>',
           'room-mode','room-tutorial wide',`data-mode="tutorial" aria-pressed="${S.roomMode==='tutorial'}"`)}</section>`) +
       footer(B(S.roomMode==='tutorial'?'开始教程':'进入 '+S.roomMode+' 人对战','create-prepared-room','main'));
@@ -34,6 +34,7 @@
       )).join('')}</div>`);
   }
   function room() {
+    if (S.online?.lobby) return onlineRoom(S.online.lobby);
     const deck = S.decks[S.roomDeck];
     return (
       header('对战房间') +
@@ -59,6 +60,22 @@
   </div>`) +
       footer(L('rules', '规则') + B('开始对决', 'start-game', 'main', deck && S.bots===S.roomSize-1 ? '' : 'disabled'))
     );
+  }
+  function onlineRoom(state) {
+    const deck = S.decks[S.roomDeck];
+    const host = state.selfId === state.hostId;
+    const self = state.members.find(member=>member.id===state.selfId);
+    const memberName = member => S.streamerMode && member.id!==state.selfId ? MYSTERY_PEOPLE[member.avatar].name : member.name;
+    return header('对战房间','',true,`<div class="room-code" data-ui="room.code"><small>房间号</small><strong>${esc(state.code)}</strong></div>`) + body(`
+      <section class="wf-section emphasis">
+        ${deck ? backThumb(availableBack(deck.cardBack).id) : ''}
+        <div class="wf-row"><div><strong>${esc(deck?.name || '选择卡组')}</strong></div>${L('roomdeck','更换','small')}</div>
+      </section>
+      <div class="wf-row">${B('复制邀请','copy-room','small')}${B('离开房间','leave-room','quiet small')}</div>
+      <div><h3>席位 ${state.members.length}/${state.capacity}</h3>
+      ${state.members.map(member=>`<div class="wf-list-row">${window.TableStyle?.avatar(member.avatar) || ''}<div><strong>${esc(memberName(member))}</strong><small>${[member.id===state.selfId?'你':'',member.host?'房主':'',member.bot?'机器人':member.ready?'已准备':'未准备'].filter(Boolean).join(' · ')}</small></div>${member.bot && host ? `<select data-online-bot="${esc(member.id)}" aria-label="${esc(memberName(member))}的卡组"><option value="-1" ${member.deckIndex==null?'selected':''}>随机普通卡组</option>${S.decks.map((d,j)=>`<option value="${j}" ${member.deckIndex===j?'selected':''}>${esc(d.name)}</option>`).join('')}</select>${B('−','remove-online-bot','quiet small',`data-id="${esc(member.id)}" aria-label="移除${esc(memberName(member))}"`)}` : ''}</div>`).join('')}
+      ${Array.from({length:Math.max(0,state.capacity-state.members.length)},(_,i)=>`<div class="wf-list-row room-open-slot"><div><strong>空席位 ${state.members.length+i+1}</strong><small>等待玩家</small></div>${host?B('添加机器人','add-bot','small'):''}</div>`).join('')}</div>${error()}`) +
+      footer(L('rules','规则') + B(self?.ready?'取消准备':'准备','online-ready','',S.online.busy?'disabled':'') + (host?B('开始对决','start-game','main',state.canStart && !S.online.busy?'':'disabled'):''));
   }
     return {roomPreparation,deckPreview,room,joinRoom};
   };

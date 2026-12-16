@@ -39,8 +39,8 @@ try{
   await cdp('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/review.html'});
   await ready();
   await click('[data-page=updates]');
-  assert.match(await text(),/v0.9/);
-  assert.deepEqual(await evaluate('[...document.querySelectorAll(".wf-release h3")].map(el=>el.textContent)'),['v0.9','v0.8','v0.7','v0.6','v0.5','v0.4','v0.3','v0.2','v0.1']);
+  assert.match(await text(),/v1.0/);
+  assert.deepEqual(await evaluate('[...document.querySelectorAll(".wf-release h3")].map(el=>el.textContent)'),['v1.0','v0.9','v0.8','v0.7','v0.6','v0.5','v0.4','v0.3','v0.2','v0.1']);
   await shot('updates');await act('back');
   const g=fixture();
   await restore(g,{page:'battle',history:[]});

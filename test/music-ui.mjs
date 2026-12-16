@@ -56,7 +56,7 @@ try{
   await act('toggle-mute');assert.equal((await audioState()).muted,true);
   assert.equal((await audioState()).src,first.src);
   phase='tutorial navigation';
-  await act('local-room');await click('[data-mode=tutorial]');await act('create-prepared-room');
+  await act('create-room');await click('[data-mode=tutorial]');if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   await act('lesson-next');await act('lesson-next');await act('lesson-next');
   assert.ok(await evaluate('window.__musicAudio===document.querySelector("#duel-music-audio")'));
   let during=await audioState();assert.equal(during.src,first.src);assert.ok(during.time>=first.time&&during.time<first.time+8,'界面跳转继续播放');
@@ -73,9 +73,22 @@ try{
     const next=await audioState();assert.notEqual(next.id,previous);previous=next.id;
   }
   phase='return home';
-  await act('menu');await click('[data-page=home]');
+  await evaluate('DuelMusic.current.audio.currentTime=61;window.__homeLoads=0;DuelMusic.current.audio.addEventListener("loadstart",()=>__homeLoads++)');
+  await act('menu');await pause(300);
+  const beforeHome=await audioState();
+  const scrollBefore=await evaluate('document.querySelector("[data-music-title]").getAnimations()[0].currentTime');
+  await click('[data-page=home]');
   assert.ok(await evaluate('document.querySelector(".gx-music-home").getAttribute("aria-label").includes(DuelMusic.current.current.title)'));
   assert.ok(await evaluate('window.__musicAudio===document.querySelector("#duel-music-audio")'));
+  const afterHome=await audioState();
+  assert.equal(afterHome.id,beforeHome.id);assert.equal(afterHome.src,beforeHome.src);
+  assert.ok(afterHome.time>=61 && afterHome.time<65,'回到首页继续播放，不从头开始');
+  assert.equal(await evaluate('__homeLoads'),0,'回到首页不重新加载音源');
+  assert.ok(await evaluate('document.querySelector("[data-music-title]").getAnimations()[0].currentTime')>=scrollBefore,'歌名滚动也保持进度');
+  const rememberedId=afterHome.id;
+  const previousDocument=await evaluate('performance.timeOrigin');
+  await cdp('Page.reload');await waitFor(`performance.timeOrigin!==${previousDocument} && Boolean(window.DuelMusic?.current?.audio.readyState>=1 && document.querySelector(".gx-music-home"))`);
+  assert.equal((await audioState()).id,rememberedId);assert.ok((await audioState()).time>=61,'整页刷新恢复原曲和进度');
   // Both UI versions use the same music controller and display placement.
   phase='prototype';
   await cdp('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});
@@ -83,7 +96,7 @@ try{
   await tab.navigate('home');assert.equal(await evaluate('document.querySelectorAll(".gx-music-home").length'),1);
   await tab.navigate('battle');await act('menu');assert.equal(await evaluate('document.querySelectorAll(".gx-music-menu").length'),1);
   assert.deepEqual(errors,[]);
-  console.log('音乐盒通过 · 音频范围请求、9首随机不连播、跨页面连续播放、共用静音、MP3窗、设置歌名、小屏与原型同步');
+  console.log('音乐盒通过 · 音频范围请求、7首随机不连播、跨页面连续播放、共用静音、MP3窗、设置歌名、小屏与原型同步');
 }catch(error){console.error(phase,error,errors);throw error;}
 finally{
   await tab.close();for(const server of [game,prototype]){server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}

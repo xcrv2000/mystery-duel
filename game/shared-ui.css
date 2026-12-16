@@ -1,4 +1,20 @@
 #mystery-wireframe-review.ap-game #wr-phone {
+    & :is(.wf-back-thumb,.vr-table-card.back)[data-card-back='manuscript'] {
+        background: #111116 url('../visual/assets/ui/card-backs/manuscript-v01.png') center / 100% 100% no-repeat;
+    }
+    & :is(.wf-back-thumb,.vr-table-card.back)[data-card-back='watcher'] {
+        background: #111116 url('../visual/assets/ui/card-backs/watcher-v01.png') center / 100% 100% no-repeat;
+    }
+    & :is(.wf-back-thumb,.vr-table-card.back)[data-card-back='labyrinth'] {
+        background: #111116 url('../visual/assets/ui/card-backs/labyrinth-v01.png') center / 100% 100% no-repeat;
+    }
+    & .wf-back-options {
+        display: grid;
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        max-width: calc(100vw - 64px);
+        max-height: min(420px,55dvh);
+        overflow-y: auto;
+    }
     & .gx-sprite {position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none}
     & .wf-grid-spaced {margin-top: 10px}
     & .wf-stack-spaced {margin-top: 12px}
@@ -31,6 +47,11 @@
     & .vr-hand-card[data-fan='4'] {--fan: 4deg}
     & .room-lead, & .room-note {font-size: 13px; line-height: 1.8; color: var(--dim)}
     & .room-size-options {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-block: 14px}
+    & .room-connection-options {grid-template-columns:repeat(2,minmax(0,1fr))}
+    & .wf-top > .room-code {flex:none; margin-left:auto; display:flex; flex-direction:column; align-items:flex-end; gap:0; text-align:right}
+    & .wf-top > .room-code small {font-size:10px; line-height:1.3; letter-spacing:.08em}
+    & .wf-top > .room-code strong {font:700 23px/1.2 Consolas,monospace; letter-spacing:.08em; color:var(--blue); white-space:nowrap}
+    & .wf-deck-tools {width:100%; gap:10px}
     & .room-size-options .wf-button, & .room-tutorial {flex-direction: column; gap: 6px; padding: 14px 6px; min-height: 80px}
     & .room-size-options strong {font-size: 23px}
     & .room-size-options small, & .room-tutorial small {font-size: 11px; line-height: 1.5; color: inherit}

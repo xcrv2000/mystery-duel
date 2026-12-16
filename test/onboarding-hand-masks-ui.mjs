@@ -58,6 +58,7 @@ async function checkHand(count){
 }
 try{
   await viewport(390);
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`localStorage.setItem('mystery.solo.review.player.v1',JSON.stringify({name:'教程界面校验',avatar:0,muted:true}))`});
   await cdp('Page.navigate',{url:base+'/review.html#tutorial'});
   await wait('#we-tools');
   await wait('[data-screen=lessonletter]');

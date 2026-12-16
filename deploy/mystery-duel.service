@@ -1,0 +1,25 @@
+[Unit]
+Description=Mystery Duel v1.0
+After=network.target
+
+[Service]
+Type=simple
+User=mystery-duel
+Group=mystery-duel
+WorkingDirectory=/opt/mystery-duel
+Environment=PORT=3020
+Environment=BASE_PATH=/mystery-duel
+Environment=DUEL_DATA_DIR=/opt/mystery-duel/data
+# Set this to the server's actual Bun executable (command -v bun).
+ExecStart=/usr/local/bin/bun run server.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/mystery-duel/data
+
+[Install]
+WantedBy=multi-user.target

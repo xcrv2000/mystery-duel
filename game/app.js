@@ -38,7 +38,7 @@
   const starter = (ids, blood = []) =>
     ids.flatMap((id) => Array.from({ length: 2 }, () => ({ id, blood: blood.includes(id) })));
   const S = {
-    name: user.name || '未署名',
+    name: typeof user.name === 'string' && user.name.trim() ? user.name.trim() : '未署名',
     avatar: user.avatar || 0,
     bots: user.bots || 1,
     muted: !!user.muted,
@@ -59,6 +59,7 @@
     roomDeck: user.roomDeck || 0,
     roomSize: 2,
     roomMode: '2',
+    roomConnection: location.protocol === 'file:' ? 'local' : 'online',
     joinCode: '',
     activeDeck: 0,
     deckBack: 'classic',
@@ -182,6 +183,9 @@
       );
       phone.insertAdjacentHTML('beforeend', '<div class="wf-scrim" data-act="back"></div>');
     } else phone.innerHTML = `<div class="wf-page" data-screen="${S.page}">${html}</div>`;
+    if (S.online?.busy) {
+      for (const control of phone.querySelectorAll('[data-act=add-bot],[data-act=remove-online-bot],[data-act=online-ready],[data-act=start-game],[data-act=choose-deck],[data-act=leave-room],select[data-online-bot]')) control.disabled=true;
+    }
     window.dispatchEvent(new CustomEvent('duel:render', { detail: { screen: S.page } }));
   }
   function refreshIdentity() {
@@ -248,6 +252,7 @@
   }
   function back() {
     if (S.page === 'eliminated' || S.page === 'welcome') return;
+    if (S.page === 'room' && S.online?.lobby) { leaveOnlineRoom(); return; }
     if (S.page === 'profile') S.avatar = S.oldAvatar;
     if (targeting()) {
       cancelTarget();
@@ -407,7 +412,15 @@
     const online = S.online;
     if (!online || !state) return;
     if (state.kind === 'lobby') {
-      location.replace('online.html?room=' + encodeURIComponent(online.code));
+      if (state.revision < online.revision) return;
+      online.revision = state.revision;
+      online.connected = true;
+      const entering = !online.lobby;
+      online.lobby = state;
+      S.roomSize = state.capacity;
+      S.error = '';
+      if (entering) { S.match = null; S.page = 'room'; S.history = ['home','prepare']; }
+      render();
       return;
     }
     if (state.kind === 'error') {
@@ -421,6 +434,7 @@
     if (Number.isFinite(state.revision) && state.revision <= online.revision) return;
     online.revision = state.revision;
     online.connected = true;
+    online.lobby = null;
     const g = hydrateOnlineView(state.view);
     const me = g.players[0];
     const req = g.request;
@@ -447,11 +461,19 @@
     S.hintLevel = 0;
     S.regionHTML = {};
     S.online.deadline = state.clock ? Date.now() + state.clock.remainingMs : 0;
+    S.online.requestId = state.requestId;
     S.online.bankMs = state.clock?.bankMs ?? 0;
     S.online.active = !!state.clock?.active;
     S.online.generation = (S.online.generation || 0) + 1;
     if (g.winner) {
       S.online.finished = true;
+      const onlineId=online.code+':'+g.id;
+      if (!S.results.some(result=>result.onlineId===onlineId)) {
+        S.results.unshift({onlineId,date:new Date(state.finishedAt || Date.now()).toLocaleString('zh-CN'),
+          names:g.order.map(p=>p.name),winner:g.winner.name,winnerId:g.winner.id,
+          players:g.order.map(({id,name,avatar})=>({id,name,avatar}))});
+        savePlayer();
+      }
       S.page = 'result';
       go('result', {remember: false});
       return;
@@ -478,7 +500,7 @@
     if (!online || online.busy || online.finished) return;
     online.busy = true;
     try {
-      const state = await DuelOnline.api.answer(online.code, answer);
+      const state = await DuelOnline.api.answer(online.code, answer, online.requestId);
       applyOnlineState(state);
     } catch (error) {
       notice(error.message || '操作没有提交成功。');
@@ -502,6 +524,9 @@
       generation: 0,
     };
     S.online = online;
+    const url = new URL(location.href);
+    url.searchParams.set('room',code);
+    history.replaceState(null,'',url);
     DuelOnline.rememberRoom(code);
     notice('正在进入联机房间 ' + code + '…');
     render();
@@ -526,6 +551,43 @@
       },
     });
     online.subscription = subscription;
+  }
+
+  function roomLoadout(index = S.roomDeck) {
+    const deck = S.decks[index];
+    if (!deck) throw Error('请先选择或创建一副卡组。');
+    return {name:S.name,avatar:S.avatar,deck:deck.cards,deckName:deck.name,cardBack:deck.cardBack || 'classic'};
+  }
+  async function onlineAction(run) {
+    const online = S.online;
+    if (!online || online.busy) return;
+    online.busy = true;
+    render();
+    try { const state = await run(online); if (S.online===online && state?.kind) applyOnlineState(state); }
+    catch (error) { S.error = error.message; }
+    finally { if (S.online===online) { online.busy=false; render(); } }
+  }
+  async function leaveOnlineRoom() {
+    await onlineAction(async online=>{
+      await DuelOnline.api.leave(online.code);
+      stopOnlineView({forget:true});
+      go('home',{remember:false});
+    });
+  }
+  async function enterInvitedRoom(code) {
+    try {
+      let state;
+      try { state = await DuelOnline.api.get(code); }
+      catch (error) { if (error.status!==403) throw error; state = await DuelOnline.api.join(code,roomLoadout()); }
+      connectOnline(code);
+      applyOnlineState(state);
+    } catch(error) { go('joinroom',{remember:false}); S.joinCode=code; S.error=error.message; render(); }
+  }
+  function enterInitialPage() {
+    if (requestedRoom) enterInvitedRoom(requestedRoom);
+    else if (location.hash==='#tutorial') startTutorial();
+    else if (new URLSearchParams(location.search).get('create')==='1') { S.roomMode=String(S.roomSize); go('prepare'); }
+    else render();
   }
 
   function scheduleBot() {
@@ -740,6 +802,7 @@
     if (action === 'practice') {
       go('home');
       S.roomMode = String(S.roomSize);
+      S.roomConnection = 'local';
       go('prepare');
       return;
     }
@@ -778,6 +841,7 @@
       return;
     }
     if (action === 'save-profile') {
+      const signingIn = S.page === 'welcome';
       const name = $('#wf-name').value.trim();
       if (!name) {
         $('#wf-error').textContent = '请输入笔名。';
@@ -787,17 +851,15 @@
       resetBots();
       savePlayer();
       go('home');
+      if (signingIn) enterInitialPage();
       return;
     }
     if (action === 'create-room') {
-      location.assign('online.html');
-      return;
-    }
-    if (action === 'local-room') {
       S.roomMode = String(S.roomSize);
       go('prepare');
       return;
     }
+    if (action === 'room-connection') { S.roomConnection=button.dataset.mode; render(); return; }
     if (action === 'room-mode') {
       S.roomMode = button.dataset.mode;
       render();
@@ -808,6 +870,16 @@
         startTutorial();
       } else {
         S.roomSize = Number(S.roomMode);
+        if (S.roomConnection === 'online') {
+          if (joinPending) return;
+          joinPending=true;
+          try {
+            const state=await DuelOnline.api.create({...roomLoadout(),capacity:S.roomSize});
+            connectOnline(state.code); applyOnlineState(state);
+          } catch (error) { S.error=error.message; render(); }
+          finally { joinPending=false; }
+          return;
+        }
         S.bots = 0;
         resetBots();
         go('room');
@@ -816,6 +888,25 @@
     }
     if (action === 'join-room') {
       go('joinroom');
+      return;
+    }
+    if (action === 'resume-room') { await enterInvitedRoom(DuelOnline.rememberedRoom()); return; }
+    if (action === 'leave-room') { await leaveOnlineRoom(); return; }
+    if (action === 'online-ready') {
+      await onlineAction(o=>DuelOnline.api.ready(o.code,!o.lobby.members.find(m=>m.id===o.lobby.selfId)?.ready));
+      return;
+    }
+    if (action === 'remove-online-bot') {
+      await onlineAction(o=>DuelOnline.api.bots(o.code,{action:'remove',id:button.dataset.id}));
+      return;
+    }
+    if (action === 'copy-room') {
+      try {
+        const url=new URL('index.html',location.href);
+        url.searchParams.set('room',S.online.code);
+        await navigator.clipboard.writeText(url.href);
+        notice('邀请链接已复制。');
+      } catch { notice('房间号：'+S.online.code); }
       return;
     }
     if (action === 'submit-join') {
@@ -844,11 +935,9 @@
           cardBack: deck.cardBack || 'classic',
         });
         DuelOnline.rememberRoom(state.code || S.joinCode.toUpperCase());
-        if (state.kind === 'lobby') {
-          location.assign('online.html?room=' + encodeURIComponent(state.code || S.joinCode.toUpperCase()));
-        } else {
-          location.assign('./?room=' + encodeURIComponent(state.code || S.joinCode.toUpperCase()));
-        }
+        connectOnline(state.code || S.joinCode.toUpperCase());
+        applyOnlineState(state);
+        joinPending=false;
         return;
       } catch (failure) {
         joinPending = false;
@@ -872,7 +961,9 @@
     if (action === 'again') {
       if (S.online) {
         stopOnlineView({forget: true});
-        location.assign('online.html');
+        S.match=null;
+        S.roomMode=String(S.roomSize);
+        go('prepare');
         return;
       }
       S.match = null;
@@ -892,6 +983,7 @@
       return;
     }
     if (action === 'start-game') {
+      if (S.online?.lobby) { await onlineAction(o=>DuelOnline.api.start(o.code)); return; }
       if (S.saved) go('replace');
       else beginGame();
       return;
@@ -901,6 +993,7 @@
       return;
     }
     if (action === 'add-bot') {
+      if (S.online?.lobby) { await onlineAction(o=>DuelOnline.api.bots(o.code,{action:'add'})); return; }
       S.bots = Math.min(S.roomSize - 1, S.bots + 1);
       render();
       return;
@@ -912,6 +1005,13 @@
       return;
     }
     if (action === 'choose-deck') {
+      if (S.online?.lobby) {
+        await onlineAction(async o=>{
+          const state=await DuelOnline.api.loadout(o.code,roomLoadout(index));
+          S.roomDeck=index; savePlayer(); back(); return state;
+        });
+        return;
+      }
       S.roomDeck = index;
       savePlayer();
       back();
@@ -1220,7 +1320,13 @@
       return;
     }
   });
-  root.addEventListener('change', (event) => {
+  root.addEventListener('change', async (event) => {
+    const memberId = event.target.dataset.onlineBot;
+    if (memberId) {
+      const deckIndex=Number(event.target.value);
+      await onlineAction(o=>DuelOnline.api.loadout(o.code,{memberId,deckIndex,...(deckIndex<0?{random:true}:roomLoadout(deckIndex))}));
+      return;
+    }
     const bot = event.target.dataset.bot;
     if (bot !== undefined) S.botDecks[bot] = Number(event.target.value);
   });
@@ -1477,13 +1583,17 @@
       'roomDeck','roomSize','roomMode','joinCode','previewDeck','activeDeck','draft','deckName','deckBack','editReturn','backPicker',
       'search','quality','libraryBlood','onlySelected','versions','targetCardKey','profileName','oldAvatar'];
     window.DuelReview.captureGame = () => structuredClone({
-      match:S.match?.save(),tutorial:S.tutorial,elapsed:elapsed(),
+      match:S.online?null:S.match?.save(),onlineCode:S.online?.code,tutorial:S.tutorial,elapsed:elapsed(),
       selectedKey:S.selected?.key,
       ui:Object.fromEntries(uiKeys.filter(k=>S[k]!==undefined).map(k=>[k,S[k]])),
     });
     window.DuelReview.restoreGame = snapshot => {
+      if (S.name==='未署名') { go('welcome',{remember:false}); return; }
+      if (snapshot.onlineCode && !S.online) { enterInvitedRoom(snapshot.onlineCode); return; }
       clearTimeout(botTimer);
-      if (snapshot.match) {
+      if (S.online && snapshot.onlineCode) {
+        // A review preview restores UI state only; live cards stay server-owned.
+      } else if (snapshot.match) {
         const Type = snapshot.tutorial ? Tutorial : Match;
         const match = Type.restore(snapshot.match);
         if (match.winner) {
@@ -1513,7 +1623,6 @@
   window.addEventListener('hashchange', () => {
     if (location.hash === '#tutorial' && S.page === 'home') startTutorial();
   });
-  if (requestedRoom) connectOnline(requestedRoom);
-  else if (location.hash === '#tutorial') startTutorial();
-  else render();
+  if (S.name === '未署名') go('welcome',{remember:false});
+  else enterInitialPage();
 })();

@@ -22,11 +22,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
   const playerAvatar = (seat) =>
     skin.avatar(S.match?.players[seat]?.avatar ?? (seat === 0 ? S.avatar : S.botAvatars[seat - 1]));
   const {playerName,text:gameText} = identity;
-  const CARD_BACKS = [
-    { id: 'classic', name: '经典牌背' },
-    { id: 'lattice', name: '交错纹', achievement: '打开成就页' },
-    { id: 'seal', name: '封缄纹', achievement: '永远无法完成的成就' },
-  ];
+  const CARD_BACKS = window.MYSTERY_CARD_BACKS;
 
   const unlocked = (back) => !back.achievement || (back.id !== 'seal' && achievements.has(back.id));
   const availableBack = (id) => CARD_BACKS.find((back) => back.id === id && unlocked(back)) || CARD_BACKS[0];
@@ -472,7 +468,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     if (g.request.kind === 'setup') {
       label = g.placed ? '守住你的中心' : '开局与出题';
       text = g.placed
-        ? '后放的误导会先被对手调查。失去全部中心就会出局。' +
+        ? '后放的误导会先被对手调查。失去一个现场时，破解你的现场的玩家会从你的牌库顶抽三张牌。失去全部现场时，你就会出局。' +
           (S.hand.length ? '你可以继续布置，或点「完成出题」保留手牌。' : '手牌已用完，点「完成出题」补牌。')
         : '游戏开始时你需要设计你的现场。下方三处现场各有一张随机的中心诡计。点一张手牌，选「布置」，为中心加一层误导。也可以把手牌拖上去。出题结束后，你会补到五张牌。';
     } else if (g.request.kind === 'refill') {
@@ -497,7 +493,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
   }
   function lessonHints() {
     const clues = [
-      ['先选现场', '让对手失去全部中心，或让对手携带入局的血染牌进入墓地，都能让对手出局。你只有一次调查机会。'],
+      ['先选现场', '让对手失去全部现场，或让对手携带入局的血染牌进入墓地，都能让对手出局。你只有一次调查机会。'],
       ['再选调查牌', '现场Ⅱ的两层误导要从外向内处理。调查牌需要和每层误导至少有一种共同素质。'],
       ['最后选择佐证', '用「尸体身份伪装」调查现场Ⅱ，连续两次选择「继续调查」。中心还缺心理和语用，用「假密室」和「虚构或隐去人物」佐证。血染牌用来佐证也很安全。'],
     ];
@@ -752,7 +748,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
           `<div class="gx-home-tools">${music.display('home')}${music.button()}${B(playerAvatar(0) + `<span class="gx-home-player-name">${esc(S.name)}</span>`, 'go', 'gx-home-profile quiet small', `data-page="profile" aria-label="玩家资料：${esc(S.name)}"`)}</div>`,
         ) +
         body(
-          `<div class="wf-hero" data-ui="home.start">${skin ? `<img class="gx-logo" src="visual/assets/ui/wordmark-v01.svg" alt="推理小说家的对决"><div class="gx-fan" aria-hidden="true">${face(22, '首页')}${face(1, '首页')}</div>` : ''}<h1>开始一场对决</h1></div><div class="wf-stack" data-ui="home.play">${S.saved ? B('继续对局', 'resume', 'main wide') : ''}${B((skin?.icon('online') || '') + '创建房间', 'create-room', S.saved ? 'wide' : 'main wide')}${B(skin.icon('join') + '加入房间', 'join-room', 'wide')}${B('单人对战', 'local-room', 'wide')}</div><section class="wf-section" data-ui="home.material"><h3>我的素材</h3><div class="wf-stack wf-stack-spaced">${L('decks', '灵感构成', 'wide')}${L('library', '图鉴', 'wide')}${L('cardbacks', '牌背', 'wide')}${L('achievements', '成就', 'wide')}</div></section><div class="wf-row" data-ui="home.footer">${L('updates', MYSTERY_RELEASES[0][0], 'quiet small')}${L('messages', '赛果消息', 'quiet small')}</div>`,
+          `<div class="wf-hero" data-ui="home.start">${skin ? `<img class="gx-logo" src="visual/assets/ui/wordmark-v01.svg" alt="推理小说家的对决"><div class="gx-fan" aria-hidden="true">${face(22, '首页')}${face(1, '首页')}</div>` : ''}<h1>开始一场对决</h1></div><div class="wf-stack" data-ui="home.play">${window.DuelOnline?.rememberedRoom() ? B('返回房间','resume-room','wide') : ''}${S.saved ? B('继续对局', 'resume', 'main wide') : ''}${B((skin?.icon('online') || '') + '创建房间', 'create-room', S.saved ? 'wide' : 'main wide')}${B(skin.icon('join') + '加入房间', 'join-room', 'wide')}</div><section class="wf-section" data-ui="home.material"><h3>我的素材</h3><div class="wf-stack wf-stack-spaced">${L('decks', '灵感构成', 'wide')}${L('library', '图鉴', 'wide')}${L('cardbacks', '牌背', 'wide')}${L('achievements', '成就', 'wide')}</div></section><div class="wf-row" data-ui="home.footer">${L('updates', MYSTERY_RELEASES[0][0], 'quiet small')}${L('messages', '赛果消息', 'quiet small')}</div>`,
         )
       );
     if (id === 'cardbacks')
@@ -783,8 +779,8 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
       return (
         header('我的灵感') +
         body(
-          `${S.decks.map((deck, index) => `<div class="wf-list-row wf-deck-row">${backThumb(availableBack(deck.cardBack).id)}<div class="wf-deck-info"><strong>${esc(deck.name)}</strong><small>${deck.cards.length}张</small></div>${B('编辑', 'edit-deck', 'small', `data-index="${index}"`)}${B('导出', 'export-deck', 'quiet small', `data-index="${index}"`)}${B(trashIcon(), 'delete-deck', 'quiet small', `data-index="${index}" aria-label="删除卡组${esc(deck.name)}"`)}</div>`).join('') || '<p class="wf-empty">暂无卡组</p>'}<div class="wf-stack">${B('新建卡组', 'new-deck', 'wide')}${L('import', '导入卡组', 'wide')}</div>`,
-        )
+          `${S.decks.map((deck, index) => `<div class="wf-list-row wf-deck-row">${backThumb(availableBack(deck.cardBack).id)}<div class="wf-deck-info"><strong>${esc(deck.name)}</strong><small>${deck.cards.length}张</small></div>${B('编辑', 'edit-deck', 'small', `data-index="${index}"`)}${B('导出', 'export-deck', 'quiet small', `data-index="${index}"`)}${B(trashIcon(), 'delete-deck', 'quiet small', `data-index="${index}" aria-label="删除卡组${esc(deck.name)}"`)}</div>`).join('') || '<p class="wf-empty">暂无卡组</p>'}`,
+        ) + footer(`<div class="wf-stack wf-deck-tools">${B('新建卡组', 'new-deck', 'wide')}${L('import', '导入卡组', 'wide')}</div>`)
       );
     if (id === 'editor' || id === 'library') return libraryView();
     if (id === 'card') return detailView();

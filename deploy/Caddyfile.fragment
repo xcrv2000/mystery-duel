@@ -1,0 +1,9 @@
+# Insert inside the site's existing block. Keep /mystery-duel in the upstream URI.
+handle /mystery-duel/api/online/rooms/*/events {
+    reverse_proxy 127.0.0.1:3020 {
+        flush_interval -1
+    }
+}
+handle /mystery-duel* {
+    reverse_proxy 127.0.0.1:3020
+}

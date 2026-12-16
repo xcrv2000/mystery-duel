@@ -29,6 +29,7 @@ function bloodFace(entry,id,positions){
 }
 const cardBack=path.join(directory,'..','assets','ui','card-back-v01.svg');
 const gameAssets=new Map([
+ ...globalThis.MYSTERY_CARD_BACKS.filter(back=>back.image).map(back=>['/'+back.image,path.resolve(directory,'../..',back.image)]),
  ['/wordmark-v01.svg',path.join(directory,'..','assets','ui','wordmark-v01.svg')],
  ...JSON.parse(fs.readFileSync(path.join(directory,'..','characters.json'),'utf8')).characters.map(c=>['/portraits/'+c.id+'.png',path.resolve(directory,'..',c.concept_image)])
 ]);
@@ -42,7 +43,7 @@ export function createWireframeServer({statePath=path.join(directory,'workspace-
   const url=new URL(req.url,'http://127.0.0.1');res.setHeader('Cache-Control','no-store');
   if(url.pathname.startsWith('/play/')){req.url=url.pathname.slice(5)+url.search;gameServer.emit('request',req,res);return;}
   if(url.pathname.startsWith('/audio/music/')){gameServer.emit('request',req,res);return;}
-  if(['/game/releases.js','/game/rule-sections.js','/game/room-views.js','/game/shared-ui.css','/game/hand-layout.js','/game/music-catalog.js','/game/music.js','/game/music.css'].includes(url.pathname)){
+  if(['/game/releases.js','/game/rule-sections.js','/game/room-views.js','/game/card-backs.js','/game/shared-ui.css','/game/hand-layout.js','/game/music-catalog.js','/game/music.js','/game/music.css'].includes(url.pathname)){
    res.setHeader('Content-Type',url.pathname.endsWith('.css')?'text/css; charset=utf-8':'text/javascript; charset=utf-8');
    res.end(fs.readFileSync(path.join(directory,'../..',url.pathname.slice(1))));return;
   }

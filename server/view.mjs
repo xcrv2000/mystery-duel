@@ -10,11 +10,11 @@ function hiddenCard(key, owner) {
   return {key, owner, blood: false, up: false, known: false};
 }
 
-function visibleCard(card) {
+function visibleCard(card, toView) {
   return {
     key: realKey(card),
     id: card.id,
-    owner: card.owner,
+    owner: typeof card.owner === 'number' ? toView(card.owner) : card.owner,
     blood: !!card.blood,
     up: !!card.up,
     known: !!card.known,
@@ -66,6 +66,7 @@ export function projectMatch(match, viewerSeat) {
     throw Error('Invalid viewer seat');
   const n = players.length;
   const toView = seat => ((seat - viewerSeat) % n + n) % n;
+  const visible = card => visibleCard(card,toView);
   const viewPlayers = Array.from({length: n}, (_, viewId) => {
     const player = players[(viewId + viewerSeat) % n];
     return {
@@ -87,7 +88,7 @@ export function projectMatch(match, viewerSeat) {
   const visibleFieldCard = (card, fieldSeat, fieldIndex, layer, viewerSeat) => {
     // The local table has always shown the viewer's own field face-up and
     // remembers cards that were previously revealed. Keep that convention.
-    if (faceKnown(card, {viewerSeat, fieldSeat})) return visibleCard(card);
+    if (faceKnown(card, {viewerSeat, fieldSeat})) return visible(card);
     const viewFieldSeat = toView(fieldSeat);
     return hiddenCard(
       fakeKey(viewerSeat, 1 + viewFieldSeat * 4 + fieldIndex, layer + 1),
@@ -100,7 +101,7 @@ export function projectMatch(match, viewerSeat) {
     const isViewer = seat === viewerSeat;
     viewPlayer.hand = player.hand.map((card, index) =>
       isViewer
-        ? visibleCard(card)
+        ? visible(card)
         : hiddenCard(fakeKey(viewerSeat, 100, viewPlayer.id * 64 + index + 1), viewPlayer.id),
     );
     viewPlayer.deck = player.deck.map((card, index) =>
@@ -138,7 +139,7 @@ export function projectMatch(match, viewerSeat) {
     order: match.order.map(player => byViewId.get(toView(player.id))),
     turn: match.turn ? byViewId.get(toView(match.turn.id)) : null,
     winner: match.winner ? byViewId.get(toView(match.winner.id)) : null,
-    grave: match.grave.map(visibleCard),
+    grave: match.grave.map(visible),
     request: sanitizeRequest(match.request, viewerSeat, toView),
     // Events and history stay server-side. The first version only sends the
     // winner result; the table state itself is sufficient to continue play.
@@ -150,8 +151,8 @@ export function projectMatch(match, viewerSeat) {
     const src = match.inv;
     view.inv = {
       field: {seat: toView(src.field.player.id), index: src.field.index},
-      attack: src.attack ? visibleCard(src.attack) : null,
-      target: src.target ? visibleCard(src.target) : null,
+      attack: src.attack ? visible(src.attack) : null,
+      target: src.target ? visible(src.target) : null,
       q: [...(src.q || [])],
       shared: [...(src.shared || [])],
       result: src.result,

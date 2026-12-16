@@ -1,6 +1,6 @@
 {
   "name": "mystery-duel",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "推理小说家的对决 · 单人版与联机房间",
@@ -11,7 +11,11 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node scripts/serve.mjs",
-    "test": "node --test --test-isolation=none test/rules.test.mjs test/tutorial.test.mjs test/online.test.mjs"
+    "test": "node --test test/rules.test.mjs test/tutorial.test.mjs test/online.test.mjs test/online-projection.test.mjs test/identity.test.mjs test/music.test.mjs",
+    "test:random": "node test/random.mjs 1000",
+    "test:release": "node test/release.test.mjs",
+    "test:online-load": "node test/online-load.mjs",
+    "test:ui": "node scripts/check-ui.mjs"
   },
   "engines": {
     "node": ">=20"

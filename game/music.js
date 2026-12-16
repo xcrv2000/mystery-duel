@@ -35,6 +35,9 @@
     select(track,time=0){
       this.generation++;
       this.current=track;this.status='ready';this.restoring=time;
+      this.scrollEpoch=performance.now()-time*1000;
+      const gain=Number.isFinite(track.gainDb)?Math.pow(10,track.gainDb/20):1;
+      this.audio.volume=Math.min(1,.4*gain);
       this.audio.src=track.src;this.emit();this.remember();
     }
     async play(){
@@ -103,6 +106,11 @@
         if(text)text.dataset.repeat=label;
         node.title=label;node.setAttribute('aria-label',label);node.dataset.musicState=this.status;
         node.style.setProperty('--music-duration',Math.max(12,Math.min(28,label.length*.25))+'s');
+        // Screens recreate the display, but its scroll keeps the track's phase.
+        if(text && text.dataset.musicTrack!==this.current?.id){
+          for(const animation of text.getAnimations())animation.currentTime=performance.now()-this.scrollEpoch;
+          text.dataset.musicTrack=this.current?.id || '';
+        }
       }
       for(const button of root.querySelectorAll('[data-music-control]')){
         button.disabled=false;button.title=this.action();

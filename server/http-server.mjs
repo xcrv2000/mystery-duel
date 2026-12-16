@@ -5,6 +5,7 @@ import {createReadStream, readdirSync, statSync} from 'node:fs';
 import {extname, join, resolve, sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {OnlineHub} from './online.mjs';
+import {VERSION} from './version.mjs';
 import {serveAudio} from '../scripts/audio-range.mjs';
 import '../game/catalog.js';
 import '../game/music-catalog.js';
@@ -34,10 +35,11 @@ const TYPES = {
   '.webp': 'image/webp',
 };
 
-const PRODUCTION_ASSETS = new Set([
+export const PRODUCTION_ASSETS = new Set([
   'index.html',
   'online.html',
   'game/catalog.js',
+  'game/card-backs.js',
   'game/card-overlays.js',
   'game/face-mark-positions.js',
   'game/face-marks.js',
@@ -66,6 +68,7 @@ const PRODUCTION_ASSETS = new Set([
   'visual/wireframes/game-ui.css',
   'visual/wireframes/deck-codec-v02.js',
   'visual/assets/ui/card-back-v01.svg',
+  ...globalThis.MYSTERY_CARD_BACKS.filter(back => back.image).map(back => back.image),
   'visual/assets/ui/wordmark-v01.svg',
   ...globalThis.MYSTERY_CARDS.map(card => card.face),
   ...globalThis.MYSTERY_PEOPLE.map(person => person.portrait),
@@ -108,6 +111,7 @@ export function normalizeBasePath(value) {
 }
 
 function securityHeaders(res) {
+  res.setHeader('X-Game-Version',VERSION);
   res.setHeader('Content-Security-Policy', CSP);
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'DENY');

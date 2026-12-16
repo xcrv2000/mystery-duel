@@ -6,13 +6,14 @@ import {resolve} from 'node:path';
 import {reviewStateHandler} from './review-state.mjs';
 import {faceMarkStateHandler,defaultFaceMarksPath} from './face-mark-state.mjs';
 import {serveAudio} from './audio-range.mjs';
+import {OnlineHub} from '../server/online.mjs';
 import '../game/catalog.js';
 
 // Explicit routes for the game and its annotation entry.
 const root = new URL('../',import.meta.url);
 const files = new Set([
-  'index.html', 'review.html','game/review.js','game/review.css',
-  'game/catalog.js','game/card-overlays.js','game/rules.js','game/effects.js','game/tutorial.js','game/skin.js',
+  'index.html','online.html','game/online.js', 'review.html','game/review.js','game/review.css',
+  'game/catalog.js','game/card-backs.js','game/card-overlays.js','game/rules.js','game/effects.js','game/tutorial.js','game/skin.js',
   'game/views.js','game/app.js','game/solo.css','game/shared-ui.css','game/room-views.js','game/identity.js','game/releases.js','game/rule-sections.js',
   'game/tutorial-intro.js','game/tutorial-intro.css','game/hand-layout.js','game/face-marks.js',
   'game/face-mark-positions.js','mask-editor.html','game/mask-editor.js','game/mask-editor.css',
@@ -22,6 +23,7 @@ const files = new Set([
   'visual/wireframes/workspace-editor-v05.js','visual/wireframes/workspace-editor-v05.css',
   'visual/wireframes/deck-codec-v02.js','visual/assets/ui/card-back-v01.svg',
   'visual/assets/ui/wordmark-v01.svg',
+  ...globalThis.MYSTERY_CARD_BACKS.filter(back=>back.image).map(back=>back.image),
   ...MYSTERY_CARDS.map(c=>c.face),...MYSTERY_PEOPLE.map(p=>p.portrait)
 ]);
 const types = {
@@ -31,11 +33,13 @@ const types = {
 export function createGameServer({reviewStatePath=fileURLToPath(new URL('../game/review-notes.json',import.meta.url)),faceMarksPath=defaultFaceMarksPath,musicDirectory=fileURLToPath(new URL('../audio/music/',import.meta.url))}={}) {
 const review=reviewStateHandler(reviewStatePath);
 const marks=faceMarkStateHandler(faceMarksPath);
-return createServer((req,res) => {
+const online=new OnlineHub();
+const server=createServer((req,res) => {
   let file;
   try {
     file = decodeURIComponent(new URL(req.url,'http://localhost').pathname.slice(1)) || 'index.html';
   } catch { res.writeHead(400).end(); return; }
+  if (file === 'api/online' || file.startsWith('api/online/')) {online.handle(req,res,file);return;}
   if (file === 'api/review-state') {review(req,res);return;}
   if (file === 'api/face-marks') {marks(req,res);return;}
   const musicFile=/^audio\/music\/([^/\\:\0]+\.(?:mp3|m4a|aac|ogg|wav|flac|webm))$/iu.exec(file);
@@ -53,6 +57,8 @@ return createServer((req,res) => {
   if (req.method==='HEAD') res.end();
   else createReadStream(path).on('error',()=>res.destroy()).pipe(res);
 });
+server.on('close',()=>online.close());
+return server;
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
 const server=createGameServer();

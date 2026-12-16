@@ -39,19 +39,23 @@ const startAttack = async i => {
 };
 try {
   await viewport(390,844);
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`
+    for(const key of ['mystery.solo.player.v1','mystery.solo.review.player.v1'])
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({name:'界面校对',avatar:0,muted:true}));
+  `});
   await cdp('Page.navigate',{url:process.env.DUEL_URL || new URL('../index.html',import.meta.url).href});
-  for(let i=0;i<100&&!(await count('[data-act=local-room]'));i++)await pause(60);
+  for(let i=0;i<100&&!(await count('[data-act=create-room]'));i++)await pause(60);
   await snap('home');
-  await act('local-room');
-  await act('create-prepared-room');
+  await act('create-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   await act('add-bot');
   await act('start-game');
   await act('menu');
   await act('pause');
   const saved = await storage();
-  await act('local-room');
+  await act('create-room');
   await click('[data-act=room-mode][data-mode=tutorial]');
-  await act('create-prepared-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   assert.equal(await count('[data-screen=lessonletter]'),1);
   await act('lesson-next');
   await act('lesson-next');
@@ -66,6 +70,7 @@ try {
   await field('south',1);
   await act('submit-target');
   await snap('placed');
+  assert.match(await body(),/失去一个现场时，破解你的现场的玩家会从你的牌库顶抽三张牌/);
   await act('finish-setup');
   await snap('refill');
   assert.match(await body(),/05 \/ 06/);
@@ -128,7 +133,9 @@ try {
   await act('submit-support');await snap('won');
   assert.match(await body(),/教程通关/);
   assert.match(await body(),/06 \/ 06 · 结束/);
-  await click('[data-page=home]');
+  await act('practice');
+  assert.equal(await evaluate('document.querySelector("[data-act=room-connection][data-mode=local]").getAttribute("aria-pressed")'),'true');
+  await act('back');
   assert.equal(await storage(),saved);
   await act('resume');
   assert.equal(await count('[data-act=finish-setup]'),1);

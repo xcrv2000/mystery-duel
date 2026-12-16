@@ -60,11 +60,7 @@ const seed=()=>[1,6,7,12,17,26,32,34,35,38].flatMap(id=>[{id,blood:id===35},{id,
 const savedPlayer=window.__wireframeWorkspace?.playerData||{};
 const CHARACTERS=['纯白聒噪','波西','金袭','米小洛','盖蕊','闻人行'];
 const OPPONENTS=[{name:'波西',avatar:1},{name:'米小洛',avatar:3},{name:'金袭',avatar:2}];
-const CARD_BACKS=[
- {id:'classic',name:'经典牌背'},
- {id:'lattice',name:'交错纹',achievement:'打开成就页'},
- {id:'seal',name:'封缄纹',achievement:'永远无法完成的成就'}
-];
+const CARD_BACKS=window.MYSTERY_CARD_BACKS;
 const achievements=new Set(savedPlayer.achievements||[]);
 const unlocked=back=>!back.achievement||(back.id!=='seal'&&achievements.has(back.id));
 const availableBack=id=>CARD_BACKS.find(back=>back.id===id&&unlocked(back))||CARD_BACKS[0];
@@ -75,7 +71,7 @@ const instance=(id,blood=false,owner=0)=>({id,blood,owner,key:'instance-'+(++nex
 const S={page:'home',history:[],backdrop:'',scroll:{},backdropScroll:0,map:false,name:savedPlayer.name||'未署名',avatar:savedPlayer.avatar||0,decks:Array.isArray(savedPlayer.decks)?clone(savedPlayer.decks):[{name:'推理与重建',cards:seed()},{name:'普通诡计',cards:seed().map(c=>({...c,blood:false}))}],activeDeck:0,roomDeck:0,draft:seed(),deckName:'推理与重建',versions:{},search:'',quality:'',libraryBlood:false,onlySelected:false,editReturn:'decks',host:true,bots:2,ready:false,setup:false,waiting:false,opponent:0,target:null,action:'investigate',selected:null,hand:[],ownFields:[],fields:[],grave:[],inv:null,support:[],outcome:'success',spectating:false,defeatReason:'最后一处现场已失守。',winner:null,sceneSelf:false,sceneIndex:1,detail:{id:6,blood:false,owner:0,context:'hand'},choices:[],effectOrder:[0,1],moveFields:[[instance(14),instance(12)],[instance(7)],[]],moveOrder:[14,12,7],resume:'battle',reconnectReturn:'battle',error:'',reviews:{},notes:{}};
 Object.assign(S,{setupComplete:false,readySeats:{0:false,1:true,2:false,3:false},targetReturn:'battle',arrowPointer:null,hoverField:null,pickerField:null,targetCardKey:null,arCollapsed:false,toast:null,regionHTML:{},suppressHandClickUntil:0,effectReturn:'waiting',deckBack:'classic',backPicker:false,muted:Boolean(savedPlayer.muted),streamerMode:Boolean(savedPlayer.streamerMode),nameDraft:null,turnSeat:1,responseRequest:null});
 const music=DuelMusic.init({muted:S.muted,storageKey:'mystery.prototype.music.session.v1',onMute:muted=>{S.muted=muted;savePlayer();}});
-Object.assign(S,{roomSize:4,roomMode:'4',joinCode:'',botDecks:{},botAvatars:OPPONENTS.map(p=>p.avatar),previewDeck:0});
+Object.assign(S,{roomSize:4,roomMode:'4',roomConnection:'local',joinCode:'',botDecks:{},botAvatars:OPPONENTS.map(p=>p.avatar),previewDeck:0});
 const c=id=>C.find(card=>card.id===Number(id))||C[0];
 const seatAvatar=seat=>seat===0?S.avatar:S.botAvatars[seat-1]??1;
 const playerRole=seat=>CHARACTERS[seatAvatar(seat)]||CHARACTERS[0];
@@ -357,7 +353,7 @@ function view(id){
   return header('成就',goals.filter(unlocked).length+' / '+goals.length)+body(goals.map(back=>`<article class="wf-achievement" data-ui="achievement.${back.id}" data-unlocked="${unlocked(back)}"><div><small>${unlocked(back)?(skin?.icon('achievements')||'')+'已完成':lockIcon()+'未完成'}</small><h3>${esc(back.achievement)}</h3><p>${unlocked(back)?'已获得':'奖励'} · ${esc(back.name)}牌背</p></div>${backThumb(back.id)}</article>`).join(''))+footer(L('cardbacks','查看牌背'));
  }
  if(id==='join')return sharedRoomViews.joinRoom();
- if(id==='decks')return header('我的灵感')+body(`${S.decks.map((deck,index)=>`<div class="wf-list-row wf-deck-row">${backThumb(availableBack(deck.cardBack).id)}<div class="wf-deck-info"><strong>${esc(deck.name)}</strong><small>${deck.cards.length}张</small></div>${B('编辑','edit-deck','small',`data-index="${index}"`)}${B('导出','export-deck','quiet small',`data-index="${index}"`)}${B(trashIcon(),'delete-deck','quiet small',`data-index="${index}" aria-label="删除卡组${esc(deck.name)}"`)}</div>`).join('')||'<p class="wf-empty">暂无卡组</p>'}<div class="wf-stack">${B('新建卡组','new-deck','wide')}${L('import','导入卡组','wide')}</div>`);
+ if(id==='decks')return header('我的灵感')+body(`${S.decks.map((deck,index)=>`<div class="wf-list-row wf-deck-row">${backThumb(availableBack(deck.cardBack).id)}<div class="wf-deck-info"><strong>${esc(deck.name)}</strong><small>${deck.cards.length}张</small></div>${B('编辑','edit-deck','small',`data-index="${index}"`)}${B('导出','export-deck','quiet small',`data-index="${index}"`)}${B(trashIcon(),'delete-deck','quiet small',`data-index="${index}" aria-label="删除卡组${esc(deck.name)}"`)}</div>`).join('')||'<p class="wf-empty">暂无卡组</p>'}`)+footer(`<div class="wf-stack wf-deck-tools">${B('新建卡组','new-deck','wide')}${L('import','导入卡组','wide')}</div>`);
  if(id==='editor'||id==='library')return libraryView();
  if(id==='card')return detailView();
  if(id==='import'||id==='export'){const exp=id==='export';if(exp&&!S.decks.length)return header('导出卡组')+body('<p>暂无可导出的卡组</p>')+footer(B('新建卡组','new-deck','main'));return header(exp?'导出卡组':'导入卡组')+body(`<textarea id="wf-share" class="wf-field" aria-label="卡组文本" ${exp?'readonly':''} placeholder="粘贴卡组文本">${exp?esc(D.encode({name:S.deckName,cards:S.draft},C)):''}</textarea>${error()}`)+footer(exp?B(S.copied?'已复制':'复制','copy-deck','main'):B('取消','back')+B('导入','import-deck','main'));}
@@ -479,6 +475,7 @@ root.addEventListener('click',async event=>{
  }
  if(action==='create-room'){S.host=true;S.roomMode=String(S.roomSize);S.ready=false;S.spectating=false;go('prepare');return;}
  if(action==='room-mode'){S.roomMode=button.dataset.mode;render();return;}
+ if(action==='room-connection'){S.roomConnection=button.dataset.mode;render();return;}
  if(action==='create-prepared-room'){if(S.roomMode==='tutorial'){location.href='/play/review.html#tutorial';return;}S.roomSize=Number(S.roomMode);S.bots=0;go('room');return;}
  if(action==='preview-deck'){S.previewDeck=Number(button.dataset.index);go('deckpreview');return;}
  if(action==='preview-card'){openCard(button.dataset.id,'library',button.dataset.blood==='true');return;}

@@ -26,13 +26,17 @@ async function restore(g,ui={page:'battle',history:[]}){
 const image=()=>evaluate('document.querySelector(".wf-card-art")?.dataset.blood');
 try {
   await cdp('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`
+    for(const key of ['mystery.solo.player.v1','mystery.solo.review.player.v1'])
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({name:'界面校对',avatar:0,muted:true}));
+  `});
   await cdp('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/review.html'});
   for(let i=0;i<100&&!(await count('#we-tools'));i++)await pause(50);
-  await act('local-room');
+  await act('create-room');
   assert.doesNotMatch(await text(),/选择包含|你和|进入房间后|房间准备|体验出题/);
   await click('[data-mode=comment]');await shot('prepare');
   await click('[data-mode=browse]');
-  await act('create-prepared-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   assert.doesNotMatch(await text(),/你是房主|血染 0|座次随机|补齐机器人/);
   await click('[data-page=roomdeck]');
   assert.doesNotMatch(await text(),/20张/);

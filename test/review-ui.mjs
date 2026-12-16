@@ -46,11 +46,15 @@ async function reload(){
 }
 try{
   await cdp('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`
+    for(const key of ['mystery.solo.player.v1','mystery.solo.review.player.v1'])
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({name:'界面校对',avatar:0,muted:true}));
+  `});
   await cdp('Page.navigate',{url:base+'/review.html'});
   await wait('#we-tools');
   assert.equal(await evaluate('document.getElementById("we-editor-panel").hidden'),true);
   await mode('comment');
-  await click('[data-act=local-room] .we-text');
+  await click('[data-act=create-room] .we-text');
   assert.equal((await capture()).ui.page,'home');
   await save('教程入口再突出一点');
   const homeComment=comments()[0];
@@ -69,20 +73,20 @@ try{
 
   await mode('edit');
   await evaluate(`(()=>{
-    const span=document.querySelector('[data-act=local-room] .we-text');
+    const span=document.querySelector('[data-act=create-room] .we-text');
     span.textContent='教程入口';
     span.dispatchEvent(new Event('input',{bubbles:true}));
   })()`);
   await pause(450);
   await reload();
-  assert.match(await evaluate('document.querySelector("[data-act=local-room]").textContent'),/教程入口/);
+  assert.match(await evaluate('document.querySelector("[data-act=create-room]").textContent'),/教程入口/);
   await mode('edit');
   await click('[data-edit-action=reset]');
-  assert.match(await evaluate('document.querySelector("[data-act=local-room]").textContent'),/单人对战/);
+  assert.match(await evaluate('document.querySelector("[data-act=create-room]").textContent'),/创建房间/);
   await mode('browse');
-  await act('local-room');
+  await act('create-room');
   await click('[data-act=room-mode][data-mode=tutorial]');
-  await act('create-prepared-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   await act('lesson-next');
   await act('lesson-next');
   await act('lesson-next');

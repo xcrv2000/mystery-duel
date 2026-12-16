@@ -7,9 +7,9 @@ import {createWireframeServer} from '../visual/wireframes/serve-wireframes-v05.m
 import {createBrowserHarness,pause} from '../visual/wireframes/browser-harness.mjs';
 
 const tracks=MYSTERY_MUSIC_TRACKS;
-assert.equal(tracks.length,9);
+assert.equal(tracks.length,7);
 const files=fs.readdirSync('audio/music').filter(file=>/\.(mp3|m4a)$/i.test(file));
-assert.deepEqual(files.sort(),tracks.map(t=>t.file).sort(),'歌单仅包含用户提供的九首音频');
+assert.deepEqual(files.sort(),tracks.map(t=>t.file).sort(),'歌单仅包含用户提供的七首音频');
 const game=createGameServer(),prototype=createWireframeServer();
 for(const server of [game,prototype])await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base='http://127.0.0.1:'+game.address().port,demo='http://127.0.0.1:'+prototype.address().port;
@@ -50,7 +50,7 @@ try{
   }
   await evaluate('window.__liveMusic=DuelMusic.current.audio;DuelMusic.current.audio.currentTime=30');
   const initial=await evaluate('({src:DuelMusic.current.audio.src,id:DuelMusic.current.current.id})');
-  await click('[data-act=local-room]');await click('[data-act=back]');
+  await click('[data-act=create-room]');await click('[data-act=back]');
   await click('[data-page=library]');await click('[data-act=back]');
   assert.ok(await evaluate('window.__liveMusic===document.querySelector("#duel-music-audio")'));
   const after=await evaluate('({src:DuelMusic.current.audio.src,id:DuelMusic.current.current.id,time:DuelMusic.current.audio.currentTime,failed:[...DuelMusic.current.failed]})');

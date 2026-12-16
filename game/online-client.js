@@ -79,9 +79,10 @@
     join: (code, body) => request('/rooms/' + encode(code) + '/join', {method: 'POST', body}),
     leave: code => request('/rooms/' + encode(code) + '/leave', {method: 'POST'}),
     ready: (code, ready) => request('/rooms/' + encode(code) + '/ready', {method: 'POST', body: {ready}}),
+    loadout: (code, body) => request('/rooms/' + encode(code) + '/loadout', {method: 'POST', body}),
     bots: (code, body) => request('/rooms/' + encode(code) + '/bots', {method: 'POST', body}),
     start: code => request('/rooms/' + encode(code) + '/start', {method: 'POST'}),
-    answer: (code, answer) => request('/rooms/' + encode(code) + '/answer', {method: 'POST', body: {answer}}),
+    answer: (code, answer, requestId) => request('/rooms/' + encode(code) + '/answer', {method: 'POST', body: {answer,requestId}}),
     surrender: code => request('/rooms/' + encode(code) + '/surrender', {method: 'POST'}),
   };
 

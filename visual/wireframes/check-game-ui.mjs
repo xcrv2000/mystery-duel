@@ -64,9 +64,9 @@ try{
   })()`),'A+ screen, card assets, hidden cards and anchors · '+page);
  }
  await navigate('updates');
- check(await evaluate(`[...document.querySelectorAll('.wf-release h3')].map(el=>el.innerText).join(',')==='v0.9,v0.8,v0.7,v0.6,v0.5,v0.4,v0.3,v0.2,v0.1'`),'newest release first');
+ check(await evaluate(`[...document.querySelectorAll('.wf-release h3')].map(el=>el.innerText).join(',')==='v1.0,v0.9,v0.8,v0.7,v0.6,v0.5,v0.4,v0.3,v0.2,v0.1'`),'newest release first');
  await navigate('cardbacks');
- check(await evaluate(`document.querySelectorAll('.wf-owned-backs [data-unlocked=true]').length===2&&document.querySelector('[data-card-back=seal]').closest('article').dataset.unlocked==='false'`),'only the visit reward unlocks');
+ check(await evaluate(`document.querySelectorAll('.wf-owned-backs [data-unlocked=true]').length===5&&document.querySelector('[data-card-back=seal]').closest('article').dataset.unlocked==='false'`),'three new backs are available and only the visit reward unlocks');
  await navigate('editor');
  await evaluate("document.querySelector('.wf-content').scrollTop=2980");
  const top=()=>evaluate("document.querySelector('.wf-page .wf-content').scrollTop");

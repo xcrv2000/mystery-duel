@@ -27,16 +27,20 @@ async function wait(selector) {
 }
 try {
   await viewport(390,844);
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`
+    for(const key of ['mystery.solo.player.v1','mystery.solo.review.player.v1'])
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({name:'界面校对',avatar:0,muted:true}));
+  `});
   await cdp('Page.navigate',{url:process.env.DUEL_URL || new URL('../index.html',import.meta.url).href});
-  await wait('[data-act=local-room]');
+  await wait('[data-act=create-room]');
   await snap('home');
   await page('library');
   await act('library-card');
   await snap('card');
   await act('back');await act('back');
-  await act('local-room');
+  await act('create-room');
   await click('[data-act=room-mode][data-mode="4"]');
-  await act('create-prepared-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   await act('add-bot');
   await evaluate(`(() => {
     const select=document.querySelector('[data-bot]');

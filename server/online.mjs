@@ -6,9 +6,11 @@ import {mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {Match, cards, deckCodec, people, randomAnswer} from './engine.mjs';
 import {projectMatch} from './view.mjs';
+import {VERSION} from './version.mjs';
+import '../game/card-backs.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-const CARD_BACKS = new Set(['classic', 'lattice', 'seal']);
+const CARD_BACKS = new Set(globalThis.MYSTERY_CARD_BACKS.map(back => back.id));
 const MAX_BODY = 64 * 1024;
 const BOT_DECKS = [
   [1, 6, 7, 12, 17, 26, 32, 34, 35, 38],
@@ -66,6 +68,7 @@ function lobbyState(room, member) {
     members: room.members.map(entry => ({
       ...memberView(entry),
       host: entry.id === room.hostId,
+      ...(entry.bot && member.id===room.hostId ? {deckIndex:entry.deckIndex} : {}),
     })),
     canStart,
     startBlock,
@@ -107,6 +110,7 @@ function gameState(room, member) {
     status: room.status,
     selfId: member.id,
     view,
+    requestId: request ? room.requestSeq : null,
     clock,
     finishedAt: room.finishedAt || null,
   };
@@ -393,7 +397,7 @@ export class OnlineHub {
     this.touch(room);
   }
 
-  submitFromMember(room, member, answer) {
+  submitFromMember(room, member, answer, requestId) {
     const seat = room.members.findIndex(entry => entry.id === member.id);
     const match = room.match;
     if (room.status !== 'playing' || !match) throw Error('房间不在对局中。');
@@ -403,6 +407,8 @@ export class OnlineHub {
       if (!player || player.dead) throw Error('你已经淘汰，不能投降。');
       return this.submitSurrender(room, member, seat);
     }
+    if (!Number.isSafeInteger(requestId) || requestId!==room.requestSeq)
+      throw Error('这个行动窗口已结束，请根据当前牌桌重新选择。');
     const request = match.request;
     if (!request) throw Error('当前没有可响应的操作。');
     if (request.seat !== seat) throw Error('还没有轮到你行动。');
@@ -522,7 +528,7 @@ export class OnlineHub {
     });
     try {
       if (parts[0] === 'health' && req.method === 'GET') {
-        this.json(res, 200, {ok: true, rooms: this.rooms.size});
+        this.json(res, 200, {ok: true, version:VERSION, rooms: this.rooms.size});
         return true;
       }
       if (parts.length === 1 && parts[0] === 'rooms' && req.method === 'POST') {
@@ -651,6 +657,29 @@ export class OnlineHub {
         return true;
       }
 
+      if (parts[2] === 'loadout' && req.method === 'POST') {
+        if (room.status !== 'lobby') return this.fail(res,409,'对局已经开始。'),true;
+        const body = await this.readJson(req);
+        const target = body.memberId ? room.members.find(entry=>entry.id===body.memberId) : member;
+        if (!target || (target.id!==member.id && (!target.bot || member.id!==room.hostId)))
+          return this.fail(res,403,'只能调整自己的卡组，房主可以调整机器人卡组。'),true;
+        let deck;
+        if (body.random && target.bot) {
+          deck=BOT_DECKS[randomInt(BOT_DECKS.length)].flatMap(id=>[{id,blood:false},{id,blood:false}]);
+        } else {
+          try { deck=cleanDeck(body.deck); }
+          catch(error) { return this.fail(res,400,error.message),true; }
+        }
+        target.deck=deck;
+        target.deckName=String(body.deckName || '随机普通卡组').slice(0,40);
+        target.cardBack=CARD_BACKS.has(body.cardBack)?body.cardBack:'classic';
+        if (target.bot) target.deckIndex=body.random?undefined:Number(body.deckIndex);
+        else target.ready=false;
+        this.bump(room);this.broadcast(room);
+        this.json(res,200,this.stateFor(room,member));
+        return true;
+      }
+
       if (parts[2] === 'ready' && req.method === 'POST') {
         if (room.status !== 'lobby') return this.fail(res, 409, '对局已经开始。'), true;
         const body = await this.readJson(req);
@@ -748,7 +777,7 @@ export class OnlineHub {
         if (room.status !== 'playing') return this.fail(res, 409, '当前不在对局中。'), true;
         const body = await this.readJson(req);
         try {
-          this.submitFromMember(room, member, body.answer);
+          this.submitFromMember(room, member, body.answer, body.requestId);
         } catch (error) {
           return this.fail(res, 400, error.message), true;
         }

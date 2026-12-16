@@ -16,16 +16,20 @@ async function snap(name) {
 }
 try {
   await cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`
+    for(const key of ['mystery.solo.player.v1','mystery.solo.review.player.v1'])
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({name:'界面校对',avatar:0,muted:true}));
+  `});
   await cdp('Page.navigate',{url:process.env.DUEL_URL||new URL('../index.html',import.meta.url).href});
-  for(let i=0;i<100&&!(await count('[data-act=local-room]'));i++)await pause(50);
+  for(let i=0;i<100&&!(await count('[data-act=create-room]'));i++)await pause(50);
   assert.match(await text(),/创建房间/);
   assert.match(await text(),/加入房间/);
   assert.equal(await count('[data-act=tutorial]'),0);
   await snap('home');
-  await act('local-room');await snap('prepare');
+  await act('create-room');await snap('prepare');
   for (const size of [2,3,4]) {
     await click('[data-act=room-mode][data-mode="'+size+'"]');
-    await act('create-prepared-room');
+    if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
     assert.equal(await count('.room-open-slot'),size-1);
     assert.ok(await evaluate('document.querySelector("[data-act=start-game]").disabled'));
     await act('add-bot');
@@ -58,7 +62,7 @@ try {
   await input('#wf-room-code','ABCD');
   await act('submit-join');
   await pause(300);
-  assert.match(await text(),/联机服务尚未接入/);
+  assert.match(await text(),/联机服务尚未接入|房间不存在或已结束/);
   assert.equal(await evaluate('document.getElementById("wf-room-code").value'),'ABCD');
   await snap('join');
   await act('back');

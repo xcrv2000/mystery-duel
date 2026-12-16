@@ -20,13 +20,13 @@ async function wait(selector){for(let i=0;i<100;i++){if(await evaluate('Boolean(
 const screens=[];
 try{
   await cdp('Emulation.setDeviceMetricsOverride',{width:1280,height:1000,deviceScaleFactor:1,mobile:false});
-  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:'localStorage.setItem("mystery.solo.player.v1",'+JSON.stringify(JSON.stringify(player))+')'});
+  await cdp('Page.addScriptToEvaluateOnNewDocument',{source:'for(const key of ["mystery.solo.player.v1","mystery.solo.review.player.v1"])localStorage.setItem(key,'+JSON.stringify(JSON.stringify(player))+')'});
   for(const base of [live,demo]){
     await cdp('Page.navigate',{url:base+'/'});
     await wait('[data-act=create-room]');
-    await act(base===live?'local-room':'create-room');await click('[data-act=room-mode][data-mode="2"]');
+    await act('create-room');await click('[data-act=room-mode][data-mode="2"]');
     const result={prepare:await normalized('.wf-page')};
-    await act('create-prepared-room');await act('add-bot');
+    if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');await act('add-bot');
     result.room=await normalized('.wf-page');
     await click('[data-page=roomdeck]');
     result.deckChoice=await normalized('.wf-floating');
@@ -48,7 +48,7 @@ try{
   assert.deepEqual(screens[1],screens[0],'两版的共用界面与文案一致');
   await act('back');await act('create-room');
   await click('[data-act=room-mode][data-mode=tutorial]');
-  await act('create-prepared-room');
+  if(await evaluate(`Boolean(document.querySelector('[data-act=room-connection][data-mode=local]'))`))await click('[data-act=room-connection][data-mode=local]');await act('create-prepared-room');
   await wait('[data-screen=lessonletter]');
   assert.ok(await evaluate('location.pathname.startsWith("/play/")'));
   await act('lesson-next');
