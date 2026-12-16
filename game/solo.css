@@ -226,6 +226,37 @@ html.game-viewport {
     pointer-events: none;
   }
 }
+/* Keep signup usable in short desktop windows, browser zoom and landscape.
+   Only the form content scrolls; the game shell and submit button stay put. */
+#mystery-wireframe-review.ap-game #wr-phone {
+  @container phone (max-height: 600px) {
+    & .wf-page[data-screen='welcome'] {
+      & .wf-top {
+        min-height: 48px;
+        padding: 8px 14px;
+      }
+      & .wf-content {
+        padding: 12px 14px;
+        gap: 14px;
+      }
+      & .wf-content > h1 {
+        font-size: 21px;
+      }
+      & .wf-grid [data-act='avatar'] .gx-avatar {
+        width: 54px;
+        max-width: 100%;
+      }
+      & .wf-footer {
+        padding: 8px 14px;
+      }
+    }
+  }
+  @container phone (max-height: 360px) {
+    & .wf-page[data-screen='welcome'] .wf-content > h1 {
+      display: none;
+    }
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

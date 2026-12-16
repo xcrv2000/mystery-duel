@@ -17,11 +17,55 @@ async function wait(t,expression){for(let i=0;i<140;i++){if(t.errors.length)thro
 async function act(t,name){await wait(t,`(()=>{const el=document.querySelector('[data-act="${name}"]');return el && !el.disabled})()`);await t.click(`[data-act="${name}"]`);}
 const screen=(t,name)=>wait(t,`Boolean(document.querySelector('.wf-page[data-screen="${name}"]'))`);
 async function sign(t,name){await screen(t,'welcome');await t.input('#wf-name',name);await act(t,'save-profile');}
+async function checkSignupLayout(t){
+  await screen(t,'welcome');
+  // Include the short Edge window from the report at normal desktop zoom.
+  for(const [width,height] of [[627,244],[570,222],[844,390],[1024,600],[1280,720],[1920,1080],[320,568],[390,844]]){
+    await t.cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
+    await t.evaluate(`document.querySelector('.wf-content').scrollTop=0`);
+    await pause(60);
+    const layout=await t.evaluate(`(()=>{
+      const content=document.querySelector('.wf-content'),name=document.querySelector('#wf-name'),button=document.querySelector('[data-act=save-profile]');
+      const c=content.getBoundingClientRect(),n=name.getBoundingClientRect(),b=button.getBoundingClientRect();
+      const hit=el=>{const r=el.getBoundingClientRect();return el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));};
+      return {nameVisible:n.top>=c.top&&n.bottom<=c.bottom,editable:hit(name),submitVisible:b.top>=0&&b.bottom<=innerHeight&&hit(button),footerTop:b.top,contentX:c.x+c.width/2,contentY:c.y+c.height/2,overflow:content.scrollHeight>content.clientHeight};
+    })()`);
+    assert.ok(layout.nameVisible&&layout.editable&&layout.submitVisible,'笔名和进入游戏按钮完整可操作：'+width+'×'+height);
+    await t.cdp('Input.dispatchMouseEvent',{type:'mouseWheel',x:layout.contentX,y:layout.contentY,deltaX:0,deltaY:1000});
+    await pause(80);
+    const after=await t.evaluate(`(()=>{
+      const content=document.querySelector('.wf-content'),button=document.querySelector('[data-act=save-profile]');
+      return {top:content.scrollTop,footerTop:button.getBoundingClientRect().top,pageTop:scrollY};
+    })()`);
+    assert.equal(after.footerTop,layout.footerTop,'滚动表单不移动进入游戏按钮');
+    assert.equal(after.pageTop,0,'游戏外层保持固定');
+    if(layout.overflow)assert.ok(after.top>0,'矮窗口可用滚轮翻阅表单');
+    assert.ok(await t.evaluate(`(()=>{
+      const content=document.querySelector('.wf-content');
+      return [...document.querySelectorAll('[data-act=avatar]')].every(button=>{
+        const c=content.getBoundingClientRect(),r=button.getBoundingClientRect();
+        content.scrollTop+=r.y+r.height/2-c.y-c.height/2;
+        const visible=button.getBoundingClientRect();
+        return button.contains(document.elementFromPoint(visible.x+visible.width/2,visible.y+visible.height/2));
+      });
+    })()`),'所有头像均可在表单内滚动到并点击');
+  }
+  await t.cdp('Emulation.setDeviceMetricsOverride',{width:627,height:244,deviceScaleFactor:1,mobile:false});
+  await t.evaluate(`document.querySelector('.wf-content').scrollTop=0`);
+  const point=await t.evaluate(`(()=>{const r=document.querySelector('#wf-name').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()`);
+  await t.cdp('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',buttons:1,clickCount:1,...point});
+  await t.cdp('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});
+  await t.cdp('Input.insertText',{text:'Edge校验'});
+  assert.equal(await t.evaluate(`document.querySelector('#wf-name').value`),'Edge校验','矮窗口中可直接点击并输入笔名');
+  if(process.env.DUEL_SCREENSHOTS){fs.mkdirSync('test/screens',{recursive:true});await t.screenshot('test/screens/edge-welcome-short.png');}
+}
 try{
   const a=await browser();
   await a.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`window.__csp=[];document.addEventListener('securitypolicyviolation',e=>__csp.push(e.violatedDirective));if(!localStorage.getItem('mystery.solo.player.v1'))localStorage.setItem('mystery.solo.player.v1',JSON.stringify({name:'  ',muted:true}));`});
   await a.cdp('Page.navigate',{url:base+'/'});
+  await checkSignupLayout(a);
   await sign(a,'房主');await screen(a,'home');
+  await a.cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   assert.equal(await a.evaluate(`document.querySelectorAll('[data-act=local-room]').length`),0);
   await a.evaluate(`window.__audio=DuelMusic.current.audio;window.__track=DuelMusic.current.current.id;window.__pageMarker='same-document'`);
   await act(a,'create-room');await screen(a,'prepare');
