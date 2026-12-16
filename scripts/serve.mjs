@@ -7,11 +7,13 @@ import {reviewStateHandler} from './review-state.mjs';
 import {faceMarkStateHandler,defaultFaceMarksPath} from './face-mark-state.mjs';
 import {serveAudio} from './audio-range.mjs';
 import {OnlineHub} from '../server/online.mjs';
+import {createImageValidators, IMAGE_EXTENSIONS} from './image-cache-headers.mjs';
 import '../game/catalog.js';
 
 // Explicit routes for the game and its annotation entry.
 const root = new URL('../',import.meta.url);
 const files = new Set([
+  'image-cache-worker.js','game/image-cache.js',
   'index.html','online.html','game/online.js', 'review.html','game/review.js','game/review.css',
   'game/catalog.js','game/card-backs.js','game/card-overlays.js','game/rules.js','game/effects.js','game/tutorial.js','game/skin.js',
   'game/views.js','game/app.js','game/solo.css','game/shared-ui.css','game/room-views.js','game/identity.js','game/releases.js','game/rule-sections.js',
@@ -34,6 +36,7 @@ export function createGameServer({reviewStatePath=fileURLToPath(new URL('../game
 const review=reviewStateHandler(reviewStatePath);
 const marks=faceMarkStateHandler(faceMarksPath);
 const online=new OnlineHub();
+const imageValidators=createImageValidators();
 const server=createServer((req,res) => {
   let file;
   try {
@@ -50,9 +53,11 @@ const server=createServer((req,res) => {
   const stat = statSync(path,{throwIfNoEntry:false});
   if (!stat) { res.writeHead(404).end();return; }
   const ext = extname(path);
+  const image = IMAGE_EXTENSIONS.has(ext) ? imageValidators(req,path,stat) : null;
+  if(image?.notModified){res.writeHead(304,image.headers).end();return;}
   res.writeHead(200,{
     'Content-Type':types[ext], 'Content-Length':stat.size,
-    'Cache-Control':ext==='.png'?'private, max-age=86400':'no-store'
+    'Cache-Control':'no-store', ...image?.headers
   });
   if (req.method==='HEAD') res.end();
   else createReadStream(path).on('error',()=>res.destroy()).pipe(res);

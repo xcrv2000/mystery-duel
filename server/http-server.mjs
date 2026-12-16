@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {OnlineHub} from './online.mjs';
 import {VERSION} from './version.mjs';
 import {serveAudio} from '../scripts/audio-range.mjs';
+import {createImageValidators, IMAGE_EXTENSIONS} from '../scripts/image-cache-headers.mjs';
 import '../game/catalog.js';
 import '../game/music-catalog.js';
 
@@ -38,6 +39,8 @@ const TYPES = {
 export const PRODUCTION_ASSETS = new Set([
   'index.html',
   'online.html',
+  'image-cache-worker.js',
+  'game/image-cache.js',
   'game/catalog.js',
   'game/card-backs.js',
   'game/card-overlays.js',
@@ -131,6 +134,7 @@ export function createProductionServer({
   const rootAbs = resolve(root);
   validateProductionAssets(rootAbs);
   const hub = suppliedHub || new OnlineHub({dataDir, botDelayMs});
+  const imageValidators = createImageValidators();
 
   const server = createServer(async (req, res) => {
     securityHeaders(res);
@@ -233,12 +237,17 @@ export function createProductionServer({
       res.end();
       return;
     }
+    const image = IMAGE_EXTENSIONS.has(ext) ? imageValidators(req, filePath, stat) : null;
+    if (image?.notModified) {
+      res.writeHead(304, image.headers);
+      res.end();
+      return;
+    }
     res.writeHead(200, {
       'Content-Type': type,
       'Content-Length': stat.size,
-      'Cache-Control': ['.png', '.svg', '.jpg', '.jpeg', '.webp'].includes(ext)
-        ? 'public, max-age=86400'
-        : 'no-store',
+      'Cache-Control': 'no-store',
+      ...image?.headers,
     });
     if (req.method === 'HEAD') {
       res.end();

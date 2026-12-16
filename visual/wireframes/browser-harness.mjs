@@ -3,8 +3,9 @@ import path from 'node:path';
 import os from 'node:os';
 import {spawn} from 'node:child_process';
 export const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-export async function createBrowserHarness(){
- const root=path.resolve(os.tmpdir()),profile=fs.mkdtempSync(path.join(root,'codex-wireframe-v02-'));
+export async function createBrowserHarness({profileDirectory}={}){
+ const root=path.resolve(os.tmpdir()),profile=profileDirectory || fs.mkdtempSync(path.join(root,'codex-wireframe-v02-'));
+ if(profileDirectory)fs.rmSync(path.join(profile,'DevToolsActivePort'),{force:true});
  const child=spawn('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',['--headless=new','--disable-gpu','--in-process-gpu','--no-sandbox','--no-first-run','--disable-extensions','--disable-background-networking','--remote-debugging-port=0',`--user-data-dir=${profile}`,'about:blank'],{windowsHide:true,stdio:'ignore'});
  let port;for(let i=0;i<100;i++){try{port=Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split('\n')[0]);break;}catch{await pause(100);}}
  if(!port){child.kill();throw Error('Browser did not start');}
@@ -19,6 +20,6 @@ export async function createBrowserHarness(){
  const navigate=async id=>{await evaluate(`(()=>{const el=document.querySelector('#wr-screen-picker');el.value=${JSON.stringify(id)};el.dispatchEvent(new Event('change',{bubbles:true}));})()`);await pause(10);};
  async function load(url){await cdp('Page.navigate',{url});for(let i=0;i<100;i++){if(await evaluate(`Boolean(document.querySelector('#we-tools'))`))return;await pause(30);}throw Error('Page did not initialize');}
  async function screenshot(file){const result=await cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(file,Buffer.from(result.data,'base64'));}
-async function close(){try{await cdp('Browser.close');}catch{}socket.close();child.kill();await pause(400);const absolute=path.resolve(profile);if(absolute.startsWith(root+path.sep)&&path.basename(absolute).startsWith('codex-wireframe-v02-'))try{fs.rmSync(absolute,{recursive:true,force:true});}catch{}}
+async function close({force=false}={}){if(!force)try{await cdp('Browser.close');}catch{}socket.close();child.kill();await pause(400);const absolute=path.resolve(profile);if(!profileDirectory&&absolute.startsWith(root+path.sep)&&path.basename(absolute).startsWith('codex-wireframe-v02-'))try{fs.rmSync(absolute,{recursive:true,force:true});}catch{}}
  await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Emulation.setDeviceMetricsOverride',{width:1024,height:1200,deviceScaleFactor:1,mobile:false});return {cdp,evaluate,click,input,navigate,load,screenshot,close,errors};
 }
