@@ -30,7 +30,7 @@ function randomAnswer(req, random = Math.random) {
       result[randomInt(random, result.length)].push(i);
     return result;
   }
-  if (kind === 'play' || kind === 'setup') {
+  if (kind === 'play' || kind === 'setup' || kind === 'redeploy') {
     // Sample action type first, so adding another opponent doesn't make ending
     // the turn arbitrarily unlikely. No card faces are needed to make decisions.
     const types = [...new Set(options.map(o => o.action))];
@@ -74,7 +74,7 @@ class Rules {
       player.deck = this.arrange(cards.map(({id:kind,blood}, i) =>
         hidden({key:id*20+i+1, id:kind, blood, owner:id})));
       player.fields = [0,1,2].map(index => ({
-        index, player, center:player.deck.shift(), mis:[], locked:false
+        index, player, center:player.deck.shift(), mis:[], locked:false, supportLocked:false
       }));
       return player;
     });
@@ -88,12 +88,12 @@ class Rules {
   }
   arrange(items) { return shuffle(items,this.random); }
   static restore({config,history,rulesVersion}) {
-    if (rulesVersion !== 2) throw Error('规则已更新，旧对局无法继续，请开始新对局');
+    if (rulesVersion !== 3) throw Error('规则已更新，旧对局无法继续，请开始新对局');
     const match = new this(config);
     for (const [answer, ms] of history) match.submit(answer, ms);
     return match;
   }
-  save() { return {rulesVersion:2, config:this.config, history:this.history}; }
+  save() { return {rulesVersion:3, config:this.config, history:this.history}; }
   log(text, cards = [], type = 'action', details = {}) {
     this.events.push({id:this.events.length+1,text,cards:cards.map(visible),type,turn:this.round,
       actor:this.turn?.id ?? null,...details});
@@ -133,7 +133,7 @@ class Rules {
   }
   defaultAnswer(req) {
     if (req.kind === 'order') return req.options.map((_,i) => i);
-    return ['setup','play','continue'].includes(req.kind) ? [0] : [];
+    return ['setup','play','redeploy','continue'].includes(req.kind) ? [0] : [];
   }
   *ask(p, kind, text, options, min=1, max=1, extra={}) {
     if (this.winner || p.dead) return [];
@@ -216,7 +216,7 @@ class Rules {
     if (this.tax.has(f) && this.turn.deck.length < 3) return false;
     return redirect || !this.blocked.get(f)?.some(q => !q.length || overlap(q,def(card).q));
   }
-  *action(p, setup) {
+  *action(p, setup, kind=setup?'setup':'play') {
     const options = [{action:'end'}];
     for (const card of p.hand) {
       for (const f of this.fields) {
@@ -225,7 +225,7 @@ class Rules {
           options.push({action:own?'place':'investigate', key:card.key, seat:f.player.id, field:f.index});
       }
     }
-    const [i] = yield* this.ask(p, setup?'setup':'play', '', options);
+    const [i] = yield* this.ask(p, kind, kind==='redeploy'?'伪造死亡时间 · 重新布置误导，或完成布置': '', options);
     if (p.dead || !i) return false;
     const choice = options[i];
     const f = this.players[choice.seat].fields[choice.field];
@@ -262,6 +262,7 @@ class Rules {
         p.bank = 300000;
         for (const f of p.fields) {
           f.locked = false;
+          f.supportLocked = false;
           if (f.center) for (const c of [f.center,...f.mis]) c.up = false;
         }
         this.draw(p,5-p.hand.length);
@@ -278,7 +279,7 @@ class Rules {
   // from its present controller. A moved trigger source cannot be moved twice.
   take(card) {
     if (this.inv?.attack === card) { this.inv.attack = null; return card; }
-    for (const f of this.fields) {
+    for (const f of this.players.flatMap(player=>player.fields)) {
       if (f.center === card) { f.center = null; return card; }
       if (f.mis.includes(card)) return remove(f.mis,card);
     }
@@ -383,7 +384,10 @@ class Rules {
       if (!f.mis.length) {
         ctx.target = f.center;
         this.reveal(f.center);
-        const support = yield* this.pick(p, '选择佐证',p.hand,{min:0,max:p.hand.length,kind:'support',allowEmpty:true});
+        const supportBlocked = !!f.supportLocked && f.player!==p;
+        const availableSupport = supportBlocked ? [] : p.hand;
+        const support = yield* this.pick(p, supportBlocked?'假密室 · 本现场禁止使用佐证，仅检验调查牌素质':'选择佐证',availableSupport,
+          {min:0,max:availableSupport.length,kind:'support',allowEmpty:true,supportBlocked});
         if (p.dead || this.winner) break;
         this.show(p,support,'佐证');
         const provided = new Set([...ctx.q,...support.flatMap(c=>def(c).q)]);

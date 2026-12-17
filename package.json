@@ -11,7 +11,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node scripts/serve.mjs",
-    "test": "node --test test/rules.test.mjs test/tutorial.test.mjs test/online.test.mjs test/online-projection.test.mjs test/identity.test.mjs test/music.test.mjs test/image-cache.test.mjs",
+    "test": "node --test test/rules.test.mjs test/tutorial.test.mjs test/online.test.mjs test/online-projection.test.mjs test/identity.test.mjs test/music.test.mjs test/image-cache.test.mjs test/revised-effects.test.mjs",
     "test:random": "node test/random.mjs 1000",
     "test:release": "node test/release.test.mjs",
     "test:online-load": "node test/online-load.mjs",

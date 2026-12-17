@@ -42,6 +42,7 @@ export const PRODUCTION_ASSETS = new Set([
   'image-cache-worker.js',
   'game/image-cache.js',
   'game/preferences.js','game/preferences.css','game/image-preload.js','game/action-animation.js',
+  'game/rule-hints.js',
   'game/catalog.js',
   'game/card-backs.js',
   'game/card-overlays.js',

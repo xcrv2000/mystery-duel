@@ -15,6 +15,7 @@ const root = new URL('../',import.meta.url);
 const files = new Set([
   'image-cache-worker.js','game/image-cache.js',
   'game/preferences.js','game/preferences.css','game/image-preload.js','game/action-animation.js',
+  'game/rule-hints.js',
   'index.html','online.html','game/online.js', 'review.html','game/review.js','game/review.css',
   'game/catalog.js','game/card-backs.js','game/card-overlays.js','game/rules.js','game/effects.js','game/tutorial.js','game/skin.js',
   'game/views.js','game/app.js','game/solo.css','game/shared-ui.css','game/room-views.js','game/identity.js','game/releases.js','game/rule-sections.js',

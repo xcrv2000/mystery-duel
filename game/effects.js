@@ -256,13 +256,22 @@ class Match extends Rules {
         break;
       }
       case 6:
-        yield* this.rearrange(d,(b?d.fields:[f]).filter(s=>s.center),prompt+'重新排列误导');
+        if(b){
+          const cards=d.fields.filter(site=>site.center).flatMap(site=>[...site.mis]);
+          for(const card of cards)this.hand(card,d);
+          this.log(d.name+' 收回了所有现场的误导',[],'recall',{actor:d.id,count:cards.length});
+          while(!this.winner&&!d.dead&&(yield* this.action(d,true,'redeploy'))){}
+        }else yield* this.rearrange(d,d.fields.filter(site=>site.center),prompt+'重新分配并排列所有现场的误导');
         break;
       case 12:
         if (b) {
           f.locked = true;
-          yield* this.rearrange(d,[f],prompt+'重新排列此现场误导');
-        } else this.banned.add(f);
+          if(here())this.bottom(t,d);
+          this.log(d.name+' 的现场'+'ⅠⅡⅢ'[f.index]+'禁止其他玩家调查，持续至其下一回合开始');
+        } else {
+          f.supportLocked = true;
+          this.log(d.name+' 的现场'+'ⅠⅡⅢ'[f.index]+'禁止其他玩家使用佐证，持续至其下一回合开始');
+        }
         break;
       case 20:
         if (b) {
@@ -361,13 +370,31 @@ class Match extends Rules {
         if (b) recall();
         break;
       }
-      case 31: case 33: {
+      case 31: {
+        if(!f.center)return;
+        f.withdrawn=true;
+        const center=f.center,mis=[...f.mis].reverse();
+        const pending=[];
+        if(b){
+          for(const card of [center,...mis])this.bottom(card,d);
+          this.log(d.name+' 将现场'+'ⅠⅡⅢ'[f.index]+'的中心和全部误导收回牌库，回合结束洗牌',[],'field-return',{actor:d.id,field:{seat:d.id,index:f.index}});
+        }else{
+          this.hand(center,d);
+          this.log(d.name+' 将现场'+'ⅠⅡⅢ'[f.index]+'的中心收回手牌',[],'field-return',{actor:d.id,field:{seat:d.id,index:f.index}});
+        }
+        if(!d.fields.some(site=>site.center))pending.push([d,'失去最后一处现场']);
+        if(ctx.field===f)ctx.stop=true;
+        if(!b)for(const card of mis){
+          if(this.winner)break;
+          yield* this.bury(card,card.up,false,pending);
+        }
+        yield* this.defeats(pending);
+        break;
+      }
+      case 33: {
         if (!f.center.up && (yield* this.yes(d,prompt+'揭示中心，施加本回合限制？'))) {
           this.reveal(f.center);
-          if (t.id===31) {
-            const locks = this.blocked.get(f) || [];
-            this.blocked.set(f,[...locks,b?[]:def(f.center).q]);
-          } else if (b) {
+          if (b) {
             this.tax.set(f,(this.tax.get(f)||0)+1);
             if (p.deck.length<3) ctx.stop = true;
           } else this.silenced.push(...def(f.center).q);

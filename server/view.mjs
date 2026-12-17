@@ -122,6 +122,8 @@ export function projectMatch(match, viewerSeat) {
           visibleFieldCard(card, seat, fieldIndex, layer + 1, viewerSeat),
         ),
         locked: !!field.locked,
+        supportLocked: !!field.supportLocked,
+        withdrawn: !!field.withdrawn,
         // A plain seat reference keeps the payload serializable; the browser
         // hydrates it back to the matching player object before rendering.
         playerId: viewPlayer.id,

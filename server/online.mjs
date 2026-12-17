@@ -291,7 +291,7 @@ export class OnlineHub {
           bot: member.bot,
           deck: member.deck,
         })),
-        rulesVersion: 2,
+        rulesVersion: match.save().rulesVersion,
         config: match.config,
         history: match.history,
         events: match.events,

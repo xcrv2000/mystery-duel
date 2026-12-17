@@ -11,6 +11,13 @@
   & .gx-settings-preview {display:flex; gap:14px; align-items:center; padding:12px; border:1px solid var(--blue)}
   & .gx-settings-preview .gx-card {width:calc(48px * var(--card-scale,1)); height:auto; flex:none}
   & .gx-settings-preview p {margin-top:5px}
+  & .gx-support-block {padding:8px;border-left:3px solid var(--blue);line-height:1.6}
+  & .ar-projection-row[data-support-locked=true] {border-style:solid;opacity:.8;background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--blue),transparent 91%) 9px 18px)}
+  & .gx-support-lock {display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:5px;min-width:100%;padding:8px}
+  & .gx-support-lock svg {width:25px;height:25px;fill:none;stroke:var(--blue);stroke-width:1.6;flex:none}
+  & .gx-support-lock strong {color:var(--blue)}
+  & .gx-support-lock small {font-size:calc(11px * var(--font-scale,1))}
+  & .ar-redeploy-notice {top:35%;max-width:280px;line-height:1.6}
   & .gx-log-list {display:flex; flex-direction:column; gap:9px; list-style:none; padding:0; margin:0}
   & .gx-log-list li {border-bottom:1px solid #96ecff3b; padding:0 0 10px; line-height:1.65}
   & .gx-log-list small {display:block; color:var(--dim); margin-bottom:3px}

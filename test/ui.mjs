@@ -163,7 +163,7 @@ try {
   assert.match(await body(),/你赢了/);
   await snap('victory');
   // Resume at an actual response in the computer's turn.
-  const defense=setup(deal([1,7,8,-6,5],[3,7,8,25]),[[0,0,0],[0,1,0]]);
+  const defense=setup(deal([1,7,8,6,5],[3,7,8,25]),[[0,0,0],[0,1,0]]);
   defense.submit([0]);
   investigate(defense,0,0);
   assert.equal(defense.request.kind,'move');

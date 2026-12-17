@@ -36,7 +36,7 @@
   function fitPanels() {
     const root=phone.closest('#mystery-wireframe-review');
     const enlarged=root.dataset.fontSize && root.dataset.fontSize!=='normal';
-    for(const panel of phone.querySelectorAll('.ar-target-cue,.ar-card-picker,.ar-support,.ar-rearrange,.ar-investigation')){
+    for(const panel of phone.querySelectorAll('.ar-target-cue,.ar-card-picker,.ar-support,.ar-rearrange,.ar-investigation,.ar-redeploy-notice')){
       if(!enlarged){
         if(panel.dataset.sizeFitted){
           for(const key of ['top','bottom','left','right','transform','min-height','max-height','max-width','overflow-y'])panel.style.removeProperty(key);
@@ -52,17 +52,21 @@
       const start=sideHand?Math.max(seats.bottom+5,...labels)+5:seats.bottom+5;
       const end=sideHand?turn.top-8:hand.top-8,available=Math.max(40,end-start);
       panel.style.minHeight='0';panel.style.maxHeight=available+'px';panel.style.overflowY='auto';
-      const rect=panel.getBoundingClientRect();
-      const top=Math.max(start,Math.min(rect.top,end-Math.min(rect.height,available)));
-      panel.style.top=(top-base.top)+'px';panel.style.bottom='auto';
-      panel.style.transform=panel.classList.contains('ar-investigation')?'none':'translateX(-50%)';
       if(sideHand){
         panel.style.maxWidth=Math.max(100,hand.left-base.left-20)+'px';
         panel.style.left=panel.classList.contains('ar-investigation')?'8px':(hand.left-base.left)/2+'px';
         panel.style.right='auto';
+        panel.style.transform=panel.classList.contains('ar-investigation')?'none':'translateX(-50%)';
       }else{
         for(const key of ['left','right','max-width'])panel.style.removeProperty(key);
+        // Support and rearrange panels already use left/right insets. Applying
+        // a centering transform to them would cut half the window off-screen.
+        panel.style.transform=panel.matches('.ar-investigation,.ar-support,.ar-rearrange')?'none':'translateX(-50%)';
       }
+      panel.style.bottom='auto';
+      const rect=panel.getBoundingClientRect();
+      const top=Math.max(start,Math.min(rect.top,end-Math.min(rect.height,available)));
+      panel.style.top=(top-base.top)+'px';
       panel.dataset.sizeFitted='true';
     }
   }

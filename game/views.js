@@ -189,7 +189,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     const d = S.detail,
       definition = c(d.id),
       canAct = d.context === 'hand' && !S.waiting && !S.spectating &&
-        ['setup', 'play'].includes(S.match.request.kind);
+        ['setup', 'play', 'redeploy'].includes(S.match.request.kind);
     const mode = d.previewBlood ?? d.blood;
     const shownBlood = d.context === 'library' ? mode : d.blood;
     const effects = [
@@ -204,7 +204,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
       (canAct
         ? footer(
             B('布置', 'use-place') +
-              (S.setup
+              (S.setup || S.match.request.kind==='redeploy'
                 ? ''
                 : B(
                     S.match.investigationUsed ? '本回合已调查' : '调查',
@@ -305,7 +305,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
       targeting() &&
       S.target === index &&
       (S.action === 'investigate' ? seat === S.opponent + 1 : seat === 0);
-    return `<article class="vr-column ${validTarget ? 'targetable' : ''} ${chosen ? 'selected-field' : ''} ${!field.center ? 'solved' : ''}" data-act="board-field" data-seat="${seat}" data-field="${index}" data-targetable="${validTarget}" data-ui="table.${zone}.field.${index}"><button type="button" class="vr-column-label" data-act="board-field" data-seat="${seat}" data-field="${index}" ${!field.center ? 'disabled' : ''}>现场${['Ⅰ', 'Ⅱ', 'Ⅲ'][index]}<small>${!field.center ? '已侦破' : mis.length ? ' ' + mis.length : ''}</small></button><div class="vr-stack-scroller"><div class="vr-stack-inner" data-card-count="${shown.length}">${!field.center ? '' : shown.map((card, order) => (folded && order === 1 ? `<button type="button" class="vr-fold" data-act="fold-scene" data-seat="${seat}" data-field="${index}">剩余 ${mis.length - 1} 张</button>` : '') + tableauCard(card, { seat, index, order, center: order === 0, known: card.known, publicCard: card.up })).join('')}</div></div></article>`;
+    return `<article class="vr-column ${validTarget ? 'targetable' : ''} ${chosen ? 'selected-field' : ''} ${!field.center ? 'solved' : ''}" data-act="board-field" data-seat="${seat}" data-field="${index}" data-targetable="${validTarget}" data-ui="table.${zone}.field.${index}"><button type="button" class="vr-column-label" data-act="board-field" data-seat="${seat}" data-field="${index}" ${!field.center ? 'disabled' : ''}>现场${['Ⅰ', 'Ⅱ', 'Ⅲ'][index]}<small>${!field.center ? field.withdrawn ? '已撤回' : '已侦破' : mis.length ? ' ' + mis.length : ''}</small></button><div class="vr-stack-scroller"><div class="vr-stack-inner" data-card-count="${shown.length}">${!field.center ? '' : shown.map((card, order) => (folded && order === 1 ? `<button type="button" class="vr-fold" data-act="fold-scene" data-seat="${seat}" data-field="${index}">剩余 ${mis.length - 1} 张</button>` : '') + tableauCard(card, { seat, index, order, center: order === 0, known: card.known, publicCard: card.up })).join('')}</div></div></article>`;
   }
   function arenaHTML(zone) {
     const north = zone === 'north',
@@ -519,6 +519,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
   function aidHTML() {
     if (S.page === 'effectmove') return rearrangeHTML();
     if (targeting()) return targetCue();
+    if(S.match.request.kind==='redeploy')return S.waiting?'':`<section class="ar-panel ar-redeploy-notice" role="status"><strong>重新布置误导</strong><p>可使用原手牌和刚收回的误导，任意布置到自己的现场；也可以零张结束。完成后，继续原玩家的回合。</p></section>`;
     if (!S.inv) return S.tutorial ? lessonGuide() : '';
     if (needsResponse())
       return `<section class="ar-panel ar-response" role="alert"><strong>需要你行动</strong>${B('选择效果', 'respond-now', 'main small')}</section>`;
@@ -534,14 +535,14 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
         ...S.hand.filter((card) => S.support.includes(card.key)).flatMap((card) => c(card.id).q),
       ];
       const missing = needed.filter((q) => !provided.includes(q));
-      return `<section class="ar-panel ar-support" aria-label="佐证辅助窗"><div class="ar-heading"><strong>${esc(c(field.center.id).name)}</strong>${B('—', 'collapse-ar', 'quiet small', 'aria-label="收起辅助窗"')}</div>${S.tutorial ? '<p class="lesson-note">破解中心诡计需要你展示全部需求的素质。点击手牌向对手进行展示，以证明你拥有破解中心诡计的全部素质。</p>' : ''}<div class="ar-support-target">${projectionButton(field.center, '中心')}<div class="ar-coverage">${needed.map((value) => (skin ? skin.quality(value, provided.includes(value) ? 'covered' : 'missing') : `<span class="${provided.includes(value) ? 'covered' : 'missing'}">${provided.includes(value) ? '✓' : '缺'} ${value}</span>`)).join('')}</div></div><div class="ar-projection-row" aria-label="已选佐证">${
+      return `<section class="ar-panel ar-support" aria-label="佐证辅助窗"><div class="ar-heading"><strong>${esc(c(field.center.id).name)}</strong>${B('—', 'collapse-ar', 'quiet small', 'aria-label="收起辅助窗"')}</div>${S.match.request.supportBlocked ? '<p class="gx-support-block" role="status">受「假密室」限制，本次不能使用佐证，只检验调查牌本身的素质。</p>' : ''}${S.tutorial ? '<p class="lesson-note">破解中心诡计需要你展示全部需求的素质。点击手牌向对手进行展示，以证明你拥有破解中心诡计的全部素质。</p>' : ''}<div class="ar-support-target">${projectionButton(field.center, '中心')}<div class="ar-coverage">${needed.map((value) => (skin ? skin.quality(value, provided.includes(value) ? 'covered' : 'missing') : `<span class="${provided.includes(value) ? 'covered' : 'missing'}">${provided.includes(value) ? '✓' : '缺'} ${value}</span>`)).join('')}</div></div><div class="ar-projection-row" aria-label="已选佐证" role="group" data-support-locked="${Boolean(S.match.request.supportBlocked)}" aria-disabled="${Boolean(S.match.request.supportBlocked)}">${
         S.support
           .map((key) => {
             const card = S.hand.find((card) => card.key === key);
             return `<button type="button" class="ar-support-projection" data-act="support-toggle" data-key="${key}" aria-label="取消${c(card.id).name}的佐证">${projection(card)}</button>`;
           })
-          .join('') || '<span class="ar-empty-slot">请从手牌中选择佐证</span>'
-      }</div><div class="ar-buttons">${B(missing.length ? '素质不足，确认检验' : '提交检验', 'submit-support', 'main')}</div></section>`;
+          .join('') || (S.match.request.supportBlocked ? '<span class="ar-empty-slot gx-support-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3"/></svg><strong>佐证区域已封锁</strong><small>不能加入佐证，仍可检验调查牌</small></span>' : '<span class="ar-empty-slot">请从手牌中选择佐证</span>')
+      }</div><div class="ar-buttons">${B(S.match.request.supportBlocked ? '仅以调查牌检验' : missing.length ? '素质不足，确认检验' : '提交检验', 'submit-support', 'main')}</div></section>`;
     }
 
     const current = S.inv.target,
@@ -558,6 +559,8 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
       ? '观战中'
       : respond
         ? '需要你行动'
+        : req.kind==='redeploy'
+          ? S.waiting ? playerName(req.seat)+'重新布置' : '重新布置误导'
         : S.setup
           ? req.kind === 'refill' ? '补牌完成' : '出题'
           : S.waiting
@@ -568,6 +571,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     else if (targeting()) action = B('取消选择', 'cancel-target', 'small');
     else if (respond) action = B('立即响应', 'respond-now', 'main small');
     else if (req.kind === 'refill') action = B('跳到最后一回合', 'to-final', 'main small');
+    else if (req.kind === 'redeploy' && !S.waiting) action = B('完成重新布置', 'finish-redeploy', 'main small');
     else if (S.setup) action = B('完成出题', 'finish-setup', 'main small', S.tutorial && !g.placed ? 'disabled' : '');
     else if (req.kind === 'play' && !S.waiting) action = B('结束回合', 'end-turn', 'small');
     else
@@ -732,7 +736,8 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
   }
   function settingsView() {
     const prefs = DuelPreferences.value;
-    return `<section class="gx-settings-section"><h3>字体与卡牌大小</h3><div class="gx-settings-options" role="group" aria-label="字体与卡牌大小">${Object.entries(DuelPreferences.sizes).map(([value,size])=>B(size.label,'set-font-size','small',`data-value="${value}" aria-pressed="${prefs.fontSize===value}"`)).join('')}</div><small>文字和卡牌一起放大，空间不足时在手牌、现场区域内滑动。</small></section><section class="gx-settings-section"><h3>配色模式</h3><div class="gx-settings-options" role="group" aria-label="配色模式">${Object.entries(DuelPreferences.colors).map(([value,label])=>B(label,'set-color-mode','small',`data-value="${value}" aria-pressed="${prefs.colorMode===value}"`)).join('')}</div></section><div class="gx-settings-preview">${face(1,'设置预览')}<div><strong>阅读与卡牌预览</strong><p>每回合最多发起一次调查。设置会保存在本机。</p></div></div>`;
+    S.ruleTip ||= DuelRuleHints.next();
+    return `<section class="gx-settings-section"><h3>字体与卡牌大小</h3><div class="gx-settings-options" role="group" aria-label="字体与卡牌大小">${Object.entries(DuelPreferences.sizes).map(([value,size])=>B(size.label,'set-font-size','small',`data-value="${value}" aria-pressed="${prefs.fontSize===value}"`)).join('')}</div><small>文字和卡牌一起放大，空间不足时在手牌、现场区域内滑动。</small></section><section class="gx-settings-section"><h3>配色模式</h3><div class="gx-settings-options" role="group" aria-label="配色模式">${Object.entries(DuelPreferences.colors).map(([value,label])=>B(label,'set-color-mode','small',`data-value="${value}" aria-pressed="${prefs.colorMode===value}"`)).join('')}</div></section><div class="gx-settings-preview">${face(1,'设置预览')}<div><strong>阅读与卡牌预览</strong><p data-rule-tip-id="${S.ruleTip.id}" aria-live="polite">${esc(S.ruleTip.text)}</p></div></div>`;
   }
   function view(id) {
     if (['lessonletter','lessontour','lessonflow'].includes(id)) return lessonIntro(id);

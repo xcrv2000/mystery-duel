@@ -199,7 +199,7 @@ test('血染密文未支付时留场翻回，已知记录保留',()=>{
   assert.equal(g.grave.length,1);
 });
 test('回合外重排保持中心，拒绝重复选牌',()=>{
-  const g=setup(deal([1,7,8,-6,5],[3,7,8,25]),[[0,0,0],[0,1,0]]);
+  const g=setup(deal([1,7,8,6,5],[3,7,8,25]),[[0,0,0],[0,1,0]]);
   g.submit([0]);investigate(g,0,0);
   assert.equal(g.request.kind,'move');
   assert.throws(()=>g.submit([[0],[0],[]]));

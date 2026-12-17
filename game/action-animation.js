@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const phone=document.getElementById('wr-phone');
-  const captions={place:'布置误导',attack:'发起调查',grave:'进入墓地',show:'展示卡牌',draw:'抽牌',reveal:'翻开卡牌'};
+  const captions={place:'布置误导',attack:'发起调查',grave:'进入墓地',show:'展示卡牌',draw:'抽牌',reveal:'翻开卡牌',recall:'收回误导'};
   let generation=0;
   function center(element,base,fallback){
     if(!element)return fallback;

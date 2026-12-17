@@ -740,6 +740,7 @@
   }
   function toggleSupport(key) {
     if (!choosingSupport()) return;
+    if(S.match.request.supportBlocked){notice('受「假密室」限制，此中心不能使用佐证。');return;}
     const from = phone.querySelector(`[data-hand-key="${key}"]`)?.getBoundingClientRect(),
       adding = !S.support.includes(key);
     S.support = adding ? [...S.support, key] : S.support.filter((value) => value !== key);
@@ -1271,6 +1272,7 @@
       return;
     }
     if (action === 'menu') {
+      S.ruleTip=DuelRuleHints.next(S.ruleTip?.id);
       go('menu');
       return;
     }
@@ -1336,7 +1338,7 @@
       submit([1]);
       return;
     }
-    if (['continue-investigation', 'finish-setup', 'end-turn', 'skip'].includes(action)) {
+    if (['continue-investigation', 'finish-setup', 'finish-redeploy', 'end-turn', 'skip'].includes(action)) {
       submit([0]);
       return;
     }
