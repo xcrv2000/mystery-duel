@@ -41,6 +41,7 @@ export const PRODUCTION_ASSETS = new Set([
   'online.html',
   'image-cache-worker.js',
   'game/image-cache.js',
+  'game/preferences.js','game/preferences.css','game/image-preload.js','game/action-animation.js',
   'game/catalog.js',
   'game/card-backs.js',
   'game/card-overlays.js',
@@ -74,7 +75,9 @@ export const PRODUCTION_ASSETS = new Set([
   ...globalThis.MYSTERY_CARD_BACKS.filter(back => back.image).map(back => back.image),
   'visual/assets/ui/wordmark-v01.svg',
   ...globalThis.MYSTERY_CARDS.map(card => card.face),
+  ...globalThis.MYSTERY_CARDS.flatMap(card => card.preview ? [card.preview] : []),
   ...globalThis.MYSTERY_PEOPLE.map(person => person.portrait),
+  ...globalThis.MYSTERY_PEOPLE.flatMap(person => person.preview ? [person.preview] : []),
 ]);
 
 // A missing asset should stop deployment immediately, not appear as a broken

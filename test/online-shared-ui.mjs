@@ -102,10 +102,15 @@ try{
   }
   // While the host is offline, the second seat completes setup. SSE must
   // reconnect with the new host request rather than retaining the stale view.
+  await a.click('.vr-log-trigger');await wait(a,'Boolean(document.querySelector(".wf-floating[data-screen=actionlog]"))');
+  assert.match(await a.evaluate('document.querySelector(".gx-log-list").textContent'),/抽取/);
   await a.cdp('Network.enable');
   await a.cdp('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   await act(b,'finish-setup');await pause(300);
   await a.cdp('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
+  await wait(a,'Boolean(document.querySelector(".vr-seat .vr-ready.done"))');
+  assert.ok(await a.evaluate('Boolean(document.querySelector(".wf-floating[data-screen=actionlog]"))'),'联机更新不会关闭正在阅读的日志');
+  await a.click('.wf-floating[data-screen=actionlog] [data-act=back]');
   await act(a,'finish-setup');
   const saved=await a.evaluate(`(async()=>{await DuelOnline.api.surrender('${code}');return true})()`);
   assert.equal(saved,true);

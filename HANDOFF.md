@@ -12,6 +12,10 @@
 - 淘汰者可以查看自己的原手牌和现场并继续观战，不要把这当成应修复的信息泄露。
 - 曲库为 7 首。《The Best Is Yet to Come》和《What a Wonderful World》已删除。按实测整曲响度均衡音量；切换界面保留音频和歌名滚动位置。
 - 新增绯红手稿、窥见之眼、回环迷宫三款牌背，普通牌背及成就解锁仍保留。血染涂脸校准数据属于用户手动调整结果，不要覆盖。
+- 首页设置在头像左侧，音乐向左排列。三档字体／卡牌大小及经典红黑、柔和墨绿、暖纸浅色配色保存在本机；大卡牌使用局部滚动，辅助窗保持在头像与手牌之间。
+- 卡图和头像保留 PNG 母版，运行时优先用 WebP 副本；`python scripts/optimize-images.py` 后运行 `node scripts/catalog.mjs` 重新生成引用。空闲预加载限两个并发，省流量模式不预加载。
+- 单人、联机均提供公开行动日志、当前行动者高亮、自动视角和基础卡牌动画。暗中布置只动画牌背；联机不发送私有选项和隐藏牌面。完整动效与剧情教程列在 DEVELOPMENT_PLAN.md。
+- 全效果对照在 docs/卡牌效果对照表.md 与同名 CSV；06、12、31 的待修订效果仍保持原文，不能未经新文案确认改规则。
 
 ## 运行与部署
 
@@ -34,10 +38,10 @@ Caddy 保留前缀，SSE 路由先匹配，`flush_interval -1`。systemd 和 Cad
 
 ## 验证与边界
 
-执行 `npm test`、`npm run test:random`、`npm run test:release`、`npm run test:online-load`；Windows Edge 执行 `npm run test:ui`（14 组）。CI 覆盖 Linux Node.js 20/24、Bun 1.4.5、Windows Edge。
+执行 `npm test`、`npm run test:random`、`npm run test:release`、`npm run test:online-load`；Windows Edge 执行 `npm run test:ui`（16 组）。CI 覆盖 Linux Node.js 20/24、Bun 1.4.5、Windows Edge。
 
 本地已经用 Node.js 24.14.0 和 Bun 1.4.5 完成 10 桌 / 40 席位并发、40 条 SSE、完整对局和结束日志检查。这不代替目标服务器配置验证；本会话没有执行远端服务器部署。
 
-进行中的房间保存在内存，重启会丢失。完成日志保存在 `data/`。没有论坛登录、账号找回、云同步、跨设备恢复或完整客户端回放。联机出题按席位依次处理；断线仍按响应时间与长考池推进，SSE 自动重连；联机逐步文字事件留在服务端。
+进行中的房间保存在内存，重启会丢失。完成日志保存在 `data/`。没有论坛登录、账号找回、云同步、跨设备恢复或完整客户端回放。联机出题按席位依次处理；断线仍按响应时间与长考池推进，SSE 自动重连；联机仅下发公开行动日志，私有请求和完整操作历史留在服务端。
 
 改动视野投影后回归四座位、转手血染牌与暗牌隔离；改动联机前端后回归邀请、准备、换卡组、提交、重连和结算。保留严格 CSP，不加入内联脚本、内联样式或外部 CDN。

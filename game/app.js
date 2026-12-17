@@ -35,6 +35,7 @@
     }
   }
   const user = read(userKey) || {};
+  const preferences = DuelPreferences.init(storagePrefix + '.preferences.v1');
   const starter = (ids, blood = []) =>
     ids.flatMap((id) => Array.from({ length: 2 }, () => ({ id, blood: blood.includes(id) })));
   const S = {
@@ -116,6 +117,7 @@
     'updates',
     'replace',
     'hints',
+    'actionlog',
   ]);
   const isModal = (page) => modals.has(page);
   const targeting = () => S.page === 'target' && !!S.selected;
@@ -381,8 +383,8 @@
     });
     if (S.tutorial && !g.investigationUsed) S.handScroll = 0;
     beganAt = (reviewPausedAt || Date.now()) - ms;
-    if (g.inv?.field.player.id > 0) S.opponent = g.inv.field.player.id - 1;
-    else if (req.seat) S.opponent = req.seat - 1;
+    if (req.seat) S.opponent = req.seat - 1;
+    else if (g.inv?.field.player.id > 0) S.opponent = g.inv.field.player.id - 1;
     else if (g.turn?.id) S.opponent = g.turn.id - 1;
     if (req.kind === 'move' && !S.waiting) resetArrangement();
     S.page = S.setup ? 'setup' : req.kind === 'move' && !S.waiting ? 'effectmove' : 'battle';
@@ -392,6 +394,8 @@
     else if (needsResponse()) go('response');
     if (S.waiting) scheduleBot();
     if (!S.tutorial) announce();
+    window.dispatchEvent(new CustomEvent('duel:actions',{detail:{events:S.news || []}}));
+    DuelImagePreload.cards(S.hand.map(card=>card.id));
   }
   function hydrateOnlineView(raw) {
     const players = raw.players;
@@ -436,6 +440,14 @@
     online.connected = true;
     online.lobby = null;
     const g = hydrateOnlineView(state.view);
+    const heldPage = ['actionlog','menu','rules'].includes(S.page) ? S.page : null;
+    const freshMatch = online.lastEventId === undefined || (g.id !== undefined && online.matchId !== g.id);
+    const lastEvent = freshMatch ? 0 : online.lastEventId || 0;
+    const newEvents = (g.events || []).filter(event=>event.id>lastEvent);
+    if(freshMatch)S.actionLog=[];
+    online.matchId=g.id;
+    online.lastEventId=g.events.at(-1)?.id || lastEvent;
+    S.actionLog=[...(S.actionLog || []),...newEvents].slice(-1500);
     const me = g.players[0];
     const req = g.request;
     if (!req && !g.winner) {
@@ -446,7 +458,7 @@
     S.hand = me.hand;
     S.grave = g.grave;
     S.inv = g.inv;
-    S.news = [];
+    S.news = freshMatch ? [] : newEvents;
     S.toast = null;
     S.history = [];
     S.selected = null;
@@ -484,8 +496,8 @@
       readySeats: g.players.map(player => player.ready),
       turnSeat: req.seat,
     });
-    if (g.inv?.field.player.id > 0) S.opponent = g.inv.field.player.id - 1;
-    else if (req.seat) S.opponent = req.seat - 1;
+    if (req.seat) S.opponent = req.seat - 1;
+    else if (g.inv?.field.player.id > 0) S.opponent = g.inv.field.player.id - 1;
     else if (g.turn?.id) S.opponent = g.turn.id - 1;
     if (req.kind === 'move' && !S.waiting) resetArrangement();
     S.page = S.setup ? 'setup' : req.kind === 'move' && !S.waiting ? 'effectmove' : 'battle';
@@ -493,6 +505,10 @@
     render();
     if (me.dead && !S.spectating) go('eliminated');
     else if (needsResponse()) go('response');
+    else if(heldPage){S.history=[S.page];go(heldPage,{remember:false});}
+    announce();
+    window.dispatchEvent(new CustomEvent('duel:actions',{detail:{events:S.news}}));
+    DuelImagePreload.cards(S.hand.map(card=>card.id));
   }
 
   async function submitOnline(answer) {
@@ -785,6 +801,11 @@
       key = Number(button.dataset.key);
     const g = S.match,
       req = g?.request;
+    if (action === 'set-font-size' || action === 'set-color-mode') {
+      preferences.set(action === 'set-font-size' ? 'fontSize' : 'colorMode',button.dataset.value);
+      refreshIdentity();
+      return;
+    }
     if (action === 'tutorial') {
       startTutorial();
       return;

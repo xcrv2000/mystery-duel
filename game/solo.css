@@ -58,28 +58,28 @@ html.game-viewport {
       border-bottom: 1px solid #fff8ef55;
       background: #242228;
       color: var(--paper);
-      font-size: 13px;
+      font-size: calc(13px * var(--font-scale, 1));
     }
     max-width: none;
     height: clamp(590px, calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 960px);
     box-shadow: 0 0 55px #0009;
     & .gx-avatar.p0 {
-      background-image: url('../visual/assets/characters/c01-chunbai-guozao-concept-v01.png');
+      background-image: url('../visual/assets/characters/c01-chunbai-guozao-concept-v01.webp');
     }
     & .gx-avatar.p1 {
-      background-image: url('../visual/assets/characters/c02-boxi-concept-v02.png');
+      background-image: url('../visual/assets/characters/c02-boxi-concept-v02.webp');
     }
     & .gx-avatar.p2 {
-      background-image: url('../visual/assets/characters/c03-jin-xi-concept-v01.png');
+      background-image: url('../visual/assets/characters/c03-jin-xi-concept-v01.webp');
     }
     & .gx-avatar.p3 {
-      background-image: url('../visual/assets/characters/c04-mi-xiao-luo-concept-v01.png');
+      background-image: url('../visual/assets/characters/c04-mi-xiao-luo-concept-v01.webp');
     }
     & .gx-avatar.p4 {
-      background-image: url('../visual/assets/characters/c05-gairui-concept-v02.png');
+      background-image: url('../visual/assets/characters/c05-gairui-concept-v02.webp');
     }
     & .gx-avatar.p5 {
-      background-image: url('../visual/assets/characters/c06-wen-ren-xing-concept-v01.png');
+      background-image: url('../visual/assets/characters/c06-wen-ren-xing-concept-v01.webp');
     }
     & [data-card-back='classic'].wf-back-thumb,
     & .vr-table-card.back[data-card-back='classic'] {
@@ -141,7 +141,7 @@ html.game-viewport {
       gap: 12px;
       justify-content: flex-start;
       line-height: 1.5;
-      font-size: 14px;
+      font-size: calc(14px * var(--font-scale, 1));
       padding: 7px 10px;
       overflow-wrap: anywhere;
       min-height: 44px;
@@ -188,7 +188,7 @@ html.game-viewport {
       height: auto;
     }
     & .response-info strong {
-      font-size: 15px;
+      font-size: calc(15px * var(--font-scale, 1));
       font-weight: 600;
     }
     & .broadcast {
@@ -203,7 +203,7 @@ html.game-viewport {
       background: #031b26ed;
       color: var(--blue);
       border-block: 1px solid #49e6ff75;
-      font-size: 12px;
+      font-size: calc(12px * var(--font-scale, 1));
       line-height: 1.5;
       text-wrap: pretty;
     }
@@ -240,7 +240,7 @@ html.game-viewport {
         gap: 14px;
       }
       & .wf-content > h1 {
-        font-size: 21px;
+        font-size: calc(21px * var(--font-scale, 1));
       }
       & .wf-grid [data-act='avatar'] .gx-avatar {
         width: 54px;
@@ -305,17 +305,17 @@ html.game-viewport {
   }
   & .lesson-guide h3 {
     color: var(--blue);
-    font-size: 15px;
+    font-size: calc(15px * var(--font-scale, 1));
     margin-bottom: 3px;
   }
   & .lesson-guide h3 span {
-    font: 700 12px/1.5 var(--body);
+    font: 700 calc(12px * var(--font-scale, 1))/1.5 var(--body);
     letter-spacing: .05em;
     padding-right: 11px;
     color: var(--dim);
   }
   & .lesson-guide p, & .lesson-note {
-    font-size: 13px;
+    font-size: calc(13px * var(--font-scale, 1));
     line-height: 1.5;
   }
   & .lesson-guide .wf-button {
@@ -332,7 +332,7 @@ html.game-viewport {
   & .open-field {
     background: #062932;
     color: var(--blue);
-    font-size: 11px;
+    font-size: calc(11px * var(--font-scale, 1));
     padding: 2px 7px;
   }
   & .new-draw::after {
@@ -342,7 +342,7 @@ html.game-viewport {
     right: 0;
     background: var(--blue);
     color: var(--black);
-    font-size: 10px;
+    font-size: calc(10px * var(--font-scale, 1));
     font-weight: bold;
     padding: 2px 4px;
   }
@@ -354,7 +354,7 @@ html.game-viewport {
     grid-template-columns: auto 1fr;
   }
   & .wf-page:has(.lesson-recap) [data-act=practice] {grid-column: 1 / -1}
-  & .is-tutorial .ar-investigation .lesson-note {font-size: 12px}
+  & .is-tutorial .ar-investigation .lesson-note {font-size: calc(12px * var(--font-scale, 1))}
   & .is-tutorial .ar-investigation {top: 42%}
   @container phone (max-height: 730px) {
     & .is-tutorial {--hand-h: 144px; --turn-h: 51px}
@@ -365,7 +365,7 @@ html.game-viewport {
     & .is-tutorial .ar-support .ar-support-projection .ar-mini-card {height: 52px}
     & .is-tutorial .ar-support .ar-empty-slot {min-height: 50px}
     & .lesson-guide {padding: 6px 10px}
-    & .lesson-guide p, & .lesson-note {font-size: 12px}
+    & .lesson-guide p, & .lesson-note {font-size: calc(12px * var(--font-scale, 1))}
     & .is-tutorial .vr-hand-heading {height: 19px}
   }
 }

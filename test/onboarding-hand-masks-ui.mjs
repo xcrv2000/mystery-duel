@@ -119,7 +119,7 @@ try{
   const maskCheck=await evaluate(`MYSTERY_CARDS.map(c=>({id:c.id,
     normal:TableStyle.face(c.id,'test',false,false).includes('gx-face-marks'),
     blood:TableStyle.face(c.id,'test',false,true).includes('gx-face-marks'),
-    source:TableStyle.face(c.id,'test',false,true).includes('href="'+c.face+'"'),
+    source:TableStyle.face(c.id,'test',false,true).includes('href="'+(c.preview||c.face)+'"'),
     faces:MYSTERY_FACE_MARKS.faces[c.id].length}))`);
   assert.equal(maskCheck.length,38);
   assert.ok(maskCheck.every(c=>!c.normal&&c.blood&&c.source&&Number.isInteger(c.faces)&&c.faces>=0));

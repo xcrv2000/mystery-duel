@@ -198,7 +198,8 @@ test('两名真人各自只能看到合法视野，未行动者不能提交', as
         assert.ok(player.hand.every(card => card.key < 0));
       }
     }
-    assert.equal(viewA.view.events.length, 0);
+    assert.ok(viewA.view.events.every(event=>event.type==='draw' && event.cards.length===0),
+      '初始日志只有公开补牌张数，不含暗牌牌面');
     assert.equal('config' in viewA.view, false);
     assert.equal('history' in viewA.view, false);
     // A may not answer B's request.

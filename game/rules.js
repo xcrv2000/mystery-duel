@@ -94,8 +94,9 @@ class Rules {
     return match;
   }
   save() { return {rulesVersion:2, config:this.config, history:this.history}; }
-  log(text, cards = [], type = 'action') {
-    this.events.push({text, cards:cards.map(visible), type, turn:this.round});
+  log(text, cards = [], type = 'action', details = {}) {
+    this.events.push({id:this.events.length+1,text,cards:cards.map(visible),type,turn:this.round,
+      actor:this.turn?.id ?? null,...details});
   }
   get live() { return this.players.filter(p => !p.dead); }
   get fields() { return this.players.flatMap(p => p.fields).filter(f => f.center); }
@@ -183,30 +184,31 @@ class Rules {
   lose(p, reason) {
     if (p.dead || this.winner) return;
     p.dead = reason;
-    this.log(p.name+' 淘汰 · '+reason, [], 'loss');
+    this.log(p.name+' 淘汰 · '+reason, [], 'loss',{actor:p.id});
     if (this.live.length === 1) {
       this.winner = this.live[0];
-      this.log(this.winner.name+' 获胜', [], 'win');
+      this.log(this.winner.name+' 获胜', [], 'win',{actor:this.winner.id});
     }
   }
   draw(p, n, from=p) {
     const cards = from.deck.splice(0,Math.max(0,n));
     p.hand.push(...cards.map(hidden));
+    if(cards.length)this.log(p.name+' 从'+(from===p?'自己的':from.name+'的')+'牌库抽取 '+cards.length+' 张牌',[],'draw',{actor:p.id,count:cards.length});
     return cards.length;
   }
   place(f, card, inner=false) {
     if (inner) f.mis.unshift(hidden(card));
     else f.mis.push(hidden(card));
-    this.log(placeName(f)+' 布置了误导');
+    this.log(placeName(f)+' 布置了误导',[],'place',{actor:f.player.id,field:{seat:f.player.id,index:f.index}});
   }
   reveal(card) {
     if (card.up) return false;
     card.up = card.known = true;
-    this.log('揭示 '+title(card), [card]);
+    this.log('揭示 '+title(card), [card],'reveal');
     return true;
   }
   show(p, cards, verb='展示') {
-    if (cards.length) this.log(p.name+' '+verb+' '+cards.map(title).join('、'),cards,'show');
+    if (cards.length) this.log(p.name+' '+verb+' '+cards.map(title).join('、'),cards,'show',{actor:p.id});
   }
   canEnter(f, card, redirect=false, self=false) {
     if (!f.center || (f.player === this.turn && !self)) return false;
@@ -300,7 +302,9 @@ class Rules {
         const saves = p.hand.filter(c => c !== card && c.id===4 && (c.blood || card.owner===p.id));
         if (!saves.length || p.dead) continue;
         const desc = publicFace ? title(card) : this.players[card.owner].name+' 的暗牌';
-        const [save] = yield* this.pick(p, '假死与假活 · 救回'+desc+'？普通版弃置，血染版置底',saves,{min:0,max:1});
+        const fatal = card.blood && card.owner===p.id;
+        const [save] = yield* this.pick(p, '假死与假活 · 救回'+desc+'？普通版弃置，血染版置底',saves,
+          {min:0,max:1,rescue:{fatal,target:publicFace || fatal ? visible(card) : null}});
         if (!save) continue;
         this.show(p,[save],'发动');
         if (save.blood) this.bottom(save,p,false);
@@ -311,13 +315,14 @@ class Rules {
     }
     if (this.winner) return false;
     const field = this.fields.find(f => f.center===card);
+    const sourceField = this.fields.find(f => f.center===card || f.mis.includes(card));
     if (rescuer) {
       this.hand(card,rescuer);
       this.log(rescuer.name+' 将牌救回手牌');
     } else {
       this.grave.push(this.take(card));
       card.up = card.known = true;
-      this.log(title(card)+' 进入墓地',[card],'grave');
+      this.log(title(card)+' 进入墓地',[card],'grave',sourceField?{field:{seat:sourceField.player.id,index:sourceField.index}}:{});
     }
     const losses = [];
     if (!rescuer && card.blood) losses.push([this.players[card.owner],title(card)+' 进入墓地']);
@@ -355,12 +360,13 @@ class Rules {
   redirect(field) {
     this.inv.field = field;
     this.visited.add(field);
-    this.log('改查 '+placeName(field));
+    this.log('改查 '+placeName(field),[],'redirect',{field:{seat:field.player.id,index:field.index}});
   }
   setAttack(card) {
     this.inv.attack = card;
     this.inv.q = [...def(card).q];
-    this.log(this.turn.name+' 以'+title(card)+'调查 '+placeName(this.inv.field), [card], 'attack');
+    this.log(this.turn.name+' 以'+title(card)+'调查 '+placeName(this.inv.field), [card], 'attack',
+      {actor:this.turn.id,field:{seat:this.inv.field.player.id,index:this.inv.field.index}});
   }
   *investigate(card,field) {
     // Only a confirmed new investigation spends the turn's allowance.

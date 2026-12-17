@@ -57,6 +57,7 @@ function sanitizeRequest(req, viewerSeat, toView) {
       center: group.center ? publicOptionCard(group.center, toView) : group.center,
     }));
   }
+  if(req.rescue)out.rescue={fatal:!!req.rescue.fatal,target:req.rescue.target?publicOptionCard(req.rescue.target,toView):null};
   return out;
 }
 
@@ -141,9 +142,16 @@ export function projectMatch(match, viewerSeat) {
     winner: match.winner ? byViewId.get(toView(match.winner.id)) : null,
     grave: match.grave.map(visible),
     request: sanitizeRequest(match.request, viewerSeat, toView),
-    // Events and history stay server-side. The first version only sends the
-    // winner result; the table state itself is sufficient to continue play.
-    events: [],
+    // Only public engine announcements cross the wire. A placed hidden card
+    // has no face in its event; private choices and command history stay here.
+    events: match.events.slice(-250).map((event,index)=>({
+      id:event.id ?? Math.max(0,match.events.length-250)+index+1,
+      text:event.text,type:event.type,turn:event.turn,
+      actor:Number.isInteger(event.actor)?toView(event.actor):null,
+      cards:(event.cards || []).map(card=>publicOptionCard(card,toView)),
+      ...(event.field?{field:{seat:toView(event.field.seat),index:event.field.index}}:{}),
+      ...(event.count?{count:event.count}:{}),
+    })),
     inv: null,
   };
 

@@ -165,6 +165,9 @@ test('空库只在回合末检查毕业',()=>{
 test('假死与假活能救回将入墓的血染牌',()=>{
   const g=encounter(-13,25,4);
   assert.match(g.request.text,/假死与假活/);
+  assert.equal(g.request.rescue.fatal,true,'自己的血染牌入墓必须给出淘汰风险提示');
+  assert.equal(g.request.rescue.target.owner,0);
+  assert.equal(g.request.rescue.target.blood,true);
   g.submit([0]);
   assert.equal(g.winner,null);
   assert.equal(g.grave[0].id,4);

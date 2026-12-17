@@ -1,0 +1,145 @@
+/* Enlarged art stays in field/hand scrollers instead of covering controls. */
+#mystery-wireframe-review.ap-game #wr-phone {
+  & .gx-home-settings {width:34px; min-width:34px; min-height:35px; flex:none; padding:5px!important}
+  & .gx-home-settings svg {width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.7}
+  & .gx-home-tools .gx-music-home {flex:0 1 144px; width:144px; min-width:46px}
+  & .gx-home-tools .gx-home-profile {flex:0 1 auto}
+  & .gx-settings-section {display:grid; gap:10px}
+  & .gx-settings-section h3 {color:var(--blue)}
+  & .gx-settings-options {display:flex; gap:8px; flex-wrap:wrap}
+  & .gx-settings-options .wf-button.small {flex:1; min-width:70px; min-height:44px}
+  & .gx-settings-preview {display:flex; gap:14px; align-items:center; padding:12px; border:1px solid var(--blue)}
+  & .gx-settings-preview .gx-card {width:calc(48px * var(--card-scale,1)); height:auto; flex:none}
+  & .gx-settings-preview p {margin-top:5px}
+  & .gx-log-list {display:flex; flex-direction:column; gap:9px; list-style:none; padding:0; margin:0}
+  & .gx-log-list li {border-bottom:1px solid #96ecff3b; padding:0 0 10px; line-height:1.65}
+  & .gx-log-list small {display:block; color:var(--dim); margin-bottom:3px}
+  & .gx-rescue-warning {padding:12px; border:2px solid #ffb65e; background:#463018; color:#fff2d7; line-height:1.6}
+  & .gx-rescue-warning strong {display:block; margin-bottom:6px}
+  & .vr-seat.acting {background:color-mix(in srgb,var(--blue),transparent 77%); box-shadow:inset 0 -3px var(--blue)}
+  & .vr-seat.acting .gx-avatar {background-color:var(--blue)}
+  & .vr-self.is-acting {background:color-mix(in srgb,var(--blue),transparent 78%); padding-inline:5px}
+  & .vr-field-scroll-tip {display:none}
+  & .vr-turn-actions .vr-log-trigger {min-width:44px; width:auto; min-height:34px; height:34px; padding:0 6px}
+  & .vr-turn-status strong {white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  & .vr-action-flight {position:absolute; z-index:32; pointer-events:none; width:76px; height:114px; transform-origin:center; filter:drop-shadow(2px 4px 5px #0008)}
+  & .vr-action-flight .gx-card {width:100%;height:100%}
+  & .vr-action-flight.is-hidden {background:var(--paper) url('../visual/assets/ui/card-back-v01.svg') center/100% 100%; clip-path:var(--cut)}
+  & .vr-action-caption {position:absolute; inset:auto 0 -25px; text-align:center; white-space:nowrap; font-size:12px; padding:3px; background:var(--black); color:var(--paper)}
+}
+#mystery-wireframe-review.ap-game[data-font-size]:not([data-font-size=normal]) #wr-phone {
+  & .vr-tabletop {--hand-h:calc(152px * var(--card-scale)); --turn-h:calc(59px * var(--font-scale)); grid-template-rows:calc(72px * var(--font-scale)) minmax(0,1.55fr) 30px minmax(0,1fr) var(--hand-h) var(--turn-h)}
+  & .wf-page > .vr-tabletop:not(.is-tutorial) {grid-template-rows:calc(72px * var(--font-scale)) minmax(0,1.55fr) 30px minmax(0,1fr) var(--hand-h) var(--turn-h)}
+  & .vr-tabletop.is-tutorial {grid-template-rows:calc(68px * var(--font-scale)) minmax(0,1.42fr) minmax(86px,auto) minmax(0,1fr) var(--hand-h) var(--turn-h)}
+  & .vr-hand-scroll .vr-hand-card {flex:0 0 calc(74px * var(--card-scale)); min-width:calc(74px * var(--card-scale)); height:calc(117px * var(--card-scale))}
+  & .vr-hand-card .gx-card {width:calc(74px * var(--card-scale)); height:calc(111px * var(--card-scale))}
+  & .vr-hand-card:is(.source-selected,.support-selected,:hover)::before {height:calc(115px * var(--card-scale))}
+  & .vr-hand-heading {height:calc(24px * var(--font-scale))}
+  & .vr-hand-scroll {height:calc(100% - 24px * var(--font-scale)); overflow-y:hidden}
+  & .vr-hand-status {top:calc(91px * var(--card-scale))}
+  & .vr-arena {overflow:hidden}
+  & .vr-columns {grid-template-columns:repeat(3,minmax(calc(108px * var(--card-scale)),1fr)); overflow-x:auto; overflow-y:hidden; overscroll-behavior:contain; scrollbar-width:thin; padding-bottom:3px}
+  & .vr-field-scroll-tip {display:inline; font-size:calc(10px * var(--font-scale)); color:var(--dim)}
+  & .vr-zone-title {height:27px; min-height:27px; flex-wrap:nowrap; gap:3px}
+  & .vr-zone-title > strong,& .vr-zone-title .vr-self {max-width:33%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  & .vr-zone-title > small {font-size:calc(10px * var(--font-scale))}
+  & .vr-stack-scroller {overflow-y:auto; overscroll-behavior:contain}
+  & .north .vr-stack-inner {--stride:calc(24px * var(--card-scale)); height:calc(151px * var(--card-scale) + var(--steps) * var(--stride))!important; min-height:100%}
+  & .north .vr-table-card {height:calc(151px * var(--card-scale)); width:calc(100.67px * var(--card-scale))}
+  & .south .vr-stack-inner {--stride:calc(13px * var(--card-scale)); min-height:calc(122px * var(--card-scale))}
+  & .south .vr-table-card {width:calc(81px * var(--card-scale)); height:calc(121.5px * var(--card-scale))}
+  & .vr-seat {grid-template-columns:35px 34px; grid-template-rows:max(43px,calc(39px * var(--font-scale) + 6px)) minmax(14px,auto); flex-basis:85px}
+  & .vr-seat-name {line-height:1.3}
+  & .vr-seat-stat {height:calc(13px * var(--font-scale));line-height:1.15}
+  & .vr-seat-stats {gap:3px}
+  & .vr-turn-bar {gap:5px}
+  & .vr-turn-status {min-width:0}
+  & .vr-turn-actions .wf-button {min-width:90px; padding-inline:10px; height:auto; min-height:44px}
+  & .ar-card-picker {max-height:calc(100% - var(--hand-h) - var(--turn-h) - 70px); overflow-y:auto}
+  & .ar-card-picker .ar-picker-cards {flex-shrink:0}
+  & :is(.ar-support,.ar-rearrange) {overflow-y:auto; overscroll-behavior:contain; max-height:calc(100% - var(--hand-h) - var(--turn-h) - 85px)}
+  & .ar-target-cue {max-height:calc(100% - var(--hand-h) - var(--turn-h) - 80px); overflow-y:auto}
+  & .wf-floating.card-detail .wf-card-art {width:calc(128px * var(--card-scale)); height:auto; max-width:43%}
+  & .wf-scene-face .gx-card {width:calc(54px * var(--card-scale)); height:auto}
+  & .wf-floating .wf-top {min-height:54px}
+  & .wf-floating .wf-top strong {overflow-wrap:anywhere}
+  & .wf-page[data-screen=home] .gx-home-tools {gap:5px}
+  & .gx-home-player-name {max-width:52px}
+  & .gx-music-home {font-size:11px}
+  & .lesson-guide {max-height:100%; overflow:auto}
+  @container phone (max-height:520px) {
+    & .vr-tabletop {--hand-h:clamp(98px,32cqh,166px); --turn-h:62px}
+    & .wf-page > .vr-tabletop:not(.is-tutorial) {grid-template-rows:72px minmax(0,1.55fr) 16px minmax(0,1fr) var(--hand-h) var(--turn-h)}
+    & .vr-hand-scroll {overflow-y:auto;touch-action:pan-x pan-y}
+    & .vr-seat {grid-template-rows:43px 16px}
+    & .vr-seat-name {font-size:12px}
+    & .vr-seat-stat {height:13px;line-height:13px}
+    & .vr-seat-stat b {font-size:12px}
+    & .vr-seat-stats {gap:2px}
+  }
+  @container phone (max-width:350px) {
+    & .vr-seats {gap:2px; padding-inline:42px 35px}
+    & .vr-seat {grid-template-columns:25px 25px; flex-basis:58px; column-gap:2px}
+    & .vr-seat-name {font-size:12px}
+    & .vr-seat-stat b {font-size:12px}
+    & .vr-seat .gx-avatar {width:25px;height:25px}
+    & .gx-home-player-name {max-width:40px}
+  }
+}
+html[data-color-mode=forest] body {background:radial-gradient(#d6ead809 1px,transparent 1px) 0 0/5px 5px,#131d1a}
+html[data-color-mode=paper] {color-scheme:light;background:#ded6c4}
+html[data-color-mode=paper] body {background:radial-gradient(#746c5e0d 1px,transparent 1px) 0 0/5px 5px,#ded6c4}
+#mystery-wireframe-review.ap-game[data-color-mode=forest] {
+  --black:#17221e;--red:#3c6554;--paper:#eae9dc;--blue:#bad7bb;--ice:#f0f2e7;--dim:#c2cdbd;--glass:#213c32f5;
+  --surface:#203128;--surface-raised:#2d493b;--theme-line:#88a79177;
+}
+#mystery-wireframe-review.ap-game[data-color-mode=paper] {
+  --black:#eee7d7;--red:#b8c6ac;--paper:#29362e;--blue:#2d6554;--ice:#203d32;--dim:#536456;--glass:#f7f1e3fa;
+  --surface:#f8f2e6;--surface-raised:#d8dfcd;--theme-line:#64786080;
+}
+#mystery-wireframe-review.ap-game[data-color-mode=paper] #wr-phone {color-scheme:light}
+#mystery-wireframe-review.ap-game[data-color-mode]:not([data-color-mode=classic]) #notice:not(:empty) {background:var(--glass);color:var(--ice)}
+#mystery-wireframe-review.ap-game[data-color-mode]:not([data-color-mode=classic]) #wr-phone {
+  background:var(--black);color:var(--paper);
+  & .wf-button {background:var(--surface-raised);color:var(--paper)}
+  & .wf-button.quiet {background:transparent}
+  & .wf-button:is(.main,[aria-pressed=true]) {background:var(--blue);color:var(--black)}
+  & .wf-button:hover:not(:disabled) {background:var(--blue);color:var(--black)}
+  & .wf-page[data-screen=home] [data-ui='home.play'] .wf-button {background:var(--red);color:var(--paper)}
+  & .wf-page[data-screen=home] .wf-section .wf-button {background:transparent;color:var(--paper);border-color:var(--theme-line)}
+  & .wf-field {background:var(--surface);color:var(--paper);border-color:var(--theme-line)}
+  & .wf-field::placeholder {color:var(--dim)}
+  & :is(select,textarea,[data-bot],[data-online-bot]) {background:var(--surface);color:var(--paper);border-color:var(--theme-line)}
+  & :is(small,.wf-label,.wf-rule-text) {color:var(--dim)}
+  & :is(.wf-list-row,.wf-card-row,.wf-chain-row) {border-color:var(--theme-line)}
+  & :is(.wf-floating,.ar-panel,.ar-target-cue,.ar-collapsed,.ar-move-list,.vr-result-bubble) {background:var(--glass);color:var(--ice);backdrop-filter:blur(8px);border-color:var(--blue)}
+  & .wf-floating :is(.wf-button,.wf-field) {color:var(--ice);background:var(--surface);border-color:var(--theme-line)}
+  & .wf-floating .wf-button:is(.main,[aria-pressed=true]) {background:var(--blue);color:var(--black)}
+  & .wf-streamer-control {background:var(--surface-raised);color:var(--paper)}
+  & .gx-music-home {background:var(--surface);color:var(--blue);box-shadow:none}
+  & .vr-tabletop-seats {background:var(--black)}
+  & .vr-seat {background:transparent;color:var(--paper)}
+  & .vr-seat.acting {background:color-mix(in srgb,var(--blue),transparent 75%)}
+  & .vr-seat-stat {background:var(--surface);border-color:var(--blue);color:var(--paper)}
+  & .vr-zone-title,.vr-zone-title small,.vr-column-label,.vr-seat-name {color:var(--paper)}
+  & .vr-turn-bar {background:var(--black);color:var(--paper)}
+  & .gx-rescue-warning {background:#f2dec0;color:#58380b;border-color:#986316}
+}
+@media(prefers-reduced-motion:reduce){#mystery-wireframe-review.ap-game #wr-phone .vr-action-flight{display:none}}
+/* A wide, short window has room beside the fields instead of below them. */
+@media (min-width:600px) and (max-height:520px) {
+  html.game-viewport #mystery-wireframe-review.ap-game[data-font-size]:not([data-font-size=normal]):has(.vr-tabletop:not(.is-tutorial)) {width:min(100%,1000px)}
+  html.game-viewport #mystery-wireframe-review.ap-game[data-font-size]:not([data-font-size=normal]) #wr-phone .wf-page > .vr-tabletop:not(.is-tutorial) {
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) clamp(130px,22vw,190px);
+    grid-template-rows:72px minmax(0,1fr) 62px;
+    & .vr-tabletop-seats {grid-row:1;grid-column:1/-1}
+    & .north {grid-row:2;grid-column:1}
+    & .south {grid-row:2;grid-column:2}
+    & .vr-hand-dock {grid-row:2;grid-column:3;overflow:hidden}
+    & .vr-turn-bar {grid-row:3;grid-column:1/-1}
+    & .vr-zone-title {font-size:14px;gap:2px}
+    & .vr-field-scroll-tip {font-size:11px}
+    & .vr-hand-heading {gap:3px;flex-wrap:wrap;height:auto;min-height:31px}
+    & .vr-hand-scroll-tip {font-size:10px}
+  }
+}

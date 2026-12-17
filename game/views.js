@@ -33,6 +33,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
   const B = (label, act, cls = '', attrs = '') =>
     `<button type="button" class="wf-button ${cls}" data-act="${act}" ${attrs}>${label}</button>`;
   const L = (id, label, cls = '') => B(esc(label || id), 'go', cls, `data-page="${id}"`);
+  const settingsIcon = () => '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 3-.7 3-2 .9-2.7-.8L3 9l2.1 2v2L3 15l1.6 2.9 2.7-.8 2 .9.7 3h4l.7-3 2-.9 2.7.8L21 15l-2.1-2v-2L21 9l-1.6-2.9-2.7.8-2-.9L14 3z"/><circle cx="12" cy="12" r="3"/></svg>';
   const badge = (text, cls = '') => `<span class="wf-badge ${cls}">${esc(text)}</span>`;
   const qualities = (id) =>
     `<div class="wf-qualities">${c(id)
@@ -258,7 +259,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     const phase = S.setup,
       ready = S.readySeats[seat],
       name = playerName(seat),
-      acting = !phase && (S.waiting || S.spectating) && seat === S.turnSeat,
+      acting = !phase && seat === S.turnSeat,
       request = seat === 0 && needsResponse();
     return `<span class="vr-portrait ${request ? 'needs-response' : ''}" aria-hidden="true">${skin ? playerAvatar(seat) : esc(name.slice(0, 1))}${phase ? `<span class="vr-ready ${ready ? 'done' : 'pending'}">${ready ? '✓' : ''}</span>` : acting ? '<span class="vr-acting-spinner"></span>' : request ? '<span class="vr-response-mark">!</span>' : ''}</span><span class="vr-seat-name">${esc(name)}${S.match.players[seat].dead ? ' · 淘汰' : ''}</span>`;
   }
@@ -270,7 +271,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
       { length: S.match.players.length - 1 },
       (_, index) => {
         const seat = index + 1,
-          acting = (S.waiting || S.spectating) && seat === S.turnSeat;
+          acting = seat === S.turnSeat;
         return `<button type="button" class="vr-seat ${S.opponent === index ? 'viewing' : ''} ${acting ? 'acting' : ''}" data-act="opponent" data-index="${index}" aria-label="${esc(playerName(seat))}${S.setup ? (S.readySeats[seat] ? '，已完成出题' : '，出题中') : acting ? '，等待行动' : ''}" aria-pressed="${S.opponent === index}">${portrait(seat)}${seatStats(seat)}</button>`;
       },
     ).join('')}</div>`;
@@ -310,7 +311,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     const north = zone === 'north',
       seat = north ? S.opponent + 1 : 0;
     const fields = S.match.players[seat].fields;
-    return `<div class="vr-zone-title">${seat === 0 ? `<span class="vr-self">${portrait(0)}</span>` : `<strong>${esc(playerName(seat))}</strong>`}${S.tutorial && north && !S.setup ? '<b class="open-field">全部公开</b>' : ''}${north ? `<small>第${S.match.players[seat].position}席 · 手${S.match.players[seat].hand.length} · 库${S.match.players[seat].deck.length}</small>` : seat === 0 ? `<small>第${S.match.players[0].position}席 · 牌库 ${S.match.players[0].deck.length}</small>` : ''}</div><div class="vr-columns">${fields.map((field, index) => columnHTML(field, index, seat, zone)).join('')}</div>`;
+    return `<div class="vr-zone-title">${seat === 0 ? `<span class="vr-self ${S.turnSeat===0&&!S.setup?'is-acting':''}">${portrait(0)}</span>` : `<strong>${esc(playerName(seat))}</strong>`}${S.tutorial && north && !S.setup ? '<b class="open-field">全部公开</b>' : ''}${north ? `<small>第${S.match.players[seat].position}席 · 手${S.match.players[seat].hand.length} · 库${S.match.players[seat].deck.length}</small>` : seat === 0 ? `<small>第${S.match.players[0].position}席 · 牌库 ${S.match.players[0].deck.length}</small>` : ''}<span class="vr-field-scroll-tip">滑动现场</span></div><div class="vr-columns">${fields.map((field, index) => columnHTML(field, index, seat, zone)).join('')}</div>`;
   }
 
   function handHTML() {
@@ -575,7 +576,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
         (S.waiting ? '等待行动' : choosingSupport() ? '检验中心' : '调查中') +
         '</span>';
     return `<div class="vr-turn-status ${respond ? 'needs-response' : ''}"><strong>${esc(label)}</strong>
- <small id="clock"></small></div><div class="vr-turn-actions">${action}</div>`;
+ <small id="clock"></small></div><div class="vr-turn-actions">${B('日志','go','quiet small vr-log-trigger','data-page="actionlog" aria-label="行动日志"')}${action}</div>`;
   }
   function boardView() {
     return `<div class="vr-tabletop ${S.tutorial ? 'is-tutorial' : ''} ${S.spectating ? 'is-spectating' : ''}" data-phase="${tabletopPhase()}" data-ui="table.root"><div class="vr-tabletop-seats" data-region="seats">${seatsHTML()}</div><section class="vr-arena north" data-region="north">${arenaHTML('north')}</section><div class="vr-aux-stage" data-region="aid" data-placement="${aidPlacement()}">${aidHTML()}</div><section class="vr-arena south" data-region="south">${arenaHTML('south')}</section><section class="vr-hand-dock ${choosingSupport() ? 'choosing-support' : ''}" data-region="hand">${handHTML()}</section><footer class="vr-turn-bar" data-region="turn">${turnHTML()}</footer><svg class="vr-target-arrow" aria-hidden="true"><defs><marker id="vr-arrow-head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="currentColor"></path></marker></defs><path class="vr-arrow-line" fill="none" marker-end="url(#vr-arrow-head)"></path></svg><div class="vr-toast-layer" data-region="toast">${S.toast ? `<div class="vr-result-bubble ${S.toast.kind || ''}" role="status" aria-live="polite"><strong>${esc(S.toast.title)}</strong>${S.toast.detail ? `<span>${esc(gameText(S.toast.detail))}</span>` : ''}</div>` : ''}</div></div>`;
@@ -691,7 +692,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
     return (
       header(order ? '效果顺序' : '需要你行动', req.kind === 'confirm' ? '' : count, true) +
       body(
-        '<div class="response-info">' +
+        (req.rescue?.fatal ? `<aside class="gx-rescue-warning" role="alert"><strong>你的血染牌即将进入墓地！</strong><p>${req.rescue.target ? '「'+esc(c(req.rescue.target.id).name)+'」是你携带入局的血染牌。' : '这张血染牌属于你。'}若未救回，你将立即淘汰。选择「假死与假活」并确认，才能尝试救回；直接跳过不会发动效果。</p></aside>` : '') + '<div class="response-info">' +
           info.map((card) => projectionButton(card)).join('') +
           '<strong>' +
           esc(gameText(req.text)) +
@@ -726,8 +727,12 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
      )
      .join('')}</div>`,
       ) +
-      footer(L('home', '首页') + B('再来一局', 'again', 'main'))
+      footer(L('home', '首页') + L('actionlog','行动日志') + B('再来一局', 'again', 'main'))
     );
+  }
+  function settingsView() {
+    const prefs = DuelPreferences.value;
+    return `<section class="gx-settings-section"><h3>字体与卡牌大小</h3><div class="gx-settings-options" role="group" aria-label="字体与卡牌大小">${Object.entries(DuelPreferences.sizes).map(([value,size])=>B(size.label,'set-font-size','small',`data-value="${value}" aria-pressed="${prefs.fontSize===value}"`)).join('')}</div><small>文字和卡牌一起放大，空间不足时在手牌、现场区域内滑动。</small></section><section class="gx-settings-section"><h3>配色模式</h3><div class="gx-settings-options" role="group" aria-label="配色模式">${Object.entries(DuelPreferences.colors).map(([value,label])=>B(label,'set-color-mode','small',`data-value="${value}" aria-pressed="${prefs.colorMode===value}"`)).join('')}</div></section><div class="gx-settings-preview">${face(1,'设置预览')}<div><strong>阅读与卡牌预览</strong><p>每回合最多发起一次调查。设置会保存在本机。</p></div></div>`;
   }
   function view(id) {
     if (['lessonletter','lessontour','lessonflow'].includes(id)) return lessonIntro(id);
@@ -745,7 +750,7 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
           '推理小说家的对决',
           '',
           false,
-          `<div class="gx-home-tools">${music.display('home')}${music.button()}${B(playerAvatar(0) + `<span class="gx-home-player-name">${esc(S.name)}</span>`, 'go', 'gx-home-profile quiet small', `data-page="profile" aria-label="玩家资料：${esc(S.name)}"`)}</div>`,
+          `<div class="gx-home-tools">${music.display('home')}${music.button()}${B(settingsIcon(),'menu','quiet small gx-home-settings','aria-label="设置" title="设置"')}${B(playerAvatar(0) + `<span class="gx-home-player-name">${esc(S.name)}</span>`, 'go', 'gx-home-profile quiet small', `data-page="profile" aria-label="玩家资料：${esc(S.name)}"`)}</div>`,
         ) +
         body(
           `<div class="wf-hero" data-ui="home.start">${skin ? `<img class="gx-logo" src="visual/assets/ui/wordmark-v01.svg" alt="推理小说家的对决"><div class="gx-fan" aria-hidden="true">${face(22, '首页')}${face(1, '首页')}</div>` : ''}<h1>开始一场对决</h1></div><div class="wf-stack" data-ui="home.play">${window.DuelOnline?.rememberedRoom() ? B('返回房间','resume-room','wide') : ''}${S.saved ? B('继续对局', 'resume', 'main wide') : ''}${B((skin?.icon('online') || '') + '创建房间', 'create-room', S.saved ? 'wide' : 'main wide')}${B(skin.icon('join') + '加入房间', 'join-room', 'wide')}</div><section class="wf-section" data-ui="home.material"><h3>我的素材</h3><div class="wf-stack wf-stack-spaced">${L('decks', '灵感构成', 'wide')}${L('library', '图鉴', 'wide')}${L('cardbacks', '牌背', 'wide')}${L('achievements', '成就', 'wide')}</div></section><div class="wf-row" data-ui="home.footer">${L('updates', MYSTERY_RELEASES[0][0], 'quiet small')}${L('messages', '赛果消息', 'quiet small')}</div>`,
@@ -826,16 +831,21 @@ Duel.views = function (S, { render, savePlayer, isModal, legal, needsResponse, c
         )
       );
     if (id === 'hints') return lessonHints();
+    if (id === 'actionlog') {
+      const events = S.online ? S.actionLog || S.match.events : S.match.events;
+      return header('行动日志','仅展示公开行动') + body(events.length ?
+        `<ol class="gx-log-list">${[...events].reverse().map(event=>`<li data-event-id="${event.id}"><small>${event.turn ? '第 '+event.turn+' 轮' : '出题阶段'}</small>${esc(gameText(event.text))}</li>`).join('')}</ol>` : '<p>本局还没有公开行动。</p>');
+    }
     if (id === 'menu' && S.tutorial)
-      return header('单人教程') + body(`<div class="wf-stack">
+      return header('单人教程') + body(`${settingsView()}<div class="wf-stack">
         ${L('rules', '游戏规则', 'wide')}
         ${S.match.finalStart ? B('重试最后一回合', 'retry-final', 'wide') : ''}
         ${B('重新开始教程', 'tutorial', 'wide')}${L('home', '退出教程', 'wide')}</div>${music.display('menu')}`);
     if (id === 'menu')
       return (
-        header('设置', S.spectating ? '' : '…游戏仍在进行中…') +
+        header('设置', S.match && !S.spectating ? '…游戏仍在进行中…' : '') +
         body(
-          `<div class="wf-stack">${L('rules', '规则', 'wide') + B(S.online ? '返回首页（联机对局继续）' : '保存并返回首页', 'pause', 'wide')}${S.spectating ? B('退出观战', 'exit-spectator', 'wide') : L('surrender', '投降', 'wide')}</div>${music.display('menu')}`,
+          `${settingsView()}<div class="wf-stack">${L('rules', '规则', 'wide')}${S.match ? L('actionlog','行动日志','wide') + B(S.online ? '返回首页（联机对局继续）' : '保存并返回首页', 'pause', 'wide') + (S.spectating ? B('退出观战', 'exit-spectator', 'wide') : L('surrender', '投降', 'wide')) : ''}</div>${music.display('menu')}`,
         )
       );
     if (id === 'rules')

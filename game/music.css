@@ -5,12 +5,12 @@
   & .gx-music-toggle svg {width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
   & .gx-home-profile {gap:5px; min-width:0; max-width:114px; padding:0 0 0 2px; min-height:35px}
   & .gx-home-profile .gx-avatar {width:34px}
-  & .gx-home-player-name {max-width:64px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:11px}
+  & .gx-home-player-name {max-width:64px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:calc(11px * var(--font-scale, 1))}
   & .gx-music-display {position:relative; overflow:hidden; white-space:nowrap; min-width:0}
-  & .gx-music-home {width:144px; height:30px; display:flex; align-items:center; border:1px solid var(--blue); background:#063444d9; color:var(--blue); box-shadow:0 0 9px #49e6ff3b,inset 0 0 8px #49e6ff16; font:11px/1.4 Consolas,'Microsoft YaHei',monospace; letter-spacing:.03em}
+  & .gx-music-home {width:144px; height:30px; display:flex; align-items:center; border:1px solid var(--blue); background:#063444d9; color:var(--blue); box-shadow:0 0 9px #49e6ff3b,inset 0 0 8px #49e6ff16; font:calc(11px * var(--font-scale, 1))/1.4 Consolas,'Microsoft YaHei',monospace; letter-spacing:.03em}
   & .gx-music-scroll-text {display:block; width:max-content; flex:none; animation:gx-music-scroll var(--music-duration,16s) linear infinite; will-change:transform}
   & .gx-music-scroll-text::after {content:attr(data-repeat); padding-inline:24px}
-  & .gx-music-menu {margin-top:auto; padding-top:18px; color:var(--dim); font-size:11px; line-height:1.6; width:100%; flex:none}
+  & .gx-music-menu {margin-top:auto; padding-top:18px; color:var(--dim); font-size:calc(11px * var(--font-scale, 1)); line-height:1.6; width:100%; flex:none}
   & .gx-music-menu[data-music-state=error], & .gx-music-home[data-music-state=error] {color:#ffa1b2}
   @container phone (max-width:350px) {
     & .gx-music-home {width:118px}

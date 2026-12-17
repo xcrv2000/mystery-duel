@@ -219,6 +219,7 @@ class Match extends Rules {
     const answer = yield* this.ask(d,'move',text,cards.map(c=>({label:title(c),card:visible(c)})),
       cards.length,cards.length,{groups});
     answer.forEach((row,i)=>{ fields[i].mis = row.map(j=>cards[j]); });
+    this.log(d.name+' 重新排列了'+fields.map(f=>'现场'+'ⅠⅡⅢ'[f.index]).join('、')+'的误导',[],'rearrange',{actor:d.id});
   }
   *blockedAttack(a,t,f) {
     const d = f.player, b = t.blood, prompt = title(t)+' · ';

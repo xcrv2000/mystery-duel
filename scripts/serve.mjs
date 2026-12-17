@@ -14,6 +14,7 @@ import '../game/catalog.js';
 const root = new URL('../',import.meta.url);
 const files = new Set([
   'image-cache-worker.js','game/image-cache.js',
+  'game/preferences.js','game/preferences.css','game/image-preload.js','game/action-animation.js',
   'index.html','online.html','game/online.js', 'review.html','game/review.js','game/review.css',
   'game/catalog.js','game/card-backs.js','game/card-overlays.js','game/rules.js','game/effects.js','game/tutorial.js','game/skin.js',
   'game/views.js','game/app.js','game/solo.css','game/shared-ui.css','game/room-views.js','game/identity.js','game/releases.js','game/rule-sections.js',
@@ -26,11 +27,12 @@ const files = new Set([
   'visual/wireframes/deck-codec-v02.js','visual/assets/ui/card-back-v01.svg',
   'visual/assets/ui/wordmark-v01.svg',
   ...globalThis.MYSTERY_CARD_BACKS.filter(back=>back.image).map(back=>back.image),
-  ...MYSTERY_CARDS.map(c=>c.face),...MYSTERY_PEOPLE.map(p=>p.portrait)
+  ...MYSTERY_CARDS.map(c=>c.face),...MYSTERY_PEOPLE.map(p=>p.portrait),
+  ...MYSTERY_CARDS.flatMap(c=>c.preview?[c.preview]:[]),...MYSTERY_PEOPLE.flatMap(p=>p.preview?[p.preview]:[])
 ]);
 const types = {
   '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8',
-  '.js':'text/javascript; charset=utf-8', '.png':'image/png', '.svg':'image/svg+xml'
+  '.js':'text/javascript; charset=utf-8', '.png':'image/png', '.webp':'image/webp', '.svg':'image/svg+xml'
 };
 export function createGameServer({reviewStatePath=fileURLToPath(new URL('../game/review-notes.json',import.meta.url)),faceMarksPath=defaultFaceMarksPath,musicDirectory=fileURLToPath(new URL('../audio/music/',import.meta.url))}={}) {
 const review=reviewStateHandler(reviewStatePath);

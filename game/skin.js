@@ -58,9 +58,10 @@
   function face(id, place, lazy = false, blood = false, cls = 'gx-card', attrs = '') {
     const card = window.MYSTERY_CARDS.find((c) => c.id === Number(id));
     if (!card) return '';
+    const source = card.preview || card.face;
     const common = `class="${cls}" data-we-media="${place} · ${card.name}" data-blood="${Boolean(blood)}" ${attrs}`;
-    if (blood) return `<svg ${common} viewBox="0 0 1024 1536" role="img" aria-label="${card.name}" focusable="false"><g clip-path="url(#duel-card-outline)"><image href="${card.face}" width="1024" height="1536"/>${MYSTERY_FACE_MARKS.svg(id)}<g class="gx-card-rail">${MYSTERY_CARD_OVERLAYS[id]}</g></g><path d="M52 16H968L1008 56V1480L968 1520H52L16 1484V52Z" fill="none" stroke="#FFF8E8" stroke-width="8" stroke-linejoin="miter"/></svg>`;
-    return `<img ${common} alt="${card.name}" src="${card.face}" draggable="false" ${lazy ? 'loading="lazy"' : ''}>`;
+    if (blood) return `<svg ${common} viewBox="0 0 1024 1536" role="img" aria-label="${card.name}" focusable="false"><g clip-path="url(#duel-card-outline)"><image href="${source}" width="1024" height="1536"/>${MYSTERY_FACE_MARKS.svg(id)}<g class="gx-card-rail">${MYSTERY_CARD_OVERLAYS[id]}</g></g><path d="M52 16H968L1008 56V1480L968 1520H52L16 1484V52Z" fill="none" stroke="#FFF8E8" stroke-width="8" stroke-linejoin="miter"/></svg>`;
+    return `<img ${common} alt="${card.name}" src="${source}" draggable="false" decoding="async" ${lazy ? 'loading="lazy"' : ''}>`;
   }
   const avatar = (index) => `<span class="gx-avatar p${index}" aria-hidden="true"></span>`;
   function decorate({ screen }) {

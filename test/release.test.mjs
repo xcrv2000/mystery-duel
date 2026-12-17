@@ -5,6 +5,18 @@ import {createProductionServer,PRODUCTION_ASSETS,validateProductionAssets} from 
 import {VERSION} from '../server/version.mjs';
 import '../game/releases.js';
 
+test('卡图和人物网页副本齐全，首次图片传输小于原始资源的三成',()=>{
+  const entries=[...MYSTERY_CARDS.map(card=>({source:card.face,preview:card.preview})),...MYSTERY_PEOPLE.map(person=>({source:person.portrait,preview:person.preview}))];
+  let original=0,light=0;
+  for(const entry of entries){
+    assert.ok(entry.preview?.endsWith('.webp'));
+    const data=fs.readFileSync(new URL('../'+entry.preview,import.meta.url));
+    assert.equal(data.toString('ascii',0,4),'RIFF');assert.equal(data.toString('ascii',8,12),'WEBP');
+    original+=fs.statSync(new URL('../'+entry.source,import.meta.url)).size;light+=data.length;
+  }
+  assert.ok(light<original*.3);
+});
+
 test('1.0 发布版本一致，全部生产资源可从根路径及部署前缀获取，工具与私有文件不公开',async()=>{
   assert.equal(VERSION,'1.0.0');assert.equal(MYSTERY_RELEASES[0][0],'v1.0');
   validateProductionAssets();

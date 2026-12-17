@@ -45,19 +45,19 @@
     & .vr-hand-card[data-fan='2'] {--fan: 2deg}
     & .vr-hand-card[data-fan='3'] {--fan: 3deg}
     & .vr-hand-card[data-fan='4'] {--fan: 4deg}
-    & .room-lead, & .room-note {font-size: 13px; line-height: 1.8; color: var(--dim)}
+    & .room-lead, & .room-note {font-size: calc(13px * var(--font-scale, 1)); line-height: 1.8; color: var(--dim)}
     & .room-size-options {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-block: 14px}
     & .room-connection-options {grid-template-columns:repeat(2,minmax(0,1fr))}
     & .wf-top > .room-code {flex:none; margin-left:auto; display:flex; flex-direction:column; align-items:flex-end; gap:0; text-align:right}
-    & .wf-top > .room-code small {font-size:10px; line-height:1.3; letter-spacing:.08em}
-    & .wf-top > .room-code strong {font:700 23px/1.2 Consolas,monospace; letter-spacing:.08em; color:var(--blue); white-space:nowrap}
+    & .wf-top > .room-code small {font-size:calc(10px * var(--font-scale, 1)); line-height:1.3; letter-spacing:.08em}
+    & .wf-top > .room-code strong {font:700 calc(23px * var(--font-scale, 1))/1.2 Consolas,monospace; letter-spacing:.08em; color:var(--blue); white-space:nowrap}
     & .wf-deck-tools {width:100%; gap:10px}
     & .room-size-options .wf-button, & .room-tutorial {flex-direction: column; gap: 6px; padding: 14px 6px; min-height: 80px}
-    & .room-size-options strong {font-size: 23px}
-    & .room-size-options small, & .room-tutorial small {font-size: 11px; line-height: 1.5; color: inherit}
+    & .room-size-options strong {font-size: calc(23px * var(--font-scale, 1))}
+    & .room-size-options small, & .room-tutorial small {font-size: calc(11px * var(--font-scale, 1)); line-height: 1.5; color: inherit}
     & :is(.room-size-options,.wf-section) .wf-button[aria-pressed=true] {background: var(--blue); color: var(--black)}
     & .room-tutorial {align-items: flex-start; padding-inline: 16px; border: 1px solid var(--blue); margin-top: 12px}
-    & .room-tutorial strong {font-size: 18px}
+    & .room-tutorial strong {font-size: calc(18px * var(--font-scale, 1))}
     & .room-open-slot {min-height: 70px}
     & .room-deck-row > div:first-of-type {flex: 1; min-width: 0}
     & .room-deck-actions {display: flex; gap: 6px; flex: none}
@@ -66,13 +66,13 @@
     & .deck-preview-card {background: transparent; clip-path: none; border-bottom: 1px solid #96ecff3b; justify-content: flex-start; text-align: left; padding: 12px 0; gap: 14px}
     & .deck-preview-card .gx-card {width: 48px; height: 72px; flex: none}
     & .deck-preview-card > div {flex: 1; min-width: 0}
-    & .deck-preview-card strong {display: block; font-size: 14px; line-height: 1.5}
+    & .deck-preview-card strong {display: block; font-size: calc(14px * var(--font-scale, 1)); line-height: 1.5}
     & .deck-preview-card .wf-qualities {margin-top: 7px}
-    & .deck-preview-card > b {font-size: 17px; color: var(--blue)}
+    & .deck-preview-card > b {font-size: calc(17px * var(--font-scale, 1)); color: var(--blue)}
     & .wf-back-trigger {min-height: 44px; gap: 6px; padding-right: 4px}
     & .wf-back-chevron {width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; flex: none; transition: transform .15s}
     & .wf-back-trigger[aria-expanded=true] .wf-back-chevron {transform: rotate(180deg)}
-    & .vr-hand-scroll-tip {font-size: 10px; color: var(--dim); display:none}
+    & .vr-hand-scroll-tip {font-size: calc(10px * var(--font-scale, 1)); color: var(--dim); display:none}
     & .vr-hand-dock[data-hand-scroll=true] .vr-hand-scroll-tip {display:inline}
     & .vr-hand-scroll {gap:0; padding-inline:4px; scroll-padding-inline:4px}
     & .vr-hand-scroll .vr-hand-card {flex:0 0 74px; min-width:74px; z-index:var(--hand-order,1); transform:none}
